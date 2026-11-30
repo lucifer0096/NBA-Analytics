@@ -158,15 +158,15 @@
    "player_name": "Duncan Robinson",
    "team": "Detroit Pistons",
    "status": "Out",
-   "detail": "Robinson (quadriceps) has been ruled out for Sunday's game against the Magic.",
-   "date": "2026-11-29T18:02Z"
+   "detail": "Robinson (quadriceps) was assigned to the G League's Motor City Cruise on Monday, Brett Siegel of ClutchPoints.com reports.",
+   "date": "2026-11-30T17:09Z"
   },
   {
    "player_name": "Jalen Duren",
    "team": "Detroit Pistons",
    "status": "Out",
-   "detail": "Detroit recalled Duren (hamstring) from the G League's Motor City Cruise on Saturday.",
-   "date": "2026-11-29T15:33Z"
+   "detail": "Duren (hamstring) was assigned to the G League's Motor City Cruise on Monday.",
+   "date": "2026-11-30T15:56Z"
   },
   {
    "player_name": "Cade Cunningham",
@@ -323,6 +323,13 @@
    "date": "2026-11-29T22:48Z"
   },
   {
+   "player_name": "Rocco Zikarsky",
+   "team": "Minnesota Timberwolves",
+   "status": "Day-To-Day",
+   "detail": "The Timberwolves transferred Zikarsky (ankle) from the G League's Iowa Wolves on Monday.",
+   "date": "2026-11-30T16:15Z"
+  },
+  {
    "player_name": "LaMelo Ball",
    "team": "Minnesota Timberwolves",
    "status": "Day-To-Day",
@@ -335,13 +342,6 @@
    "status": "Out",
    "detail": "Clark (hamstring) has begun individual on-court workouts and will be re-evaluated in 10 days.",
    "date": "2026-11-29T19:07Z"
-  },
-  {
-   "player_name": "Rocco Zikarsky",
-   "team": "Minnesota Timberwolves",
-   "status": "Day-To-Day",
-   "detail": "Zikarsky (undisclosed) isn't listed on the injury report for Wednesday's game against the Heat.",
-   "date": "2026-11-29T16:43Z"
   },
   {
    "player_name": "Donte DiVincenzo",
@@ -666,13 +666,6 @@
    "date": "2026-11-23T22:10Z"
   },
   {
-   "player_name": "Reece Beekman",
-   "team": "Washington Wizards",
-   "status": "Out",
-   "detail": "The Wizards announced Monday that Beekman sustained a right acromioclavicular joint injury and will be re-evaluated in approximately three weeks.",
-   "date": "2026-11-02T18:22Z"
-  },
-  {
    "player_name": "Justin Champagnie",
    "team": "Washington Wizards",
    "status": "Out",
@@ -687,6 +680,6 @@
    "date": "2026-07-30T20:11Z"
   }
  ],
- "_generated_utc": "2026-11-30T14:28:15Z",
+ "_generated_utc": "2026-11-30T17:27:35Z",
  "source": "espn"
 }
