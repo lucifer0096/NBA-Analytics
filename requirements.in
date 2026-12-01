@@ -24,7 +24,7 @@ pulp>=2.7
 streamlit>=1.67.0
 pytest>=9.2.0
 # Parquet engine -- pandas reads/writes every processed dataset through it.
-pyarrow>=15.0
+pyarrow>=26.0.1
 # Player Profile career-progression chart (shared.progression_figure) --
 # st.plotly_chart needs the package itself, plotly isn't a streamlit
 # transitive dependency.
