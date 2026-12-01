@@ -418,7 +418,8 @@ def test_refresh_awards_preserves_history_when_raw_is_partial(
 
     monkeypatch.setattr(awards, "build_payload",
                         lambda season, raw_dir=None, league="nba",
-                        rookies=None: _fresh_payload(season))
+                        rookies=None, season_aggregates=None:
+                        _fresh_payload(season))
     captured = {}
 
     def _boom(window_players, cache=None, live=True):
@@ -461,7 +462,8 @@ def test_refresh_awards_window_metadata_spans_merged_seasons(
 
     monkeypatch.setattr(awards, "build_payload",
                         lambda season, raw_dir=None, league="nba",
-                        rookies=None: _fresh_payload(season))
+                        rookies=None, season_aggregates=None:
+                        _fresh_payload(season))
     real_players = json.loads(
         (REPO_ROOT / "data" / "dashboard_players.json").read_text(
             encoding="utf-8"))
@@ -499,6 +501,49 @@ def test_refresh_awards_window_metadata_spans_merged_seasons(
     assert written["finals_mvp"]["2025"][0]["player_name"] == "Sample Winner"
     assert written["official_winners"]["2025"]["mvp"][0]["player_name"] == \
         "Sample Winner"
+
+
+def test_refresh_awards_keeps_only_the_two_season_mip_baseline(
+        isolated, partial_raw_env, monkeypatch):
+    """season_aggregates is a rolling two-season MIP baseline: the prior
+    envelope's copy is handed to build_payload (so a prior season this
+    checkout can't read box scores for still feeds the race) and only the
+    current season + its predecessor are written back -- never every
+    season a full local rebuild touches, which would grow the envelope
+    without bound."""
+    import awards
+    import history
+
+    current = refresh.espn_api.current_season_label(league="nba")
+    keep = {current, awards.previous_season(current, "nba")}
+    stale = "2010-11"                      # no run ever reads it back
+    path = isolated["data"] / "dashboard_awards.json"
+    prior = json.loads(path.read_text(encoding="utf-8"))
+    prior["season_aggregates"] = {
+        label: {"min_games": 4, "players": [{"player_id": 1}]}
+        for label in keep | {stale}}
+    path.write_text(json.dumps(prior), encoding="utf-8")
+
+    seen = {}
+
+    def _capture(season, raw_dir=None, league="nba", rookies=None,
+                 season_aggregates=None):
+        seen[season] = dict(season_aggregates or {})
+        return _fresh_payload(season)
+
+    def _boom(*args, **kwargs):
+        raise RuntimeError("offline")
+
+    monkeypatch.setattr(awards, "build_payload", _capture)
+    monkeypatch.setattr(history, "build", _boom)
+
+    envelope = refresh.refresh_awards(["2024-25"])
+
+    # The committed baseline was handed to the build (its fallback source).
+    assert stale in seen["2024-25"]
+    assert seen["2024-25"][stale]["players"] == [{"player_id": 1}]
+    # Written back: the two seasons MIP can ask for, nothing else.
+    assert set(envelope["season_aggregates"]) == keep
 
 
 def test_refresh_awards_wires_debut_records_into_the_roy_race(
@@ -541,7 +586,8 @@ def test_refresh_awards_wires_debut_records_into_the_roy_race(
 
     captured = {}
 
-    def _capture(season, raw_dir=None, league="nba", rookies=None):
+    def _capture(season, raw_dir=None, league="nba", rookies=None,
+                 season_aggregates=None):
         captured[season] = rookies
         return _fresh_payload(season)
 
@@ -614,7 +660,8 @@ def test_refresh_awards_fetches_current_season_newcomers_for_roy(
                         lambda league="nba": "2024-25")
     captured, asked = {}, []
 
-    def _capture(season, raw_dir=None, league="nba", rookies=None):
+    def _capture(season, raw_dir=None, league="nba", rookies=None,
+                 season_aggregates=None):
         captured[season] = rookies
         return _fresh_payload(season)
 
@@ -867,7 +914,8 @@ def test_refresh_awards_career_build_failure_keeps_previous_career(
 
     monkeypatch.setattr(awards, "build_payload",
                         lambda season, raw_dir=None, league="nba",
-                        rookies=None: _fresh_payload(season))
+                        rookies=None, season_aggregates=None:
+                        _fresh_payload(season))
     real_players = json.loads(
         (REPO_ROOT / "data" / "dashboard_players.json").read_text(
             encoding="utf-8"))

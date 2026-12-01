@@ -5,6 +5,61 @@ behind each batch. Automated `data:` collector refreshes are omitted --
 they carry no code change. Every batch below landed with its tests
 green and CI green.
 
+## 2026-12-01
+
+### fix(mip): the MIP race was empty on every dashboard the CI collector wrote
+
+The committed **MIP race** (Awards Ladder) rendered zero rows on the
+deployed dashboard, and had all season: its baseline is LAST season's
+per-player sums, and every refresh that writes the dashboard runs in CI,
+whose checkout holds `data/raw/` for the CURRENT season only (`raw/` is
+gitignored; the daily run gathers the current season). `build_payload`
+therefore never found prior-season games, published `prev_season: null`,
+and `mip_rows` honestly returned [] -- the same class of bug as the
+in-season ROY race (2026-11-10). It only ever *looked* alive when a
+local rebuild with full raw restored it, until the next cron zeroed it
+again (the committed race history shows mip flip-flopping 10 -> 0).
+
+- **`season_aggregates`**: the envelope now carries a two-label map
+  `{season: {"min_games", "players"}}` -- the prior season's and the
+  current season's own per-player sums. `build_payload` reads it when
+  the prior season's box scores are unreadable in this checkout, writes
+  its own season's sums back (so next season's flip finds a baseline
+  even here), and `refresh_awards` prunes the map to those two labels
+  every run so the envelope can't grow without bound.
+- A completed season's aggregates are frozen facts -- the same sums over
+  the same box scores a full-raw build computes -- so the baseline never
+  goes stale. With no snapshot anywhere the race stays honestly empty and
+  the dashboard's existing caption still says why (never invented).
+- Two tests: the fallback (the snapshot feeds MIP with the real per-36
+  delta, the build republishes its own sums in place, no snapshot ->
+  honest empty) and the refresh contract (the committed baseline is
+  handed to the build; only the current season + its predecessor are
+  written back).
+- Data: the rebuild appends today's snapshot with 2026-27's MIP ladder
+  populated again (10 rows) beside the other four races, and seeds the
+  baseline itself (2025-26: 582 players over its 1,231 games).
+
+### deps: align pins + actions with FPL-Analytics (pandas 3.1.1, streamlit 1.67, pytest 9.2, ruff 0.17.6, plotly 7.2)
+
+Same toolchain promise the requirements header states, moved to exactly
+the versions FPL-Analytics' dependency bump verified end-to-end (its
+group PR merged green, offline + live suites): pandas 3.0.5 -> 3.1.1,
+numpy 2.5.3 -> 2.5.5, streamlit 1.63.0 -> 1.67.0, pytest 8.4.2 -> 9.2.0,
+plotly 7.1.0 -> 7.2.0, ruff 0.16.8 -> 0.17.6.
+
+- **PuLP stays at 3.3.2 deliberately**: 4.x is an API rewrite
+  (`LpVariable.dicts`, `PULP_CBC_CMD` and `LpStatus` removed, CBC moved
+  to the `pulp[cbc]` extra) and this repo's optimizer runs the same
+  solve path FPL's does -- migrating is its own change with its own
+  verification, not a pin sweep.
+- **Dependabot added** (pip + github-actions, weekly, grouped -- the
+  same setup FPL-Analytics runs), with the pulp >=4 ignore above so the
+  migration stays a deliberate decision instead of a weekly red PR.
+- **All five workflows off the Node20-deprecated action majors**:
+  checkout v4 -> v7, setup-python v5 -> v7, upload-artifact v4 -> v7
+  (GitHub now forces those onto Node 24 and warns on every run).
+
 ## 2026-11-10
 
 ### fix(roy): the in-season ROY race had no rookies -- both debut sources gate at 41 GP

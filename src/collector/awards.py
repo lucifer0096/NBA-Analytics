@@ -839,7 +839,8 @@ def _ranked(rows: list, size: int = RACE_SIZE) -> list:
 
 
 def build_payload(season: str, raw_dir: str = None,
-                  league: str = "nba", rookies: set = None) -> dict:
+                  league: str = "nba", rookies: set = None,
+                  season_aggregates: dict = None) -> dict:
     """Everything data/dashboard_awards.json carries, or {} when the season
     has no collected games (caller keeps the previous file untouched).
 
@@ -849,7 +850,17 @@ def build_payload(season: str, raw_dir: str = None,
     its four races: box scores alone can't tell a rookie from a ten-year
     vet, and guessing from first appearance in the collected window would
     crown 2010 call-ups as rookies. An empty set is a real answer too --
-    the race lands, empty, and the dashboard says so."""
+    the race lands, empty, and the dashboard says so.
+
+    `season_aggregates` -- {season_label: {"min_games", "players"}} of
+    seasons already summed from collected box scores, read AND written
+    in place. Read: the daily CI checkout collects the CURRENT season
+    only, so the prior season's box scores are unreadable there -- the
+    committed snapshot of that (completed) season feeds MIP instead of
+    leaving the race empty all year. A finished season's aggregates are
+    frozen facts, so the baseline never goes stale. Written: this
+    season's own aggregates, so the next season's flip finds a prior
+    baseline even in a checkout that can't read box scores back."""
     raw = raw_dir or leagues.raw_dir(league)
     players = aggregate_players(season, raw_dir=raw, league=league)
     if not players:
@@ -860,11 +871,23 @@ def build_payload(season: str, raw_dir: str = None,
 
     prev_label = previous_season(season, league)
     season_re = leagues.season_dir_re(league)
+    prev_ok = bool(season_re.fullmatch(prev_label))
     prev_players = (aggregate_players(prev_label, raw_dir=raw, league=league)
-                    if season_re.fullmatch(prev_label) else [])
-    prev_records = (team_records(prev_label, raw_dir=raw, league=league)
-                    if prev_players else {})
-    min_gp_prev = min_games_for(max_games_played(prev_records))
+                    if prev_ok else [])
+    prev_from_raw = bool(prev_players)
+    if prev_from_raw:
+        prev_records = team_records(prev_label, raw_dir=raw, league=league)
+        min_gp_prev = min_games_for(max_games_played(prev_records))
+    else:
+        # Prior season's box scores unreadable in this checkout (the daily
+        # CI run collects the current season only): the committed
+        # aggregates of that completed season are the same sums over the
+        # same box scores, so MIP still computes instead of sitting empty
+        # all year. No matching snapshot -> the honest empty state below.
+        snapshot = (season_aggregates or {}).get(prev_label) \
+            if prev_ok else None
+        prev_players = (snapshot or {}).get("players") or []
+        min_gp_prev = int((snapshot or {}).get("min_games") or 0)
 
     races = {
         "mvp": mvp_rows(players, records, min_gp),
@@ -874,6 +897,15 @@ def build_payload(season: str, raw_dir: str = None,
     }
     if rookies is not None:
         races["roy"] = roy_rows(players, rookies, min_gp)
+    if season_aggregates is not None:
+        # Publish this season's own sums (and a freshly summed prior
+        # season) for the runs that can't read those box scores back --
+        # the refresh prunes the map to the two seasons MIP needs.
+        if prev_from_raw:
+            season_aggregates[prev_label] = {"min_games": min_gp_prev,
+                                             "players": prev_players}
+        season_aggregates[season] = {"min_games": min_gp,
+                                     "players": players}
     return {
         "season": season,
         "prev_season": prev_label if prev_players else None,

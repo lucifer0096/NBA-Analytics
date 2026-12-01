@@ -705,6 +705,55 @@ def test_build_payload_envelope(tmp_path):
     assert len(pts) == 4                             # DNP guy excluded
 
 
+def test_build_payload_mip_baseline_from_committed_aggregates(tmp_path):
+    """The daily CI checkout collects the CURRENT season only, so the prior
+    season's box scores are unreadable there -- without a fallback MIP sat
+    empty all year while the race existed. A committed snapshot of that
+    (completed) season -- the same sums over the same box scores -- feeds
+    the race instead, and the build republishes its OWN season's aggregates
+    so the next season's flip finds a baseline in a checkout that can't
+    read box scores back either."""
+    games = {}
+    for i in range(1, 5):
+        games[i] = [_box(1, "Riser", "BOS", minutes=30, pts=20, reb=5,
+                         oreb=1, dreb=4, ast=4, stl=1, blk=0, to=3,
+                         fgm=8, fga=16, ftm=2, fta=4, pf=2)]
+    _write_games(tmp_path, "2012-13", games)
+    _write_schedule(tmp_path, "2012-13", [
+        ("STATUS_FINAL", "BOS", "NYK", "110.0", "100.0")
+        for _ in range(4)])
+
+    # 2011-12 has NO files in this checkout: only the snapshot.
+    prev = {"player_id": 1, "player_name": "Riser", "team_abbrev": "BOS",
+            "gp": 40, "starts": 30, "minutes": 1200,
+            "pts": 400, "reb": 160, "oreb": 40, "dreb": 120, "ast": 80,
+            "stl": 40, "blk": 0, "to": 80, "fgm": 160, "fga": 360,
+            "fg3m": 0, "fg3a": 0, "ftm": 40, "fta": 80, "pf": 80,
+            "plus_minus": 0}
+    aggregates = {"2011-12": {"min_games": 20, "players": [prev]}}
+
+    payload = awards.build_payload("2012-13", raw_dir=str(tmp_path),
+                                   season_aggregates=aggregates)
+    assert payload["prev_season"] == "2011-12"   # baseline found, not raw
+    mip = payload["races"]["mip"]
+    assert [r["player_name"] for r in mip] == ["Riser"]
+    assert mip[0]["gp_prev"] == 40
+    # 17.64 Game Score per 36 now (58.8 over 120 min) vs 8.28 then
+    # (276 over 1,200 min) -- the GMSC_WEIGHTS sums, not a stubbed number.
+    assert mip[0]["score"] == 9.36
+
+    # In-place publish: this season's own sums landed (the flip's future
+    # baseline), while the prior snapshot this run never read stays as-is.
+    assert aggregates["2011-12"]["players"] == [prev]
+    assert [p["player_id"] for p in aggregates["2012-13"]["players"]] == [1]
+    assert aggregates["2012-13"]["min_games"] == payload["min_games"]
+
+    # No snapshot for the prior season -> the honest empty race, unchanged.
+    plain = awards.build_payload("2012-13", raw_dir=str(tmp_path))
+    assert plain["prev_season"] is None
+    assert plain["races"]["mip"] == []
+
+
 def test_season_start_year_reads_both_label_shapes():
     """A season's START year is the rookie clock for both leagues: the
     NBA's split labels key off their first four digits, the WNBA's

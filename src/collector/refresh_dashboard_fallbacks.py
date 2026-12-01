@@ -756,7 +756,10 @@ def refresh_awards(seasons_to_try: list) -> dict:
     is preserved, and when raw coverage is incomplete the window pool comes
     from the committed dashboard_players file projection instead of the
     local box scan. Envelope shape: {"seasons": {label: payload}, "window",
-    "games_by_season", "alltime", "goat", "career_note"}."""
+    "games_by_season", "alltime", "goat", "career_note",
+    "season_aggregates"} -- the last one is the two-season MIP baseline
+    (current + prior player sums) that keeps the race alive in a checkout
+    holding only the current season's box scores."""
     import glob
 
     import awards
@@ -841,13 +844,15 @@ def refresh_awards(seasons_to_try: list) -> dict:
               "profile fetch")
 
     season_payloads = []
+    aggregates = dict(prior.get("season_aggregates") or {})
     for season in labels:
         rookies = ({pid for pid, debut in debut_of.items()
                     if debut == awards.season_start_year(season)}
                    if debut_of else None)
         try:
             payload = awards.build_payload(season, league=LEAGUE,
-                                           rookies=rookies)
+                                           rookies=rookies,
+                                           season_aggregates=aggregates)
         except Exception as exc:  # noqa: BLE001 -- one bad season must not kill the build
             print(f"  WARNING [{season}]: awards build failed "
                   f"({type(exc).__name__}: {exc}) -- keeping its previous payload")
@@ -883,6 +888,13 @@ def refresh_awards(seasons_to_try: list) -> dict:
     envelope["seasons"] = merged_seasons
     envelope["games_by_season"] = {
         **(prior.get("games_by_season") or {}), **_games_by_season()}
+    # MIP's prior-season baseline: only the current season (which becomes
+    # NEXT season's prior at the flip) and its predecessor are ever read
+    # back, so prune to those two instead of accumulating every rebuilt
+    # season's player sums in the envelope forever.
+    keep = {current, awards.previous_season(current, LEAGUE)}
+    envelope["season_aggregates"] = {
+        label: snap for label, snap in aggregates.items() if label in keep}
     path = _dash("dashboard_awards.json")
     _write(path, _stamp(envelope, "local"))
     if hist:
