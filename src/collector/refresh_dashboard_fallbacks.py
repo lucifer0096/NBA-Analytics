@@ -21,6 +21,9 @@ tabs read, committed here (the same pattern as FPL-Analytics' refresh script):
                                      all-NBA-history all-time boards, GOAT
                                      ladder (official honours) and the
                                      per-season games-collected inventory
+    data/dashboard_hotform.json      who's-hot board: each player's last-N
+                                     Game Score vs his own season mean (the
+                                     app can't scan the raw box scores)
     data/dashboard_players.json      Player Profile index: career lines,
                                      per-season logs, official honours and
                                      GOAT ranks for every notable player
@@ -989,6 +992,35 @@ def refresh_projections(season: str, horizon_days: int = 21) -> dict:
         return {}
 
 
+def refresh_hotform(season: str) -> dict:
+    """Who's-hot board: each player's last-window Game Score vs his own
+    season mean, from the CURRENT season's collected box scores.
+
+    The deployed app cannot scan ~2,000 raw game files, so the rolling
+    window is computed here and committed (same reason as the awards
+    races). An EMPTY result is written as an empty board carrying the
+    season rather than leaving the previous file in place: a stale hot
+    list from another season shown as "now" would mislead, whereas an
+    empty board lets the dashboard say honestly that nobody has met the
+    sample floor yet (never an invented ranking).
+    """
+    import awards
+
+    rows = awards.hot_form(season, league=LEAGUE)
+    payload = _stamp({
+        "season": season,
+        "window": awards.HOTFORM_WINDOW,
+        "min_gp": awards.HOTFORM_MIN_GP,
+        "min_window": awards.HOTFORM_MIN_WINDOW,
+        "top": awards.HOTFORM_TOP,
+        "formula": awards.gmsc_formula_text(),
+        "players": rows,
+    }, "local")
+    path = _dash("dashboard_hotform.json")
+    _write(path, payload)
+    return payload
+
+
 def main(argv=None) -> None:
     """Refresh one league per pass (default NBA); pass --league nba wnba to
     do both in one process, which is what the daily workflow runs."""
@@ -1013,6 +1045,10 @@ def main(argv=None) -> None:
         refresh_positions()
         refresh_leaderboards(candidates)
         refresh_awards(candidates)
+        # Who's-hot board off the current season's box scores (rolling
+        # Game Score window); written even when empty so a stale hot list
+        # can never masquerade as this season's.
+        refresh_hotform(current)
         # Near-term projections for the deployed app -- silently skipped
         # until train.py has produced models/proj_model.txt (bootstrap
         # state) or when refreshing the WNBA (NBA-trained model only).

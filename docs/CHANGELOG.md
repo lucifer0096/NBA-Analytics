@@ -7,6 +7,39 @@ green and CI green.
 
 ## 2026-12-01
 
+### feat(hotform): a who's-hot board from the accumulated box scores
+
+New **🔥 Hot form** section on the Awards Ladder: each qualifying
+player's mean Hollinger Game Score over his last up-to-10 games against
+**his own** season mean, sorted hottest first, with the ▲/▼ delta under
+the headline number. This is the accumulated in-season data paying off --
+17 seasons of box scores exist, but nothing on the dashboard answered
+"who is playing well right now", only "who is having a good season".
+
+- **Self-comparison, never league-wide**: the delta is the player's
+  recent window minus his own season norm, and the caption says so, so a
+  cold star can read ▼ while still being the better player.
+- **Sample floor is visible and enforced**: ≥5 counted games this season
+  AND ≥3 inside the window, so a two-game burst cannot top the board;
+  did-not-play games don't count (the awards build's semantics). The
+  top-25 cap and the window size are stated in the caption.
+- **Computed where the data is**: the deployed app cannot scan ~2,000 raw
+  box-score files, so `refresh_dashboard_fallbacks.py` writes
+  `data/dashboard_hotform.json` (new), and the caption reads every
+  threshold and the Game Score formula *from that file* -- one source of
+  truth, so the UI can never imply a different bar than the collector
+  used. Game Score is `GMSC_WEIGHTS`, the same weights the award races
+  use, so the board and the ladders price the box score identically.
+- **Never a stale or wrong-season list**: the file carries only the
+  season being played; selecting a finished season prints an honest note,
+  and an empty result is written as an empty board (not left stale) so
+  the dashboard says "nobody has met the sample floor yet" instead of
+  showing last year's hot names under this year's label.
+- Three collector tests (rolling window math, sample floor + DNP
+  counting, empty/corrupt survival) + one app test asserting the section
+  and its file-sourced thresholds reach the screen (255 passed, ruff
+  clean).
+
 ### feat(awards): one race-trend selector covers all five races
 
 The Awards Ladder drew score-over-time charts for **MVP and ROY only**,

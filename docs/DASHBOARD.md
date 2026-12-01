@@ -280,6 +280,22 @@ per league, with that league's season and data.
    carries; top 6 of the latest, absent scores
    left as gaps). With fewer than two snapshots it degrades to a caption
    saying exactly that -- movement and trends are never invented.
+   After the stat-leaders strip sits the **hot-form board** ("🔥 Hot
+   form"): each qualifying player's mean Game Score over his last up-to-10
+   games against **his own** season mean, sorted hottest first, with the
+   ▲/▼ delta under the headline number (always a self-comparison, never a
+   league-wide ranking). The rolling window can't be rebuilt on Streamlit
+   Cloud (it would need ~2,000 raw box-score files), so
+   `refresh_dashboard_fallbacks.py` computes and commits it as
+   `data/dashboard_hotform.json`, and every threshold in the caption --
+   the window, the ≥5-GP season floor, the ≥3-games-in-window floor, the
+   top-25 cap and the Game Score formula itself -- is read from that file
+   so the UI can never imply a different bar than the collector used.
+   The file carries exactly ONE season (the one being played), so
+   selecting a finished season prints an honest note instead of showing
+   another year's hot list under the wrong label, and a season where
+   nobody meets the floor renders an empty board with that caption --
+   never an invented ranking.
    Between the races and the stat leaders sits the
    **official-vs-algorithm scorecard**: one row per race (MVP, DPOY,
    6th Man, MIP, ROY) pairing the
@@ -496,6 +512,7 @@ rule applied to whole folders).
 | `data/dashboard_schedule.json` | same (thin season index: labels + game counts + current season) | Sidebar default season, schedule fallback messages |
 | `data/dashboard_positions.json` | same (local position map) | Court View formation |
 | `data/dashboard_awards.json` | same (local award math: every collected season's races/leaders, all-time boards, all-history GOAT ladder) | KPI scoring leader, Awards Ladder, Court View, All-Time Stats, GOAT Rankings |
+| `data/dashboard_hotform.json` | same (who's-hot board: last-window Game Score vs each player's own season mean, current season only) | Awards Ladder "🔥 Hot form" |
 | `data/dashboard_players.json` | same (`history.py` all-history index: careers, honours, GOAT ranks, position/jersey, per-season Finals MVP winners, official race winners) | Player Profile, Awards Ladder (Finals MVP tracker, official-vs-algorithm verdicts) |
 | `data/races/{season}.json` | same (daily race snapshots: one per UTC day, written only while a race moves; a finished season freezes after its first) | Ladder movement arrows, race-trend chart (all five races) |
 | `data/processed/dashboard_leaderboards.json` | same (local totals + shooting splits) | committed artifact only; no page reads it since Season Leaders was removed |

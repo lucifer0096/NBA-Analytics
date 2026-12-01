@@ -719,6 +719,43 @@ def leader_row_html(row: dict, stat: str, league: str = "nba") -> str:
             f'</div>')
 
 
+def hotform_row_html(row: dict, league: str = "nba") -> str:
+    """One who's-hot board row (same look as the race/leader rows): medal,
+    headshot, name + team logo, the season baseline + window size as the
+    meta line, the rolling-window Game Score as the headline with the
+    delta against the player's OWN season mean under it (green ▲ hotter
+    than his norm, red ▼ colder -- always a self-comparison, never a
+    league-wide one).
+
+    IMPORTANT: single logical line, no leading indentation anywhere in the
+    string (the Markdown-before-HTML trap documented on race_row_html):
+    the adjacent f-string literals concatenate into ONE line at runtime."""
+    rank = int(row.get("rank") or 0)
+    medal = {1: "🥇", 2: "🥈", 3: "🥉"}.get(rank, str(rank))
+    name = html.escape(str(row.get("player_name") or "Unknown"))
+    team = str(row.get("team_abbrev") or "")
+    window_gmsc = float(row.get("window_gmsc") or 0)
+    season_gmsc = float(row.get("season_gmsc") or 0)
+    delta = float(row.get("delta") or 0)
+    window = int(row.get("window") or 0)
+    gp = int(row.get("gp") or 0)
+    delta_html = (f'<span class="na-mv '
+                  f'{"na-up" if delta > 0 else "na-down"}">'
+                  f'{"▲" if delta > 0 else "▼"}'
+                  f'{abs(delta):.1f}</span>')
+    meta = (f"season {season_gmsc:.1f} GmSc · last {window} games · "
+            f"{gp} GP")
+    return (f'<div class="na-race-row">'
+            f'<div class="na-rank">{medal}</div>'
+            f'{headshot_html(row.get("player_id"), team, 44, league)}'
+            f'<div class="na-rbody">'
+            f'<div class="na-rname">{name}{team_logo_html(team, 16, league)}</div>'
+            f'<div class="na-rmeta">{meta}</div>'
+            f'</div>'
+            f'<div class="na-rscore">{window_gmsc:.1f}{delta_html}</div>'
+            f'</div>')
+
+
 def court_card_html(row: dict, bucket: str, stat: str,
                     league: str = "nba") -> str:
     """One Court View player card: headshot over team-logo fallback, name,
@@ -2158,6 +2195,38 @@ def load_awards(season: str = None, league: str = "nba") -> tuple:
     note = (f"Computed from collected box scores, as of {stamp}" if stamp
             else "Computed from collected box scores")
     return (data, note)
+
+
+@st.cache_data(ttl=300, show_spinner=False)
+def load_hotform(season: str = None, league: str = "nba") -> tuple:
+    """(rows, meta, note) -- who's-hot board from
+    data/dashboard_hotform.json: each player's mean Game Score over his
+    last N games vs his own season mean, computed from the CURRENT
+    season's collected box scores by refresh_dashboard_fallbacks.py (the
+    deployed app cannot scan ~2,000 raw game files itself).
+
+    The file carries exactly ONE season -- the one being played -- so a
+    request for any other season gets an empty board and an honest note,
+    never a stale hot list under the wrong label. `meta` repeats the
+    window/sample thresholds the collector used, so the UI's caption
+    states them verbatim instead of hardcoding a second copy."""
+    payload = _read_fallback("dashboard_hotform.json", league)
+    if not payload:
+        return ([], {}, "No committed hot-form data yet: computed where "
+                        "raw box scores exist (refresh_dashboard_fallbacks.py)")
+    meta = {k: payload.get(k) for k in
+            ("season", "window", "min_gp", "min_window", "top", "formula")}
+    stamp = payload.get("_generated_utc")
+    note = (f"Computed from collected box scores, as of {stamp}" if stamp
+            else "Computed from collected box scores")
+    rows = payload.get("players") or []
+    if season and str(season) != str(payload.get("season")):
+        return ([], meta,
+                f"Hot form tracks the season being played "
+                f"({payload.get('season', '—')}), not {season}: switch the "
+                "season selector to see it (it is never rebuilt for a "
+                "finished season)")
+    return (rows, meta, note)
 
 
 @st.cache_data(ttl=300, show_spinner=False)

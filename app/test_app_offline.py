@@ -289,6 +289,35 @@ def test_awards_tab_trend_selector_covers_all_five_races(offline_espn):
                 or "ladder above" in captions), captions
 
 
+def test_awards_tab_hot_form_board_or_honest_shortfall(offline_espn):
+    """The who's-hot board renders on the Awards Ladder for the season it
+    tracks (the one being played -- the sidebar's default): real rows with
+    the self-delta captions when players meet the sample floor, or the
+    honest 'nobody qualifies yet' caption when none do. It must never show
+    another season's hot list under this season's label."""
+    hot_path = REPO_ROOT / "data" / "dashboard_hotform.json"
+    if not hot_path.exists():
+        pytest.skip("dashboard_hotform.json not committed yet")
+    at = _render("app/app.py", offline_espn)
+    # Default season is the one being played, which is what hot form tracks.
+    assert not at.exception, f"page raised: {at.exception}"
+    captions = " ".join(str(c.value) for c in at.caption)
+    text = f"{_markdown_text(at)} {captions}"
+    assert "Hot form" in text, "the hot-form section never reached the screen"
+    # Every threshold in the caption comes from the committed file, so the
+    # board can never imply a stricter/looser floor than the collector used.
+    payload = json.loads(hot_path.read_text(encoding="utf-8"))
+    rows = payload.get("players") or []
+    if rows:
+        assert str(payload["min_gp"]) in captions
+        assert str(payload["window"]) in captions
+        assert payload["formula"] in captions
+        # At least the top row's name reaches the screen.
+        assert str(rows[0]["player_name"]) in text
+    else:
+        assert "nobody has met the sample floor" in captions
+
+
 def test_home_awards_tab_roy_race_progression_and_verdict(offline_espn):
     """Full MVP parity for the ROY race on the Awards Ladder, all off the
     committed payload: the race block with its verbatim formula, the

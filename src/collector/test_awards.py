@@ -306,6 +306,107 @@ def test_aggregate_players_skips_corrupt_box_score(tmp_path, capsys):
     assert "skipped 2 unreadable box score" in capsys.readouterr().out
 
 
+def _write_dated_games(tmp_path, season, games):
+    """{game_id: (date, [player rows])} -> raw-shaped box scores carrying
+    the date hot_form needs to order the rolling window (the plain
+    _write_games fixture omits it)."""
+    gdir = tmp_path / season / "games"
+    gdir.mkdir(parents=True, exist_ok=True)
+    for gid, (date, rows) in games.items():
+        for row in rows:
+            row.setdefault("date", date)
+        (gdir / f"{gid}.json").write_text(
+            json.dumps({"players": rows}), encoding="utf-8"
+        )
+
+
+def test_hot_form_rolls_last_window_against_season_mean(tmp_path):
+    """The who's-hot board prices a player's RECENT Game Score against his
+    OWN season mean: the window is his last HOTFORM_WINDOW games in date
+    order, delta = window - season, sorted hottest first. A hot stretch
+    must move the delta positive and a cold one negative -- the comparison
+    is always against himself, never a league-wide ranking."""
+    games = {}
+    for n in range(12):
+        # Only pts is nonzero, so Game Score == pts exactly.
+        hot_pts = 10 if n < 2 else 30     # cold early, hot late
+        cold_pts = 30 if n < 10 else 10   # hot early, cold late
+        games[100 + n] = (
+            f"2018-10-{1 + n:02d}T00:00Z",
+            [_box(1, "Hot", "BOS", pts=hot_pts),
+             _box(2, "Cold", "CLE", pts=cold_pts)],
+        )
+    _write_dated_games(tmp_path, "2018-19", games)
+
+    rows = awards.hot_form("2018-19", raw_dir=str(tmp_path))
+
+    assert [r["player_name"] for r in rows] == ["Hot", "Cold"]
+    hot, cold = rows
+    # Window = last 10 of 12 games: Hot's last 10 are all 30.
+    assert (hot["gp"], hot["window"]) == (12, 10)
+    assert hot["window_gmsc"] == 30.0
+    assert hot["season_gmsc"] == round(320 / 12, 2)   # 26.67
+    assert hot["delta"] == round(30 - 320 / 12, 2)    # +3.33
+    assert hot["team_abbrev"] == "BOS"
+    # Cold's window holds 8x30 + 2x10 = 26.0, below his own 26.67 norm.
+    assert cold["window_gmsc"] == 26.0
+    assert cold["season_gmsc"] == round(320 / 12, 2)
+    assert cold["delta"] == round(26.0 - 320 / 12, 2)  # -0.67
+    assert cold["team_abbrev"] == "CLE"
+
+
+def test_hot_form_enforces_sample_floor_and_ignores_dnp(tmp_path):
+    """Nobody under HOTFORM_MIN_GP COUNTED games is published -- a two-game
+    burst must not top the board -- did-not-play games don't count toward
+    that floor, and a season with no qualifying player yields an empty
+    board rather than an invented ranking."""
+    games = {}
+    # Short: 4 games played (< 5) -> excluded.
+    for n in range(4):
+        games[200 + n] = (f"2018-11-{1 + n:02d}T00:00Z",
+                          [_box(3, "Short", "NYK", pts=40)])
+    # Dnp-padded: 6 games on disk but only 4 counted (2 DNP) -> excluded.
+    for n in range(6):
+        games[210 + n] = (
+            f"2018-12-{1 + n:02d}T00:00Z",
+            [_box(4, "DnpPadded", "MIA", pts=40, dnp=(n >= 4))],
+        )
+    # Just over the floor: 5 counted games -> published.
+    for n in range(5):
+        games[220 + n] = (f"2019-01-{1 + n:02d}T00:00Z",
+                          [_box(5, "Qualified", "LAL", pts=20)])
+    _write_dated_games(tmp_path, "2018-19", games)
+
+    rows = awards.hot_form("2018-19", raw_dir=str(tmp_path))
+
+    assert [r["player_name"] for r in rows] == ["Qualified"]
+    assert rows[0]["gp"] == 5 and rows[0]["window"] == 5
+
+
+def test_hot_form_empty_and_corrupt_box_scores(tmp_path, capsys):
+    """No collected games -> no rows (the dashboard renders the honest
+    'nobody qualifies' caption). One truncated or wrong-shaped file is
+    skipped with a warning, never fatal -- same survival rule as the
+    awards build, since hot_form reads the same files."""
+    assert awards.hot_form("2099-00", raw_dir=str(tmp_path)) == []
+
+    _write_dated_games(tmp_path, "2018-19", {
+        10 + n: (f"2018-10-{1 + n:02d}T00:00Z",
+                 [_box(1, "Star", "BOS", pts=25)])
+        for n in range(5)
+    })
+    gdir = tmp_path / "2018-19" / "games"
+    (gdir / "2.json").write_text('{"players": [{"player_id": 3, ',
+                                 encoding="utf-8")  # truncated JSON
+    (gdir / "3.json").write_text('[1, 2]', encoding="utf-8")  # wrong shape
+
+    rows = awards.hot_form("2018-19", raw_dir=str(tmp_path))
+
+    # The one good player's five identical games still publish.
+    assert [(r["player_name"], r["gp"]) for r in rows] == [("Star", 5)]
+    assert "skipped 2 unreadable box score" in capsys.readouterr().out
+
+
 def test_leader_rows_carry_shooting_splits_and_3pm_board():
     players = [_player(1, "Sniper", "BOS", gp=10, pts=100, fgm=40, fga=80,
                        fg3m=20, fg3a=50, minutes=300),

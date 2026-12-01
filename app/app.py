@@ -1071,6 +1071,43 @@ def _render_league(league: str, season: str, tab_labels: list) -> None:
                     "FG/3P splits + FG% come straight from the collected box scores."
                 )
 
+        # Who's hot: each player's RECENT Game Score against his OWN
+        # season mean. Committed by refresh_dashboard_fallbacks.py (the
+        # app cannot scan ~2,000 raw box-score files), so every number
+        # and threshold below comes from the file -- nothing hardcoded
+        # that could drift from the collector's math.
+        hot_rows, hot_meta, hot_note = shared.load_hotform(season, league)
+        hot_season = str(hot_meta.get("season") or "")
+        if hot_season and hot_season != str(season):
+            # Honest shortfall: the board exists but tracks another
+            # season (the selector is on a finished one). Never show
+            # it under this label.
+            st.caption(hot_note)
+        elif not hot_rows:
+            shared.section("🔥 Hot form (recent vs season)")
+            st.caption(
+                f"{hot_note} — nobody has met the sample floor yet "
+                f"(≥{hot_meta.get('min_gp', '?')} games played and "
+                f"≥{hot_meta.get('min_window', '?')} inside the "
+                f"{hot_meta.get('window', '?')}-game window)."
+            )
+        else:
+            shared.section("🔥 Hot form (recent vs season)")
+            for i, row in enumerate(hot_rows, start=1):
+                st.markdown(shared.hotform_row_html(
+                    {**row, "rank": i}, league),
+                    unsafe_allow_html=True)
+            window = hot_meta.get("window", "?")
+            st.caption(
+                f"Mean Game Score over each player's last up-to-{window} "
+                f"games vs his own season mean (the ▲/▼ is that "
+                "self-difference, not a league ranking) · "
+                f"≥{hot_meta.get('min_gp', '?')} GP and "
+                f"≥{hot_meta.get('min_window', '?')} games in the window "
+                f"to qualify · top {hot_meta.get('top', '?')} shown · "
+                f"{hot_meta.get('formula', 'Game Score')} · {hot_note}"
+            )
+
         # Official Finals MVP tracker: ESPN's own award index (official
         # history, unlike the homegrown races above) -- current season
         # first, one row per season the award exists, pending until the

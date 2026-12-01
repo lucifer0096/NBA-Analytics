@@ -390,6 +390,101 @@ def aggregate_players(season: str, raw_dir: str = None,
     return out
 
 
+# Hot-form board ("who's hot"): a player's RECENT Game Score against his
+# own season average. The window is deliberately small and the sample
+# floor deliberately visible -- a 2-game burst must not top the board.
+HOTFORM_WINDOW = 10      # most recent games in the rolling window
+HOTFORM_MIN_GP = 5       # season games played to qualify at all
+HOTFORM_MIN_WINDOW = 3   # games inside the window a row must carry
+HOTFORM_TOP = 25         # rows published (sorted by window Game Score)
+
+
+def hot_form(season: str, raw_dir: str = None, league: str = "nba") -> list:
+    """Mean Hollinger Game Score over each player's last HOTFORM_WINDOW
+    games vs his season mean, sorted by the rolling mean (hottest first).
+
+    Honest by construction, and the dashboard's caption repeats each of
+    these: the window is "up to the N most recent games PLAYED" (fewer
+    when he has played fewer, and the row says how many), a row needs
+    HOTFORM_MIN_GP season games AND at least HOTFORM_MIN_WINDOW games
+    inside the window, and the baseline is the season mean over those
+    same box scores -- so the delta is "hot lately vs his own norm",
+    never a league-wide comparison. Did-not-play games don't count
+    (aggregate_players' semantics). Game Score itself is GMSC_WEIGHTS,
+    the same weights the award races price the box score with, and the
+    rendered formula comes from gmsc_formula_text() so caption and math
+    cannot drift. A corrupt box-score file is skipped with a warning,
+    never fatal.
+    """
+    raw = raw_dir or leagues.raw_dir(league)
+    files = sorted(glob.glob(os.path.join(raw, season, "games", "*.json")))
+    if not files:
+        return []
+
+    players: dict = {}
+    skipped = 0
+    for path in files:
+        try:
+            with open(path, encoding="utf-8") as f:
+                payload = json.load(f)
+            rows = payload.get("players") or []
+            if not isinstance(rows, list):
+                raise ValueError("players field is not a list")
+            for row in rows:
+                if row.get("did_not_play"):
+                    continue
+                pid = row["player_id"]
+                entry = players.get(pid)
+                if entry is None:
+                    entry = players[pid] = {
+                        "player_id": pid,
+                        "player_name": row.get("player_name"),
+                        "_teams": Counter(),
+                        "_lines": [],
+                    }
+                if row.get("team_abbrev"):
+                    entry["_teams"][row["team_abbrev"]] += 1
+                entry["_lines"].append((str(row.get("date") or ""),
+                                        _gmsc_total(row)))
+        except (OSError, ValueError, TypeError, KeyError, AttributeError,
+                json.JSONDecodeError):
+            skipped += 1
+            continue
+
+    if skipped:
+        print(f"  WARNING [{season}]: skipped {skipped} unreadable box "
+              "score file(s) -- re-fetched by the next snapshot run")
+
+    out = []
+    for entry in players.values():
+        # Chronological order, then the newest HOTFORM_WINDOW games form
+        # the window (a player who has played fewer keeps them all).
+        lines = sorted(entry.pop("_lines"), key=lambda pair: pair[0])
+        season_gp = len(lines)
+        if season_gp < HOTFORM_MIN_GP:
+            continue
+        window = lines[-HOTFORM_WINDOW:]
+        if len(window) < HOTFORM_MIN_WINDOW:
+            continue
+        season_gmsc = sum(v for _, v in lines) / season_gp
+        window_gmsc = sum(v for _, v in window) / len(window)
+        counts = entry.pop("_teams")
+        out.append({
+            "player_id": entry["player_id"],
+            "player_name": entry["player_name"],
+            "team_abbrev": counts.most_common(1)[0][0] if counts else None,
+            "gp": season_gp,
+            "window": len(window),
+            "window_gmsc": round(window_gmsc, 2),
+            "season_gmsc": round(season_gmsc, 2),
+            "delta": round(window_gmsc - season_gmsc, 2),
+        })
+
+    out.sort(key=lambda r: (-r["window_gmsc"], -r["delta"],
+                            r["player_name"] or ""))
+    return out[:HOTFORM_TOP]
+
+
 def team_records(season: str, raw_dir: str = None,
                  league: str = "nba") -> dict:
     """Team W-L and points allowed per game from the season's final games.
