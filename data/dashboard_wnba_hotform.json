@@ -1,0 +1,11 @@
+{
+ "season": "2027",
+ "window": 10,
+ "min_gp": 5,
+ "min_window": 3,
+ "top": 25,
+ "formula": "Game Score per game (pts + 0.4\u00b7fgm \u2212 0.7\u00b7fga \u2212 0.4\u00b7ftm + 0.4\u00b7fta + 0.7\u00b7oreb + 0.3\u00b7dreb + stl + 0.7\u00b7blk + 0.7\u00b7ast \u2212 0.4\u00b7pf \u2212 to)",
+ "players": [],
+ "_generated_utc": "2026-12-01T18:09:13Z",
+ "source": "local"
+}

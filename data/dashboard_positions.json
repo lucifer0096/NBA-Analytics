@@ -1561,6 +1561,12 @@
    "team_id": 29
   },
   {
+   "player_id": 4596528,
+   "player_name": "Lawson Lovering",
+   "position": "C",
+   "team_id": 29
+  },
+  {
    "player_id": 4683934,
    "player_name": "Jahmai Mashack",
    "position": "G",
@@ -2329,6 +2335,12 @@
    "team_id": 19
   },
   {
+   "player_id": 4397140,
+   "player_name": "Kevin Porter Jr.",
+   "position": "G",
+   "team_id": 19
+  },
+  {
    "player_id": 5239561,
    "player_name": "Jase Richardson",
    "position": "G",
@@ -2989,12 +3001,6 @@
    "team_id": 26
   },
   {
-   "player_id": 4065673,
-   "player_name": "Tony Bradley",
-   "position": "C",
-   "team_id": 26
-  },
-  {
    "player_id": 4683736,
    "player_name": "Kobe Bufkin",
    "position": "G",
@@ -3076,6 +3082,12 @@
    "player_id": 5105839,
    "player_name": "Brice Sensabaugh",
    "position": "F",
+   "team_id": 26
+  },
+  {
+   "player_id": 4432174,
+   "player_name": "Cam Thomas",
+   "position": "G",
    "team_id": 26
   },
   {
@@ -3193,6 +3205,6 @@
    "team_id": 27
   }
  ],
- "_generated_utc": "2026-12-01T01:35:57Z",
+ "_generated_utc": "2026-12-01T18:06:23Z",
  "source": "local"
 }
