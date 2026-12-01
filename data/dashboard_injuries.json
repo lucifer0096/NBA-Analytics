@@ -484,13 +484,6 @@
    "date": "2026-11-13T20:19Z"
   },
   {
-   "player_name": "Jordan Clarkson",
-   "team": "New York Knicks",
-   "status": "Day-To-Day",
-   "detail": "Clarkson (foot) is questionable for Tuesday's game in Chicago.",
-   "date": "2026-12-01T01:40Z"
-  },
-  {
    "player_name": "Andre Drummond",
    "team": "New York Knicks",
    "status": "Out",
@@ -792,6 +785,6 @@
    "date": "2026-07-30T20:11Z"
   }
  ],
- "_generated_utc": "2026-12-01T02:05:48Z",
+ "_generated_utc": "2026-12-01T01:35:55Z",
  "source": "espn"
 }

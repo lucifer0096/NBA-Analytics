@@ -1561,12 +1561,6 @@
    "team_id": 29
   },
   {
-   "player_id": 4596528,
-   "player_name": "Lawson Lovering",
-   "position": "C",
-   "team_id": 29
-  },
-  {
    "player_id": 4683934,
    "player_name": "Jahmai Mashack",
    "position": "G",
@@ -2332,12 +2326,6 @@
    "player_id": 5214637,
    "player_name": "Noah Penda",
    "position": "F",
-   "team_id": 19
-  },
-  {
-   "player_id": 4397140,
-   "player_name": "Kevin Porter Jr.",
-   "position": "G",
    "team_id": 19
   },
   {
@@ -3205,6 +3193,6 @@
    "team_id": 27
   }
  ],
- "_generated_utc": "2026-11-30T10:35:48Z",
+ "_generated_utc": "2026-12-01T01:35:57Z",
  "source": "local"
 }
