@@ -3,16 +3,16 @@
 # runs the same versions (Python 3.12+; numpy 2.5.x has no 3.11 wheels).
 #
 # Deliberately the same pins as FPL-Analytics (same author, same toolchain):
-# lightgbm==4.7.0, pandas==3.0.5, streamlit==1.63.0 etc. -- a change here
+# lightgbm==4.7.0, pandas==3.1.1, streamlit==1.67.0 etc. -- a change here
 # should normally be mirrored there.
 #
 # Do not edit by hand: change requirements.in (the ranges) and re-resolve.
 lightgbm==4.7.0
-numpy==2.5.3
-pandas==3.0.5
-plotly==7.1.0
+numpy==2.5.5
+pandas==3.1.1
+plotly==7.2.0
 PuLP==3.3.2
-pytest==8.4.2
+pytest==9.2.0
 pyarrow==25.0.1
 scikit-learn==1.9.1
-streamlit==1.63.0
+streamlit==1.67.0

@@ -45,7 +45,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           # Branch tip, not the default ${{ github.sha }}: for schedule and
           # workflow_dispatch runs that SHA is pinned when the run is
@@ -56,7 +56,7 @@ jobs:
           # start removes that race.
           ref: main
       - name: Set up Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v7
         with:
           python-version: "3.14"
           cache: pip
