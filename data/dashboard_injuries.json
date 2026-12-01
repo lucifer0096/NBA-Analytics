@@ -43,13 +43,6 @@
    "date": "2026-09-21T19:50Z"
   },
   {
-   "player_name": "Paul George",
-   "team": "Boston Celtics",
-   "status": "Day-To-Day",
-   "detail": "George (rest) has been ruled out for Monday's game against the Mavericks, Justin Turpin of WEEI.com reports.",
-   "date": "2026-12-01T04:24Z"
-  },
-  {
    "player_name": "Moritz Wagner",
    "team": "Brooklyn Nets",
    "status": "Out",
@@ -97,6 +90,13 @@
    "status": "Out",
    "detail": "Wilson (hand) is expected to miss four to six weeks, Shams Charania of ESPN reports.",
    "date": "2026-11-12T21:35Z"
+  },
+  {
+   "player_name": "James Harden",
+   "team": "Cleveland Cavaliers",
+   "status": "Day-To-Day",
+   "detail": "Harden (illness) is listed as questionable for Tuesday's game against the Pacers.",
+   "date": "2026-12-01T22:09Z"
   },
   {
    "player_name": "Norchad Omier",
@@ -155,53 +155,39 @@
    "date": "2026-11-26T23:53Z"
   },
   {
-   "player_name": "Spencer Jones",
-   "team": "Denver Nuggets",
-   "status": "Day-To-Day",
-   "detail": "Jones (thumb) has been ruled out for Monday's game at Detroit.",
-   "date": "2026-12-01T14:46Z"
-  },
-  {
-   "player_name": "Jamal Murray",
-   "team": "Denver Nuggets",
-   "status": "Day-To-Day",
-   "detail": "Murray (knee) is out for Monday's game against Detroit, Bennett Durando of The Denver Post reports.",
-   "date": "2026-12-01T04:09Z"
-  },
-  {
-   "player_name": "Aaron Gordon",
-   "team": "Denver Nuggets",
-   "status": "Day-To-Day",
-   "detail": "Gordon (knee/rest) has been ruled out for Monday's game against the Pistons, Bennett Durando of The Denver Post reports.",
-   "date": "2026-12-01T04:09Z"
-  },
-  {
-   "player_name": "DeMar DeRozan",
-   "team": "Denver Nuggets",
-   "status": "Day-To-Day",
-   "detail": "DeRozan (back) has been ruled out for Monday's game against Detroit, Bennett Durando of The Denver Post reports.",
-   "date": "2026-12-01T04:09Z"
-  },
-  {
    "player_name": "Christian Braun",
    "team": "Denver Nuggets",
    "status": "Day-To-Day",
-   "detail": "Braun (illness) has been ruled out for Monday's game against the Pistons, Bennett Durando of The Denver Post reports.",
-   "date": "2026-12-01T04:09Z"
+   "detail": "Braun (illness) is listed as questionable for Wednesday's game versus Philadelphia.",
+   "date": "2026-12-01T22:13Z"
+  },
+  {
+   "player_name": "Spencer Jones",
+   "team": "Denver Nuggets",
+   "status": "Out",
+   "detail": "Jones (thumb) has been ruled out for Wednesday's game against the 76ers.",
+   "date": "2026-12-01T22:08Z"
+  },
+  {
+   "player_name": "Cade Cunningham",
+   "team": "Detroit Pistons",
+   "status": "Out",
+   "detail": "Cunningham (knee) is listed as questionable for Wednesday's game versus Memphis.",
+   "date": "2026-12-01T22:22Z"
   },
   {
    "player_name": "Paul Reed",
    "team": "Detroit Pistons",
    "status": "Day-To-Day",
-   "detail": "Reed (wrist) has been ruled out for Monday's game against the Nuggets.",
-   "date": "2026-12-01T04:20Z"
+   "detail": "Reed (wrist) is questionable for Wednesday's game against the Grizzlies.",
+   "date": "2026-12-01T22:22Z"
   },
   {
    "player_name": "Kevin Huerter",
    "team": "Detroit Pistons",
    "status": "Day-To-Day",
-   "detail": "Huerter (calf) is out for Monday's meeting with the Nuggets.",
-   "date": "2026-12-01T04:19Z"
+   "detail": "Huerter (calf) is questionable for Wednesday's game against the Grizzlies.",
+   "date": "2026-12-01T22:22Z"
   },
   {
    "player_name": "Jalen Duren",
@@ -209,13 +195,6 @@
    "status": "Out",
    "detail": "Duren (hamstring) has been ruled out for Monday's game against the Nuggets.",
    "date": "2026-11-30T18:25Z"
-  },
-  {
-   "player_name": "Cade Cunningham",
-   "team": "Detroit Pistons",
-   "status": "Out",
-   "detail": "Cunningham (knee) has been ruled out for Monday's game against Denver.",
-   "date": "2026-11-30T18:20Z"
   },
   {
    "player_name": "Ebuka Okorie",
@@ -293,20 +272,6 @@
    "status": "Out",
    "detail": "VanVleet (rest) is out for Tuesday's game against Toronto.",
    "date": "2026-12-01T19:02Z"
-  },
-  {
-   "player_name": "T.J. McConnell",
-   "team": "Indiana Pacers",
-   "status": "Day-To-Day",
-   "detail": "McConnell (hamstring) is questionable for Tuesday's game against Cleveland.",
-   "date": "2026-11-30T22:18Z"
-  },
-  {
-   "player_name": "Tyrese Haliburton",
-   "team": "Indiana Pacers",
-   "status": "Out",
-   "detail": "Haliburton (hamstring) is probable for Tuesday's game against the Cavaliers.",
-   "date": "2026-11-30T22:02Z"
   },
   {
    "player_name": "Johnny Furphy",
@@ -393,20 +358,6 @@
    "date": "2026-11-07T17:24Z"
   },
   {
-   "player_name": "Giannis Antetokounmpo",
-   "team": "Miami Heat",
-   "status": "Day-To-Day",
-   "detail": "Antetokounmpo (leg) is listed as probable for Tuesday's game against the Hawks.",
-   "date": "2026-12-01T18:10Z"
-  },
-  {
-   "player_name": "Pelle Larsson",
-   "team": "Miami Heat",
-   "status": "Day-To-Day",
-   "detail": "Larsson (hip) is listed as questionable for Tuesday's game against the Hawks.",
-   "date": "2026-11-30T22:27Z"
-  },
-  {
    "player_name": "Jaime Jaquez Jr.",
    "team": "Milwaukee Bucks",
    "status": "Day-To-Day",
@@ -459,22 +410,29 @@
    "player_name": "Yves Missi",
    "team": "New Orleans Pelicans",
    "status": "Day-To-Day",
-   "detail": "Missi has been ruled out for Monday's game against the Kings due to left knee soreness.",
-   "date": "2026-12-01T04:28Z"
+   "detail": "Missi (knee) is listed as questionable for Wednesday's game against the Lakers.",
+   "date": "2026-12-01T22:37Z"
+  },
+  {
+   "player_name": "Bennedict Mathurin",
+   "team": "New Orleans Pelicans",
+   "status": "Day-To-Day",
+   "detail": "Mathurin (foot) is questionable for Wednesday's game against the Lakers.",
+   "date": "2026-12-01T22:36Z"
   },
   {
    "player_name": "Trey Murphy III",
    "team": "New Orleans Pelicans",
    "status": "Day-To-Day",
-   "detail": "Murphy (knees) has been ruled out for Monday's game against the Kings.",
-   "date": "2026-12-01T04:27Z"
+   "detail": "Murphy (knees) is probable for Wednesday's game against the Lakers.",
+   "date": "2026-12-01T22:35Z"
   },
   {
    "player_name": "Herbert Jones",
    "team": "New Orleans Pelicans",
    "status": "Day-To-Day",
-   "detail": "Jones (knee) has been ruled out for Monday's game against the Kings.",
-   "date": "2026-12-01T04:27Z"
+   "detail": "Jones (knee) is questionable for Wednesday's game against the Lakers.",
+   "date": "2026-12-01T22:34Z"
   },
   {
    "player_name": "Julian Reese",
@@ -792,6 +750,6 @@
    "date": "2026-07-30T20:11Z"
   }
  ],
- "_generated_utc": "2026-12-01T21:58:28Z",
+ "_generated_utc": "2026-12-01T23:08:50Z",
  "source": "espn"
 }
