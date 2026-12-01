@@ -1,6 +1,13 @@
 {
  "injuries": [
   {
+   "player_name": "Nickeil Alexander-Walker",
+   "team": "Atlanta Hawks",
+   "status": "Day-To-Day",
+   "detail": "Alexander-Walker is questionable for Tuesday's game against Miami due to an illness.",
+   "date": "2026-12-01T18:09Z"
+  },
+  {
    "player_name": "Jock Landale",
    "team": "Atlanta Hawks",
    "status": "Out",
@@ -90,6 +97,13 @@
    "status": "Out",
    "detail": "Wilson (hand) is expected to miss four to six weeks, Shams Charania of ESPN reports.",
    "date": "2026-11-12T21:35Z"
+  },
+  {
+   "player_name": "Norchad Omier",
+   "team": "Cleveland Cavaliers",
+   "status": "Out",
+   "detail": "Omier has agreed to a two-way contract with the Timberwolves, Michael Scotto of HoopsHype.com reports.",
+   "date": "2026-12-01T19:07Z"
   },
   {
    "player_name": "Nae'Qwan Tomlin",
@@ -267,18 +281,18 @@
    "date": "2026-10-16T16:11Z"
   },
   {
-   "player_name": "Fred VanVleet",
-   "team": "Houston Rockets",
-   "status": "Day-To-Day",
-   "detail": "VanVleet finished Saturday's 131-93 victory over the 76ers with 13 points (5-10 FG, 3-5 3Pt), three rebounds, three assists, one block and one steal over 23 minutes.",
-   "date": "2026-12-01T14:42Z"
-  },
-  {
    "player_name": "Isaiah Crawford",
    "team": "Houston Rockets",
-   "status": "Day-To-Day",
-   "detail": "Crawford (knee) has been ruled out for Monday's game against the Lakers due to a left knee hyperextension.",
-   "date": "2026-12-01T06:07Z"
+   "status": "Out",
+   "detail": "Crawford (knee) has been ruled out for Tuesday's game against Toronto.",
+   "date": "2026-12-01T19:05Z"
+  },
+  {
+   "player_name": "Fred VanVleet",
+   "team": "Houston Rockets",
+   "status": "Out",
+   "detail": "VanVleet (rest) is out for Tuesday's game against Toronto.",
+   "date": "2026-12-01T19:02Z"
   },
   {
    "player_name": "T.J. McConnell",
@@ -311,9 +325,9 @@
   {
    "player_name": "Yanic Konan Niederhauser",
    "team": "LA Clippers",
-   "status": "Day-To-Day",
-   "detail": "NBA writer Justin RussoNiederhauser (toe) is questionable for Tuesday's game against the Suns, Justin Russo reports.",
-   "date": "2026-12-01T00:03Z"
+   "status": "Out",
+   "detail": "Niederhauser (toe) has been downgraded to out for Tuesday's game against the Suns, Tomer Azarly of ClutchPoints.com reports.",
+   "date": "2026-12-01T19:05Z"
   },
   {
    "player_name": "Bradley Beal",
@@ -379,18 +393,18 @@
    "date": "2026-11-07T17:24Z"
   },
   {
+   "player_name": "Giannis Antetokounmpo",
+   "team": "Miami Heat",
+   "status": "Day-To-Day",
+   "detail": "Antetokounmpo (leg) is listed as probable for Tuesday's game against the Hawks.",
+   "date": "2026-12-01T18:10Z"
+  },
+  {
    "player_name": "Pelle Larsson",
    "team": "Miami Heat",
    "status": "Day-To-Day",
    "detail": "Larsson (hip) is listed as questionable for Tuesday's game against the Hawks.",
    "date": "2026-11-30T22:27Z"
-  },
-  {
-   "player_name": "Giannis Antetokounmpo",
-   "team": "Miami Heat",
-   "status": "Day-To-Day",
-   "detail": "Antetokounmpo (lower leg) is listed as questionable for Tuesday's game against Atlanta.",
-   "date": "2026-11-30T22:21Z"
   },
   {
    "player_name": "Jaime Jaquez Jr.",
@@ -477,11 +491,18 @@
    "date": "2026-11-13T20:19Z"
   },
   {
+   "player_name": "Josh Hart",
+   "team": "New York Knicks",
+   "status": "Out",
+   "detail": "Hart (calf) is out for Tuesday's game against the Bulls.",
+   "date": "2026-12-01T18:42Z"
+  },
+  {
    "player_name": "Jordan Clarkson",
    "team": "New York Knicks",
-   "status": "Day-To-Day",
-   "detail": "Clarkson (foot) is questionable for Tuesday's game in Chicago.",
-   "date": "2026-12-01T01:40Z"
+   "status": "Out",
+   "detail": "Clarkson (foot) has been ruled out for Tuesday's game against Chicago.",
+   "date": "2026-12-01T18:24Z"
   },
   {
    "player_name": "Andre Drummond",
@@ -489,13 +510,6 @@
    "status": "Out",
    "detail": "Drummond (concussion) has been ruled out for Tuesday's game against Chicago.",
    "date": "2026-11-30T21:51Z"
-  },
-  {
-   "player_name": "Josh Hart",
-   "team": "New York Knicks",
-   "status": "Day-To-Day",
-   "detail": "Hart (calf) is questionable for Tuesday's game against the Bulls.",
-   "date": "2026-11-30T21:49Z"
   },
   {
    "player_name": "Jaylin Williams",
@@ -785,6 +799,6 @@
    "date": "2026-07-30T20:11Z"
   }
  ],
- "_generated_utc": "2026-12-01T18:06:23Z",
+ "_generated_utc": "2026-12-01T19:53:16Z",
  "source": "espn"
 }
