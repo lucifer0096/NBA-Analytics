@@ -7,6 +7,26 @@ green and CI green.
 
 ## 2026-12-01
 
+### feat(awards): one race-trend selector covers all five races
+
+The Awards Ladder drew score-over-time charts for **MVP and ROY only**,
+hardcoded, while every daily snapshot already carries all five races --
+DPOY, 6th Man and MIP had no trend view at all. `race_trend_figure` was
+already generic (it takes the race key), so the two charts collapse into
+one horizontal **Race** selector (MVP / DPOY / 6th Man / MIP / ROY,
+labelled with each race's own emoji + name) and the chosen race's lines
+draw from the same committed snapshots.
+
+- Honest degradation is unchanged, now per-race: fewer than two
+  snapshots carrying the SELECTED race, or a build that doesn't carry
+  that race, each say exactly that in the caption -- never a one-point
+  chart, never a fabricated flat line.
+- A new test walks every race the committed payload actually carries,
+  selects it, and asserts the label plus the drawn/shortfall caption
+  reach the screen (252 passed, ruff clean).
+- `docs/DASHBOARD.md` updated (feature description + the `data/races/`
+  "used by" row).
+
 ### fix(mip): the MIP race was empty on every dashboard the CI collector wrote
 
 The committed **MIP race** (Awards Ladder) rendered zero rows on the

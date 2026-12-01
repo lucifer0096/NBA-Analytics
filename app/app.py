@@ -981,45 +981,44 @@ def _render_league(league: str, season: str, tab_labels: list) -> None:
                 _race("dpoy")
                 _race("mip")
 
-            # MVP score across the daily snapshots: one line per current
-            # leader. With fewer than two snapshots there is no line to draw --
-            # the caption says what is missing instead of a one-point chart.
-            trend = shared.race_trend_figure(snapshots, "mvp")
-            if trend.data:
-                shared.section("MVP race trend")
+            # Score-over-time for ANY of the five races behind one
+            # selector: the daily snapshots carry every race, so the
+            # trend you want is a click away instead of two hardcoded
+            # charts (MVP + ROY only). With fewer than two snapshots
+            # carrying the SELECTED race there is no line to draw --
+            # the caption says what is missing instead of a one-point
+            # chart (never a fabricated flat line).
+            shared.section("Race trend")
+            trend_key = st.radio(
+                "Race", ["mvp", "dpoy", "sixth_man", "mip", "roy"],
+                horizontal=True, key=f"trend_race_{league}",
+                format_func=lambda k: (
+                    f"{awards.RACE_EMOJI.get(k, '')} "
+                    f"{awards.RACE_LABELS.get(k, k).removesuffix(' race')}"
+                ).strip(),
+            )
+            trend_label = awards.RACE_LABELS.get(
+                trend_key, trend_key).removesuffix(" race")
+            trend = (shared.race_trend_figure(snapshots, trend_key)
+                     if trend_key in races else None)
+            if trend is not None and trend.data:
                 st.plotly_chart(trend, width="stretch",
                                 config=shared.CHART_CONFIG)
                 st.caption(
-                    f"MVP score across {race_note}: the top "
+                    f"{trend_label} score across {race_note}: the top "
                     f"{shared.RACE_TREND_TOP} of the latest snapshot, and the "
                     "ladder arrows compare its last two. "
                     "refresh_dashboard_fallbacks.py records one snapshot per "
                     "daily run.")
+            elif trend is None:
+                st.caption(
+                    f"No {trend_label} trend: this build carries no "
+                    f"{trend_label} race -- the ladder above says what is "
+                    "missing.")
             else:
                 st.caption(
-                    f"MVP race trend: {race_note} -- a line and the ladders' "
-                    "rank arrows need at least two snapshots.")
-
-            # The same score-over-time line for the ROY race, drawn only
-            # when this build carries the race (rookie identities landed)
-            # and only with two+ snapshots to plot -- otherwise the honest
-            # caption, never a one-point chart.
-            if "roy" in races:
-                roy_trend = shared.race_trend_figure(snapshots, "roy")
-                if roy_trend.data:
-                    shared.section("ROY race trend")
-                    st.plotly_chart(roy_trend, width="stretch",
-                                    config=shared.CHART_CONFIG)
-                    st.caption(
-                        f"ROY score across {race_note}: the top "
-                        f"{shared.RACE_TREND_TOP} of the latest snapshot, "
-                        "and the ladder arrows compare its last two. "
-                        "refresh_dashboard_fallbacks.py records one "
-                        "snapshot per daily run.")
-                else:
-                    st.caption(
-                        f"ROY race trend: {race_note} -- a line and the "
-                        "ladders' rank arrows need at least two snapshots.")
+                    f"{trend_label} race trend: {race_note} -- a line and "
+                    "the ladders' rank arrows need at least two snapshots.")
 
             # Official vs algorithm: each race's homegrown #1 next to the
             # season's ACTUAL award winner from ESPN's award index -- a

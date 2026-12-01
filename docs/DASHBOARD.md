@@ -274,10 +274,11 @@ per league, with that league's season and data.
    games gets a "no collected games yet" note instead of substituted
    races. Ladder rows carry a **rank-movement arrow** (green ▲ / red ▼
    with the places gained or lost) comparing the last two daily race
-   snapshots, and **MVP / ROY race trend** charts draw the current
-   leaders' scores across those snapshots (each only when the build
-   carries that race; top 6 of the latest, absent scores
-   left as gaps). With fewer than two snapshots both degrade to a caption
+   snapshots, and one **race trend** chart (a five-race selector:
+   MVP / DPOY / 6th Man / MIP / ROY) draws the current
+   leaders' scores across those snapshots (only for races the build
+   carries; top 6 of the latest, absent scores
+   left as gaps). With fewer than two snapshots it degrades to a caption
    saying exactly that -- movement and trends are never invented.
    Between the races and the stat leaders sits the
    **official-vs-algorithm scorecard**: one row per race (MVP, DPOY,
@@ -496,6 +497,6 @@ rule applied to whole folders).
 | `data/dashboard_positions.json` | same (local position map) | Court View formation |
 | `data/dashboard_awards.json` | same (local award math: every collected season's races/leaders, all-time boards, all-history GOAT ladder) | KPI scoring leader, Awards Ladder, Court View, All-Time Stats, GOAT Rankings |
 | `data/dashboard_players.json` | same (`history.py` all-history index: careers, honours, GOAT ranks, position/jersey, per-season Finals MVP winners, official race winners) | Player Profile, Awards Ladder (Finals MVP tracker, official-vs-algorithm verdicts) |
-| `data/races/{season}.json` | same (daily race snapshots: one per UTC day, written only while a race moves; a finished season freezes after its first) | Ladder movement arrows, MVP/ROY race trends |
+| `data/races/{season}.json` | same (daily race snapshots: one per UTC day, written only while a race moves; a finished season freezes after its first) | Ladder movement arrows, race-trend chart (all five races) |
 | `data/processed/dashboard_leaderboards.json` | same (local totals + shooting splits) | committed artifact only; no page reads it since Season Leaders was removed |
 | `models/metrics.json`, `models/proj_model.txt` | `train.py` | Sidebar Model & History mention (headline) |

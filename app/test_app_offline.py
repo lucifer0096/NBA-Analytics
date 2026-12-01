@@ -251,9 +251,42 @@ def test_home_awards_tab_shows_races_and_formula_captions(offline_espn):
     if (REPO_ROOT / "data" / "dashboard_wnba_awards.json").exists():
         assert "not official wnba voting" in captions.lower()
     assert "Game Score per game" in captions
-    # The MVP trend either drew a line from >=2 daily snapshots or said
-    # exactly what is missing -- both captions mention the snapshots.
+    # The trend selector (one chart for all five races) either drew lines
+    # from >=2 daily snapshots or said exactly what is missing -- both
+    # captions mention the snapshots.
     assert "snapshot" in captions
+
+
+def test_awards_tab_trend_selector_covers_all_five_races(offline_espn):
+    """One selector drives the trend chart for every race the payload
+    carries (MVP / DPOY / 6th Man / MIP / ROY), not just the two charts
+    that used to be hardcoded. For each selectable race the page must
+    either draw lines from 2+ committed snapshots or say exactly what is
+    missing -- never a one-point chart, never a fabricated flat line."""
+    if not (REPO_ROOT / "data" / "dashboard_awards.json").exists():
+        pytest.skip("dashboard_awards.json not committed yet")
+    at = _render("app/app.py", offline_espn)
+    at.selectbox(key="season_nba").select("2025-26").run()
+    assert not at.exception, f"page raised: {at.exception}"
+    import awards as awards_module
+
+    races = ((_committed_awards().get("seasons") or {})
+             .get("2025-26") or {}).get("races") or {}
+    selectable = [k for k in ("mvp", "dpoy", "sixth_man", "mip", "roy")
+                  if k in races]
+    assert selectable, "committed 2025-26 payload carries no races at all"
+    for key in selectable:
+        at.radio(key="trend_race_nba").set_value(key).run()
+        assert not at.exception, f"page raised on {key}: {at.exception}"
+        captions = " ".join(str(c.value) for c in at.caption)
+        label = awards_module.RACE_LABELS[key].removesuffix(" race")
+        assert label in captions, f"{label} never reached the screen"
+        # Either the chart drew (a caption describing the drawn line) or
+        # the honest shortfall caption -- both name the snapshots/missing.
+        assert ("score across" in captions
+                or "trend" in captions.lower()), captions
+        assert ("snapshot" in captions
+                or "ladder above" in captions), captions
 
 
 def test_home_awards_tab_roy_race_progression_and_verdict(offline_espn):
@@ -276,9 +309,18 @@ def test_home_awards_tab_roy_race_progression_and_verdict(offline_espn):
 
     assert "ROY race" in text
     assert awards_module.RACE_FORMULAS["roy"] in captions
-    # The trend either drew lines from >=2 committed snapshots or said
-    # exactly what is missing -- both paths name the race and snapshots.
-    assert "ROY race trend" in text and "snapshot" in captions
+    # The trend selector picks ROY: it either drew lines from >=2
+    # committed snapshots or said exactly what is missing -- both paths
+    # name the race and the snapshots (the trend moved behind one
+    # five-race selector instead of two hardcoded charts).
+    at.radio(key="trend_race_nba").set_value("roy").run()
+    assert not at.exception, f"page raised: {at.exception}"
+    captions = " ".join(str(c.value) for c in at.caption)
+    text = f"{_markdown_text(at)} {captions}"
+    assert ("ROY score across" in text
+            or "ROY race trend" in text
+            or "No ROY trend" in text)
+    assert "snapshot" in captions or "ladder above" in captions
     assert "Official vs algorithm winners" in text
     # The selected season's payload carries the race: its identity
     # caption must be on screen too (the score's math is NOT the identity
