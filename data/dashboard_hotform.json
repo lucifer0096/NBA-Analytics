@@ -50,11 +50,11 @@
    "player_id": 4433134,
    "player_name": "Scottie Barnes",
    "team_abbrev": "TOR",
-   "gp": 14,
+   "gp": 15,
    "window": 10,
-   "window_gmsc": 24.28,
-   "season_gmsc": 21.54,
-   "delta": 2.74
+   "window_gmsc": 24.46,
+   "season_gmsc": 21.99,
+   "delta": 2.47
   },
   {
    "player_id": 6583,
@@ -67,16 +67,6 @@
    "delta": 2.28
   },
   {
-   "player_id": 4871144,
-   "player_name": "Alperen Sengun",
-   "team_abbrev": "HOU",
-   "gp": 19,
-   "window": 10,
-   "window_gmsc": 23.79,
-   "season_gmsc": 22.44,
-   "delta": 1.35
-  },
-  {
    "player_id": 4566434,
    "player_name": "Franz Wagner",
    "team_abbrev": "ORL",
@@ -85,6 +75,16 @@
    "window_gmsc": 23.53,
    "season_gmsc": 19.89,
    "delta": 3.64
+  },
+  {
+   "player_id": 4871144,
+   "player_name": "Alperen Sengun",
+   "team_abbrev": "HOU",
+   "gp": 20,
+   "window": 10,
+   "window_gmsc": 23.46,
+   "season_gmsc": 22.31,
+   "delta": 1.15
   },
   {
    "player_id": 3975,
@@ -107,16 +107,6 @@
    "delta": 0.76
   },
   {
-   "player_id": 3136195,
-   "player_name": "Karl-Anthony Towns",
-   "team_abbrev": "NY",
-   "gp": 19,
-   "window": 10,
-   "window_gmsc": 22.08,
-   "season_gmsc": 20.44,
-   "delta": 1.64
-  },
-  {
    "player_id": 5041939,
    "player_name": "Cooper Flagg",
    "team_abbrev": "DAL",
@@ -125,6 +115,26 @@
    "window_gmsc": 21.96,
    "season_gmsc": 21.73,
    "delta": 0.23
+  },
+  {
+   "player_id": 3136195,
+   "player_name": "Karl-Anthony Towns",
+   "team_abbrev": "NY",
+   "gp": 20,
+   "window": 10,
+   "window_gmsc": 21.76,
+   "season_gmsc": 20.39,
+   "delta": 1.37
+  },
+  {
+   "player_id": 4683021,
+   "player_name": "Deni Avdija",
+   "team_abbrev": "POR",
+   "gp": 19,
+   "window": 10,
+   "window_gmsc": 21.39,
+   "season_gmsc": 20.49,
+   "delta": 0.9
   },
   {
    "player_id": 3945274,
@@ -165,16 +175,6 @@
    "window_gmsc": 20.42,
    "season_gmsc": 19.42,
    "delta": 1.0
-  },
-  {
-   "player_id": 4683021,
-   "player_name": "Deni Avdija",
-   "team_abbrev": "POR",
-   "gp": 18,
-   "window": 10,
-   "window_gmsc": 20.19,
-   "season_gmsc": 20.55,
-   "delta": -0.36
   },
   {
    "player_id": 4396993,
@@ -230,21 +230,11 @@
    "player_id": 4684740,
    "player_name": "Amen Thompson",
    "team_abbrev": "HOU",
-   "gp": 20,
+   "gp": 21,
    "window": 10,
-   "window_gmsc": 18.5,
-   "season_gmsc": 16.45,
-   "delta": 2.05
-  },
-  {
-   "player_id": 3934672,
-   "player_name": "Jalen Brunson",
-   "team_abbrev": "NY",
-   "gp": 20,
-   "window": 10,
-   "window_gmsc": 18.42,
-   "season_gmsc": 18.84,
-   "delta": -0.41
+   "window_gmsc": 18.78,
+   "season_gmsc": 16.24,
+   "delta": 2.54
   },
   {
    "player_id": 3064514,
@@ -255,8 +245,18 @@
    "window_gmsc": 18.39,
    "season_gmsc": 16.76,
    "delta": 1.63
+  },
+  {
+   "player_id": 3917376,
+   "player_name": "Jaylen Brown",
+   "team_abbrev": "PHI",
+   "gp": 16,
+   "window": 10,
+   "window_gmsc": 18.35,
+   "season_gmsc": 16.91,
+   "delta": 1.44
   }
  ],
- "_generated_utc": "2026-12-02T03:28:14Z",
+ "_generated_utc": "2026-12-02T10:56:06Z",
  "source": "local"
 }

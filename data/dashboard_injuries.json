@@ -253,6 +253,13 @@
    "date": "2026-12-01T19:02Z"
   },
   {
+   "player_name": "Tyrese Haliburton",
+   "team": "Indiana Pacers",
+   "status": "Out",
+   "detail": "Haliburton said he doesn't expect to play Wednesday against the Hawks, Tony East of Forbes.com reports.",
+   "date": "2026-12-02T03:33Z"
+  },
+  {
    "player_name": "Johnny Furphy",
    "team": "Indiana Pacers",
    "status": "Out",
@@ -638,6 +645,13 @@
    "date": "2026-12-02T00:20Z"
   },
   {
+   "player_name": "Josh Green",
+   "team": "Utah Jazz",
+   "status": "Out",
+   "detail": "Green (ankle) won't return to Tuesday's game versus Golden State. He finished with two points (1-1 FG) and one assist over three minutes.",
+   "date": "2026-12-02T03:43Z"
+  },
+  {
    "player_name": "Svi Mykhailiuk",
    "team": "Utah Jazz",
    "status": "Out",
@@ -687,6 +701,6 @@
    "date": "2026-07-30T20:11Z"
   }
  ],
- "_generated_utc": "2026-12-02T03:27:56Z",
+ "_generated_utc": "2026-12-02T10:55:53Z",
  "source": "espn"
 }
