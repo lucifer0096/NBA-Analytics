@@ -211,27 +211,6 @@
    "date": "2026-11-24T18:33Z"
   },
   {
-   "player_name": "Gui Santos",
-   "team": "Golden State Warriors",
-   "status": "Day-To-Day",
-   "detail": "Santos (knee) is questionable for Tuesday's game against the Jazz.",
-   "date": "2026-11-30T22:39Z"
-  },
-  {
-   "player_name": "Brandin Podziemski",
-   "team": "Golden State Warriors",
-   "status": "Day-To-Day",
-   "detail": "Podziemski (knee) is questionable for Tuesday's game against the Jazz.",
-   "date": "2026-11-30T22:36Z"
-  },
-  {
-   "player_name": "De'Anthony Melton",
-   "team": "Golden State Warriors",
-   "status": "Day-To-Day",
-   "detail": "Melton is questionable for Tuesday's game against the Jazz due to right ankle soreness.",
-   "date": "2026-11-30T22:32Z"
-  },
-  {
    "player_name": "Stephen Curry",
    "team": "Golden State Warriors",
    "status": "Out",
@@ -561,18 +540,18 @@
    "date": "2026-09-11T16:03Z"
   },
   {
+   "player_name": "Chris Youngblood",
+   "team": "Portland Trail Blazers",
+   "status": "Out",
+   "detail": "Youngblood (heel) is out for Tuesday's tilt with the Timberwolves.",
+   "date": "2026-12-02T02:18Z"
+  },
+  {
    "player_name": "Robert Williams III",
    "team": "Portland Trail Blazers",
    "status": "Out",
    "detail": "Williams (illness) is out for Tuesday's game against the Timberwolves.",
    "date": "2026-12-01T21:03Z"
-  },
-  {
-   "player_name": "Chris Youngblood",
-   "team": "Portland Trail Blazers",
-   "status": "Out",
-   "detail": "Youngblood (heel) is listed as questionable for Tuesday's game against the Timberwolves.",
-   "date": "2026-12-01T00:28Z"
   },
   {
    "player_name": "Yang Hansen",
@@ -589,13 +568,6 @@
    "date": "2026-12-01T00:21Z"
   },
   {
-   "player_name": "Deni Avdija",
-   "team": "Portland Trail Blazers",
-   "status": "Day-To-Day",
-   "detail": "Avdija (quad) is questionable for Tuesday's game against the Timberwolves.",
-   "date": "2026-12-01T00:19Z"
-  },
-  {
    "player_name": "Vit Krejci",
    "team": "Portland Trail Blazers",
    "status": "Out",
@@ -610,18 +582,11 @@
    "date": "2026-08-24T20:23Z"
   },
   {
-   "player_name": "Maxime Raynaud",
-   "team": "Sacramento Kings",
-   "status": "Out",
-   "detail": "Raynaud (knee) was recalled from the G League's Stockton Kings on Monday, James Ham of ESPN 1320 Sacramento reports.",
-   "date": "2026-11-30T21:10Z"
-  },
-  {
    "player_name": "Zach LaVine",
    "team": "Sacramento Kings",
    "status": "Out",
-   "detail": "LaVine (knee) has been ruled out for Monday's game against the Pelicans.",
-   "date": "2026-11-30T21:04Z"
+   "detail": "LaVine (knee) is listed as out for Wednesday's game versus Phoenix.",
+   "date": "2026-12-02T00:36Z"
   },
   {
    "player_name": "Ben Simmons",
@@ -659,25 +624,18 @@
    "date": "2026-10-05T21:43Z"
   },
   {
-   "player_name": "Allen Graves",
-   "team": "Toronto Raptors",
-   "status": "Day-To-Day",
-   "detail": "Graves (hip) is listed as probable for Tuesday's game against the Rockets.",
-   "date": "2026-12-02T00:06Z"
-  },
-  {
    "player_name": "Kawhi Leonard",
    "team": "Toronto Raptors",
    "status": "Out",
-   "detail": "Leonard has begun individual on-court workouts following treatment to address swelling in his left knee, and he will be re-evaluated in one week, Marc J. Spears of ESPN.com reports.",
-   "date": "2026-11-24T21:15Z"
+   "detail": "Leonard (knee) is anticipated to be cleared for live contact this week, Blake Murphy of Sportsnet.ca reports.",
+   "date": "2026-12-02T00:22Z"
   },
   {
    "player_name": "RJ Barrett",
    "team": "Toronto Raptors",
    "status": "Out",
-   "detail": "Barrett has been diagnosed with a right hamstring strain and will be re-evaluated in two weeks, Brett Siegel of ClutchPoints.com reports.",
-   "date": "2026-11-19T21:13Z"
+   "detail": "Barrett (hamstring) is expected to get cleared for practice this week, Michael Grange of Sportsnet.ca reports.",
+   "date": "2026-12-02T00:20Z"
   },
   {
    "player_name": "Svi Mykhailiuk",
@@ -729,6 +687,6 @@
    "date": "2026-07-30T20:11Z"
   }
  ],
- "_generated_utc": "2026-12-02T00:22:57Z",
+ "_generated_utc": "2026-12-02T03:27:56Z",
  "source": "espn"
 }

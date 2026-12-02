@@ -20,11 +20,11 @@
    "player_id": 3032977,
    "player_name": "Giannis Antetokounmpo",
    "team_abbrev": "MIA",
-   "gp": 18,
+   "gp": 19,
    "window": 10,
-   "window_gmsc": 28.04,
-   "season_gmsc": 27.58,
-   "delta": 0.46
+   "window_gmsc": 29.2,
+   "season_gmsc": 27.68,
+   "delta": 1.52
   },
   {
    "player_id": 4278073,
@@ -147,26 +147,6 @@
    "delta": 0.92
   },
   {
-   "player_id": 4066261,
-   "player_name": "Bam Adebayo",
-   "team_abbrev": "MIA",
-   "gp": 19,
-   "window": 10,
-   "window_gmsc": 21.21,
-   "season_gmsc": 19.92,
-   "delta": 1.29
-  },
-  {
-   "player_id": 3908809,
-   "player_name": "Donovan Mitchell",
-   "team_abbrev": "CLE",
-   "gp": 19,
-   "window": 10,
-   "window_gmsc": 21.16,
-   "season_gmsc": 19.51,
-   "delta": 1.65
-  },
-  {
    "player_id": 4432166,
    "player_name": "Cade Cunningham",
    "team_abbrev": "DET",
@@ -177,6 +157,16 @@
    "delta": 0.63
   },
   {
+   "player_id": 4066261,
+   "player_name": "Bam Adebayo",
+   "team_abbrev": "MIA",
+   "gp": 20,
+   "window": 10,
+   "window_gmsc": 20.42,
+   "season_gmsc": 19.42,
+   "delta": 1.0
+  },
+  {
    "player_id": 4683021,
    "player_name": "Deni Avdija",
    "team_abbrev": "POR",
@@ -185,6 +175,16 @@
    "window_gmsc": 20.19,
    "season_gmsc": 20.55,
    "delta": -0.36
+  },
+  {
+   "player_id": 4396993,
+   "player_name": "Tyrese Haliburton",
+   "team_abbrev": "IND",
+   "gp": 5,
+   "window": 5,
+   "window_gmsc": 20.08,
+   "season_gmsc": 20.08,
+   "delta": 0.0
   },
   {
    "player_id": 4065648,
@@ -205,6 +205,26 @@
    "window_gmsc": 20.01,
    "season_gmsc": 14.82,
    "delta": 5.19
+  },
+  {
+   "player_id": 3908809,
+   "player_name": "Donovan Mitchell",
+   "team_abbrev": "CLE",
+   "gp": 20,
+   "window": 10,
+   "window_gmsc": 19.8,
+   "season_gmsc": 19.3,
+   "delta": 0.5
+  },
+  {
+   "player_id": 4701230,
+   "player_name": "Jalen Johnson",
+   "team_abbrev": "ATL",
+   "gp": 17,
+   "window": 10,
+   "window_gmsc": 19.12,
+   "season_gmsc": 17.84,
+   "delta": 1.28
   },
   {
    "player_id": 4684740,
@@ -235,28 +255,8 @@
    "window_gmsc": 18.39,
    "season_gmsc": 16.76,
    "delta": 1.63
-  },
-  {
-   "player_id": 3917376,
-   "player_name": "Jaylen Brown",
-   "team_abbrev": "PHI",
-   "gp": 16,
-   "window": 10,
-   "window_gmsc": 18.35,
-   "season_gmsc": 16.91,
-   "delta": 1.44
-  },
-  {
-   "player_id": 4431678,
-   "player_name": "Tyrese Maxey",
-   "team_abbrev": "PHI",
-   "gp": 20,
-   "window": 10,
-   "window_gmsc": 18.27,
-   "season_gmsc": 19.77,
-   "delta": -1.5
   }
  ],
- "_generated_utc": "2026-12-01T18:07:00Z",
+ "_generated_utc": "2026-12-02T03:28:14Z",
  "source": "local"
 }
