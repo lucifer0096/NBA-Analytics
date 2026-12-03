@@ -260,16 +260,16 @@
    "team_id": 12,
    "team": "LA Clippers",
    "conference": "Western Conference",
-   "avg_points_against": 115.0,
-   "avg_points_for": 109.0,
-   "differential": -6.0,
-   "games_behind": "11.5",
-   "losses": 15,
+   "avg_points_against": 115.4,
+   "avg_points_for": 109.6,
+   "differential": -5.8,
+   "games_behind": "12",
+   "losses": 16,
    "playoff_seed": 13,
-   "streak": "W1",
-   "win_percent": ".250",
+   "streak": "L1",
+   "win_percent": ".238",
    "wins": 5,
-   "last_ten": "3-7"
+   "last_ten": "2-8"
   },
   {
    "team_id": 3,
@@ -395,16 +395,16 @@
    "team_id": 16,
    "team": "Minnesota Timberwolves",
    "conference": "Western Conference",
-   "avg_points_against": 105.7,
-   "avg_points_for": 115.7,
-   "differential": 10.0,
-   "games_behind": "1.5",
+   "avg_points_against": 106.4,
+   "avg_points_for": 116.1,
+   "differential": 9.7,
+   "games_behind": "1",
    "losses": 6,
    "playoff_seed": 4,
-   "streak": "W2",
-   "win_percent": ".727",
-   "wins": 16,
-   "last_ten": "7-3"
+   "streak": "W3",
+   "win_percent": ".739",
+   "wins": 17,
+   "last_ten": "8-2"
   },
   {
    "team_id": 10,
@@ -452,6 +452,6 @@
    "last_ten": "7-3"
   }
  ],
- "_generated_utc": "2026-12-03T05:37:51Z",
+ "_generated_utc": "2026-12-03T08:09:45Z",
  "source": "espn"
 }

@@ -7064,16 +7064,16 @@
       "score": 2.41
      },
      {
-      "player_id": 4251,
-      "player_name": "Paul George",
+      "player_id": 3934719,
+      "player_name": "OG Anunoby",
       "rank": 9,
       "score": 2.33
      },
      {
-      "player_id": 3934719,
-      "player_name": "OG Anunoby",
+      "player_id": 4251,
+      "player_name": "Paul George",
       "rank": 10,
-      "score": 2.29
+      "score": 2.33
      }
     ],
     "sixth_man": [
@@ -7129,7 +7129,7 @@
       "player_id": 4432847,
       "player_name": "Terrence Shannon Jr.",
       "rank": 9,
-      "score": 15.41
+      "score": 15.74
      },
      {
       "player_id": 5101761,
@@ -7149,43 +7149,43 @@
       "player_id": 3448,
       "player_name": "Brook Lopez",
       "rank": 2,
-      "score": 6.18
+      "score": 6.82
+     },
+     {
+      "player_id": 4592492,
+      "player_name": "Bones Hyland",
+      "rank": 3,
+      "score": 6.25
      },
      {
       "player_id": 4280151,
       "player_name": "Corey Kispert",
-      "rank": 3,
+      "rank": 4,
       "score": 5.83
      },
      {
       "player_id": 5104157,
       "player_name": "Victor Wembanyama",
-      "rank": 4,
+      "rank": 5,
       "score": 5.66
      },
      {
       "player_id": 4683750,
       "player_name": "Jordan Hawkins",
-      "rank": 5,
+      "rank": 6,
       "score": 5.24
      },
      {
       "player_id": 5217746,
       "player_name": "Yang Hansen",
-      "rank": 6,
+      "rank": 7,
       "score": 5.17
      },
      {
       "player_id": 5041939,
       "player_name": "Cooper Flagg",
-      "rank": 7,
-      "score": 5.1
-     },
-     {
-      "player_id": 4592492,
-      "player_name": "Bones Hyland",
       "rank": 8,
-      "score": 4.99
+      "score": 5.1
      },
      {
       "player_id": 2991350,
@@ -7194,10 +7194,10 @@
       "score": 4.86
      },
      {
-      "player_id": 4433134,
-      "player_name": "Scottie Barnes",
+      "player_id": 4432847,
+      "player_name": "Terrence Shannon Jr.",
       "rank": 10,
-      "score": 4.08
+      "score": 4.42
      }
     ],
     "roy": [
@@ -7259,7 +7259,7 @@
       "player_id": 5254165,
       "player_name": "Keaton Wagler",
       "rank": 10,
-      "score": 7.5
+      "score": 8.17
      }
     ]
    }

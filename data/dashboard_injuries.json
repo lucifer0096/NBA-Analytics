@@ -106,11 +106,18 @@
    "date": "2026-11-30T18:11Z"
   },
   {
+   "player_name": "Marcus Sasser",
+   "team": "Dallas Mavericks",
+   "status": "Day-To-Day",
+   "detail": "Sasser is out for Wednesday's game against the Magic due to left tibialis posterior tendinopathy.",
+   "date": "2026-12-03T05:53Z"
+  },
+  {
    "player_name": "Caleb Martin",
    "team": "Dallas Mavericks",
-   "status": "Out",
+   "status": "Day-To-Day",
    "detail": "Martin (ankle) has been ruled out for Wednesday's game against the Magic.",
-   "date": "2026-12-02T23:18Z"
+   "date": "2026-12-03T05:53Z"
   },
   {
    "player_name": "Tobi Lawal",
@@ -118,13 +125,6 @@
    "status": "Out",
    "detail": "Lawal (groin) won't play Wednesday versus the Magic.",
    "date": "2026-12-01T23:31Z"
-  },
-  {
-   "player_name": "Marcus Sasser",
-   "team": "Dallas Mavericks",
-   "status": "Out",
-   "detail": "Sasser is out for Wednesday's game against the Magic due to left tibialis posterior tendinopathy.",
-   "date": "2026-12-01T23:29Z"
   },
   {
    "player_name": "Tarik Biberovic",
@@ -225,6 +225,13 @@
    "date": "2026-12-02T14:57Z"
   },
   {
+   "player_name": "T.J. McConnell",
+   "team": "Indiana Pacers",
+   "status": "Day-To-Day",
+   "detail": "McConnell (hamstring) is out for Wednesday's game against Atlanta, Brad Rowland of the Locked On Podcast Network reports.",
+   "date": "2026-12-03T05:38Z"
+  },
+  {
    "player_name": "Quenton Jackson",
    "team": "Indiana Pacers",
    "status": "Day-To-Day",
@@ -237,13 +244,6 @@
    "status": "Out",
    "detail": "Haliburton (hamstring injury management) has been ruled out for Wednesday's game against the Hawks.",
    "date": "2026-12-02T18:24Z"
-  },
-  {
-   "player_name": "T.J. McConnell",
-   "team": "Indiana Pacers",
-   "status": "Out",
-   "detail": "McConnell (hamstring) is out for Wednesday's game against Atlanta, Brad Rowland of the Locked On Podcast Network reports.",
-   "date": "2026-12-02T18:23Z"
   },
   {
    "player_name": "Johnny Furphy",
@@ -260,11 +260,25 @@
    "date": "2026-10-28T21:41Z"
   },
   {
+   "player_name": "Brandon Ingram",
+   "team": "LA Clippers",
+   "status": "Day-To-Day",
+   "detail": "Ingram (Achilles) is out for Wednesday's game against Minnesota, per NBA writer Justin Russo.",
+   "date": "2026-12-03T06:04Z"
+  },
+  {
    "player_name": "Rui Hachimura",
    "team": "LA Clippers",
-   "status": "Out",
+   "status": "Day-To-Day",
    "detail": "Hachimura (hamstring) is out for Wednesday's game against the Timberwolves, NBA writer Justin Russo reports.",
-   "date": "2026-12-03T01:44Z"
+   "date": "2026-12-03T06:04Z"
+  },
+  {
+   "player_name": "Darius Garland",
+   "team": "LA Clippers",
+   "status": "Day-To-Day",
+   "detail": "Garland (groin) is questionable to return to Wednesday's game against Minnesota, Ohm Youngmisuk of ESPN.com reports.",
+   "date": "2026-12-03T05:46Z"
   },
   {
    "player_name": "Yanic Konan Niederhauser",
@@ -272,13 +286,6 @@
    "status": "Out",
    "detail": "Niederhauser (toe) is out for Wednesday's game against Minnesota, Farbod Esnaashari of SI.com reports.",
    "date": "2026-12-02T21:23Z"
-  },
-  {
-   "player_name": "Brandon Ingram",
-   "team": "LA Clippers",
-   "status": "Out",
-   "detail": "Ingram (Achilles) is out for Wednesday's game against Minnesota, per NBA writer Justin Russo.",
-   "date": "2026-12-02T21:18Z"
   },
   {
    "player_name": "Bradley Beal",
@@ -297,9 +304,9 @@
   {
    "player_name": "Matisse Thybulle",
    "team": "Los Angeles Lakers",
-   "status": "Out",
+   "status": "Day-To-Day",
    "detail": "Thybulle won't return to Wednesday's game against the Pelicans, Mike Trudell of Spectrum SportsNet reports. He finished with two points (1-3 FG, 0-2 3Pt), one rebounds, two steals and one block over 11 minutes.",
-   "date": "2026-12-03T02:59Z"
+   "date": "2026-12-03T05:42Z"
   },
   {
    "player_name": "Scotty Pippen Jr.",
@@ -360,9 +367,9 @@
   {
    "player_name": "Rudy Gobert",
    "team": "Minnesota Timberwolves",
-   "status": "Out",
+   "status": "Day-To-Day",
    "detail": "Gobert (foot) has been ruled out for Wednesday's game against the Clippers, Law Murray of The Athletic reports.",
-   "date": "2026-12-03T02:09Z"
+   "date": "2026-12-03T06:04Z"
   },
   {
    "player_name": "LaMelo Ball",
@@ -393,18 +400,25 @@
    "date": "2026-10-29T18:33Z"
   },
   {
-   "player_name": "Bennedict Mathurin",
-   "team": "New Orleans Pelicans",
-   "status": "Out",
-   "detail": "Mathurin (foot) is out for Wednesday's game against the Lakers.",
-   "date": "2026-12-02T18:55Z"
-  },
-  {
    "player_name": "Herbert Jones",
    "team": "New Orleans Pelicans",
-   "status": "Out",
+   "status": "Day-To-Day",
    "detail": "Jones (knee) is out for Wednesday's game against the Lakers.",
-   "date": "2026-12-02T18:53Z"
+   "date": "2026-12-03T05:52Z"
+  },
+  {
+   "player_name": "Bennedict Mathurin",
+   "team": "New Orleans Pelicans",
+   "status": "Day-To-Day",
+   "detail": "Mathurin (foot) is out for Wednesday's game against the Lakers.",
+   "date": "2026-12-03T05:51Z"
+  },
+  {
+   "player_name": "Jalen Green",
+   "team": "New Orleans Pelicans",
+   "status": "Day-To-Day",
+   "detail": "Phoenix traded Green (illness) to New Orleans on Wednesday in exchange for Dejounte Murray, a second-round pick and a second-round pick swap, Shams Charania of ESPN reports.",
+   "date": "2026-12-03T05:51Z"
   },
   {
    "player_name": "Malik Dia",
@@ -421,25 +435,18 @@
    "date": "2026-11-25T16:11Z"
   },
   {
-   "player_name": "Dejounte Murray",
-   "team": "New Orleans Pelicans",
-   "status": "Out",
-   "detail": "Murray (ankle) is out for Friday's game against Memphis.",
-   "date": "2026-11-13T20:19Z"
-  },
-  {
    "player_name": "Karl-Anthony Towns",
    "team": "New York Knicks",
-   "status": "Out",
+   "status": "Day-To-Day",
    "detail": "Towns (Achilles) won't play in Wednesday's game against the Bucks, Fred Katz reports.",
-   "date": "2026-12-03T00:00Z"
+   "date": "2026-12-03T05:52Z"
   },
   {
    "player_name": "Jordan Clarkson",
    "team": "New York Knicks",
-   "status": "Out",
+   "status": "Day-To-Day",
    "detail": "Clarkson (foot) has been ruled out for Wednesday's game against Milwaukee.",
-   "date": "2026-12-02T18:59Z"
+   "date": "2026-12-03T05:42Z"
   },
   {
    "player_name": "Andre Drummond",
@@ -519,18 +526,25 @@
    "date": "2026-11-29T18:00Z"
   },
   {
-   "player_name": "LeBron James",
+   "player_name": "Joel Embiid",
    "team": "Philadelphia 76ers",
-   "status": "Out",
-   "detail": "James (back) won't play in Wednesday's game against the Nuggets, Adam Aaronson of PhillyVoice.com reports.",
-   "date": "2026-12-02T22:16Z"
+   "status": "Day-To-Day",
+   "detail": "Embiid (foot) is listed as out for Wednesday's game versus Denver.",
+   "date": "2026-12-03T05:37Z"
   },
   {
    "player_name": "Dominick Barlow",
    "team": "Philadelphia 76ers",
-   "status": "Out",
+   "status": "Day-To-Day",
    "detail": "Barlow (back) is out for Wednesday's game against the Nuggets, Austin Krell of Vertical 76 reports.",
-   "date": "2026-12-02T18:13Z"
+   "date": "2026-12-03T05:37Z"
+  },
+  {
+   "player_name": "LeBron James",
+   "team": "Philadelphia 76ers",
+   "status": "Day-To-Day",
+   "detail": "James (back) won't play in Wednesday's game against the Nuggets, Adam Aaronson of PhillyVoice.com reports.",
+   "date": "2026-12-03T05:36Z"
   },
   {
    "player_name": "Dean Wade",
@@ -547,13 +561,6 @@
    "date": "2026-12-02T18:09Z"
   },
   {
-   "player_name": "Joel Embiid",
-   "team": "Philadelphia 76ers",
-   "status": "Out",
-   "detail": "Embiid (foot) is listed as out for Wednesday's game versus Denver.",
-   "date": "2026-12-02T18:07Z"
-  },
-  {
    "player_name": "Ariel Hukporti",
    "team": "Philadelphia 76ers",
    "status": "Out",
@@ -561,11 +568,11 @@
    "date": "2026-10-06T19:17Z"
   },
   {
-   "player_name": "Jalen Green",
+   "player_name": "Dejounte Murray",
    "team": "Phoenix Suns",
    "status": "Out",
-   "detail": "Green (illness) is out for Wednesday's game against the Kings, Duane Rankin of The Arizona Republic reports.",
-   "date": "2026-12-03T00:25Z"
+   "detail": "The Pelicans traded Murray (ankle), a second-round pick and a second-round pick swap to Phoenix in exchange for Jalen Green (illness), Shams Charania of ESPN reports.",
+   "date": "2026-12-03T05:32Z"
   },
   {
    "player_name": "Mark Williams",
@@ -633,9 +640,9 @@
   {
    "player_name": "Stephon Castle",
    "team": "San Antonio Spurs",
-   "status": "Out",
+   "status": "Day-To-Day",
    "detail": "Castle (hip) is listed as out for Wednesday's game against the Raptors.",
-   "date": "2026-12-01T23:16Z"
+   "date": "2026-12-03T05:54Z"
   },
   {
    "player_name": "Tobias Harris",
@@ -652,32 +659,32 @@
    "date": "2026-10-05T21:43Z"
   },
   {
+   "player_name": "Collin Murray-Boyles",
+   "team": "Toronto Raptors",
+   "status": "Day-To-Day",
+   "detail": "Murray-Boyles (shin) is out for Wednesday against the Spurs, Josh Lewenberg of TSN.ca reports.",
+   "date": "2026-12-03T05:55Z"
+  },
+  {
    "player_name": "Trayce Jackson-Davis",
    "team": "Toronto Raptors",
-   "status": "Out",
+   "status": "Day-To-Day",
    "detail": "Jackson-Davis (ankle) won't return to Wednesday's game against the Spurs, Josh Lewenberg of TSN.ca reports.",
-   "date": "2026-12-03T02:00Z"
+   "date": "2026-12-03T05:54Z"
   },
   {
    "player_name": "Scottie Barnes",
    "team": "Toronto Raptors",
-   "status": "Out",
+   "status": "Day-To-Day",
    "detail": "Barnes (knee) is listed as out for Wednesday's game against the Spurs, Josh Lewenberg of TSN.ca reports.",
-   "date": "2026-12-03T00:02Z"
-  },
-  {
-   "player_name": "Collin Murray-Boyles",
-   "team": "Toronto Raptors",
-   "status": "Out",
-   "detail": "Murray-Boyles (shin) is out for Wednesday against the Spurs, Josh Lewenberg of TSN.ca reports.",
-   "date": "2026-12-02T18:19Z"
+   "date": "2026-12-03T05:54Z"
   },
   {
    "player_name": "Immanuel Quickley",
    "team": "Toronto Raptors",
-   "status": "Out",
+   "status": "Day-To-Day",
    "detail": "Quickley (foot) has been ruled out for Wednesday's game against San Antonio due to right plantar fasciitis injury management, Esfandiar Baraheni of The Athletic",
-   "date": "2026-12-02T18:15Z"
+   "date": "2026-12-03T05:53Z"
   },
   {
    "player_name": "Kawhi Leonard",
@@ -750,6 +757,6 @@
    "date": "2026-07-30T20:11Z"
   }
  ],
- "_generated_utc": "2026-12-03T04:17:31Z",
+ "_generated_utc": "2026-12-03T08:09:45Z",
  "source": "espn"
 }
