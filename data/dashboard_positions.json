@@ -1957,6 +1957,12 @@
    "team_id": 3
   },
   {
+   "player_id": 4437244,
+   "player_name": "Jalen Green",
+   "position": "G",
+   "team_id": 3
+  },
+  {
    "player_id": 5170947,
    "player_name": "AJ Johnson",
    "position": "G",
@@ -2002,12 +2008,6 @@
    "player_id": 4397688,
    "player_name": "Trey Murphy III",
    "position": "F",
-   "team_id": 3
-  },
-  {
-   "player_id": 3907497,
-   "player_name": "Dejounte Murray",
-   "position": "G",
    "team_id": 3
   },
   {
@@ -2515,12 +2515,6 @@
    "team_id": 21
   },
   {
-   "player_id": 4437244,
-   "player_name": "Jalen Green",
-   "position": "G",
-   "team_id": 21
-  },
-  {
    "player_id": 4601023,
    "player_name": "Oso Ighodaro",
    "position": "F",
@@ -2536,6 +2530,12 @@
    "player_id": 5203685,
    "player_name": "Khaman Maluach",
    "position": "C",
+   "team_id": 21
+  },
+  {
+   "player_id": 3907497,
+   "player_name": "Dejounte Murray",
+   "position": "G",
    "team_id": 21
   },
   {
@@ -3205,6 +3205,6 @@
    "team_id": 27
   }
  ],
- "_generated_utc": "2026-12-01T18:06:23Z",
+ "_generated_utc": "2026-12-03T15:06:01Z",
  "source": "local"
 }
