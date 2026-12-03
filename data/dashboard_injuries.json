@@ -109,8 +109,8 @@
    "player_name": "Caleb Martin",
    "team": "Dallas Mavericks",
    "status": "Out",
-   "detail": "Martin (ankle) is doubtful for Wednesday's game against the Magic.",
-   "date": "2026-12-02T23:15Z"
+   "detail": "Martin (ankle) has been ruled out for Wednesday's game against the Magic.",
+   "date": "2026-12-02T23:18Z"
   },
   {
    "player_name": "Tobi Lawal",
@@ -337,13 +337,6 @@
    "date": "2026-12-02T16:01Z"
   },
   {
-   "player_name": "Jaime Jaquez Jr.",
-   "team": "Milwaukee Bucks",
-   "status": "Day-To-Day",
-   "detail": "Jaquez (ankle) is questionable for Wednesday's game against the Knicks.",
-   "date": "2026-12-01T23:17Z"
-  },
-  {
    "player_name": "Myles Turner",
    "team": "Milwaukee Bucks",
    "status": "Out",
@@ -386,13 +379,6 @@
    "date": "2026-10-29T18:33Z"
   },
   {
-   "player_name": "Yves Missi",
-   "team": "New Orleans Pelicans",
-   "status": "Day-To-Day",
-   "detail": "Missi (knee) has been upgraded to probable for Wednesday's game against the Lakers.",
-   "date": "2026-12-02T18:58Z"
-  },
-  {
    "player_name": "Bennedict Mathurin",
    "team": "New Orleans Pelicans",
    "status": "Out",
@@ -414,13 +400,6 @@
    "date": "2026-12-02T15:47Z"
   },
   {
-   "player_name": "Trey Murphy III",
-   "team": "New Orleans Pelicans",
-   "status": "Day-To-Day",
-   "detail": "Murphy (knees) is probable for Wednesday's game against the Lakers.",
-   "date": "2026-12-01T22:35Z"
-  },
-  {
    "player_name": "Julian Reese",
    "team": "New Orleans Pelicans",
    "status": "Day-To-Day",
@@ -435,11 +414,11 @@
    "date": "2026-11-13T20:19Z"
   },
   {
-   "player_name": "Josh Hart",
+   "player_name": "Karl-Anthony Towns",
    "team": "New York Knicks",
-   "status": "Day-To-Day",
-   "detail": "Hart (calf) is listed as probable for Wednesday's game versus Milwaukee.",
-   "date": "2026-12-02T22:34Z"
+   "status": "Out",
+   "detail": "Towns (Achilles) won't play in Wednesday's game against the Bucks, Fred Katz reports.",
+   "date": "2026-12-03T00:00Z"
   },
   {
    "player_name": "Jordan Clarkson",
@@ -563,9 +542,9 @@
   {
    "player_name": "Jalen Green",
    "team": "Phoenix Suns",
-   "status": "Day-To-Day",
-   "detail": "Green (illness) is listed as questionable for Wednesday's game against Sacramento.",
-   "date": "2026-12-02T20:23Z"
+   "status": "Out",
+   "detail": "Green (illness) is out for Wednesday's game against the Kings, Duane Rankin of The Arizona Republic reports.",
+   "date": "2026-12-03T00:25Z"
   },
   {
    "player_name": "Mark Williams",
@@ -638,13 +617,6 @@
    "date": "2026-12-01T23:16Z"
   },
   {
-   "player_name": "Julian Champagnie",
-   "team": "San Antonio Spurs",
-   "status": "Day-To-Day",
-   "detail": "Champagnie is questionable for Wednesday's game against the Raptors due to left hamstring tightness.",
-   "date": "2026-12-01T23:15Z"
-  },
-  {
    "player_name": "Tobias Harris",
    "team": "San Antonio Spurs",
    "status": "Out",
@@ -659,6 +631,13 @@
    "date": "2026-10-05T21:43Z"
   },
   {
+   "player_name": "Scottie Barnes",
+   "team": "Toronto Raptors",
+   "status": "Out",
+   "detail": "Barnes (knee) is listed as out for Wednesday's game against the Spurs, Josh Lewenberg of TSN.ca reports.",
+   "date": "2026-12-03T00:02Z"
+  },
+  {
    "player_name": "Collin Murray-Boyles",
    "team": "Toronto Raptors",
    "status": "Out",
@@ -670,13 +649,6 @@
    "team": "Toronto Raptors",
    "status": "Out",
    "detail": "Quickley (foot) has been ruled out for Wednesday's game against San Antonio due to right plantar fasciitis injury management, Esfandiar Baraheni of The Athletic",
-   "date": "2026-12-02T18:15Z"
-  },
-  {
-   "player_name": "Scottie Barnes",
-   "team": "Toronto Raptors",
-   "status": "Day-To-Day",
-   "detail": "Barnes (knee) is questionable for Wednesday's game against the Spurs, Esfandiar Baraheni of The Athletic reports.",
    "date": "2026-12-02T18:15Z"
   },
   {
@@ -750,6 +722,6 @@
    "date": "2026-07-30T20:11Z"
   }
  ],
- "_generated_utc": "2026-12-02T23:23:04Z",
+ "_generated_utc": "2026-12-03T01:02:45Z",
  "source": "espn"
 }
