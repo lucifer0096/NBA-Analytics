@@ -253,18 +253,18 @@
    "date": "2026-10-28T21:41Z"
   },
   {
+   "player_name": "Rui Hachimura",
+   "team": "LA Clippers",
+   "status": "Out",
+   "detail": "Hachimura (hamstring) is out for Wednesday's game against the Timberwolves, NBA writer Justin Russo reports.",
+   "date": "2026-12-03T01:44Z"
+  },
+  {
    "player_name": "Yanic Konan Niederhauser",
    "team": "LA Clippers",
    "status": "Out",
    "detail": "Niederhauser (toe) is out for Wednesday's game against Minnesota, Farbod Esnaashari of SI.com reports.",
    "date": "2026-12-02T21:23Z"
-  },
-  {
-   "player_name": "Rui Hachimura",
-   "team": "LA Clippers",
-   "status": "Day-To-Day",
-   "detail": "Hachimura (hamstring) is questionable for Wednesday's game against Minnesota, NBA writer Justin Russo reports.",
-   "date": "2026-12-02T21:20Z"
   },
   {
    "player_name": "Brandon Ingram",
@@ -346,9 +346,9 @@
   {
    "player_name": "Rudy Gobert",
    "team": "Minnesota Timberwolves",
-   "status": "Day-To-Day",
-   "detail": "Gobert (foot) is listed as questionable for Wednesday's game against the Clippers, Dane Moore of 'The Dane Moore NBA Podcast' reports.",
-   "date": "2026-12-02T21:04Z"
+   "status": "Out",
+   "detail": "Gobert (foot) has been ruled out for Wednesday's game against the Clippers, Law Murray of The Athletic reports.",
+   "date": "2026-12-03T02:09Z"
   },
   {
    "player_name": "LaMelo Ball",
@@ -554,32 +554,32 @@
    "date": "2026-09-11T16:03Z"
   },
   {
+   "player_name": "Chris Youngblood",
+   "team": "Portland Trail Blazers",
+   "status": "Out",
+   "detail": "Youngblood (heel) is listed as questionable for Thursday's game against the Jazz.",
+   "date": "2026-12-03T01:21Z"
+  },
+  {
    "player_name": "Robert Williams III",
    "team": "Portland Trail Blazers",
    "status": "Day-To-Day",
-   "detail": "Williams (illness) is out for Tuesday's game against the Timberwolves.",
-   "date": "2026-12-02T14:58Z"
+   "detail": "Williams (illness) is questionable for Thursday's game against the Jazz.",
+   "date": "2026-12-03T01:18Z"
   },
   {
    "player_name": "Yang Hansen",
    "team": "Portland Trail Blazers",
-   "status": "Day-To-Day",
-   "detail": "Hansen (ankle) is out for Tuesday's game versus the Timberwolves.",
-   "date": "2026-12-02T14:58Z"
-  },
-  {
-   "player_name": "Chris Youngblood",
-   "team": "Portland Trail Blazers",
    "status": "Out",
-   "detail": "Youngblood (heel) is out for Tuesday's tilt with the Timberwolves.",
-   "date": "2026-12-02T02:18Z"
+   "detail": "Hansen (ankle) is listed as out for Thursday's game versus Utah.",
+   "date": "2026-12-03T01:15Z"
   },
   {
    "player_name": "Damian Lillard",
    "team": "Portland Trail Blazers",
    "status": "Out",
-   "detail": "Lillard (calf) won't play in Tuesday's game against the Timberwolves.",
-   "date": "2026-12-01T00:21Z"
+   "detail": "Lillard (calf) is listed as out for Thursday's game against Utah.",
+   "date": "2026-12-03T01:11Z"
   },
   {
    "player_name": "Vit Krejci",
@@ -631,6 +631,13 @@
    "date": "2026-10-05T21:43Z"
   },
   {
+   "player_name": "Trayce Jackson-Davis",
+   "team": "Toronto Raptors",
+   "status": "Out",
+   "detail": "Jackson-Davis (ankle) won't return to Wednesday's game against the Spurs, Josh Lewenberg of TSN.ca reports.",
+   "date": "2026-12-03T02:00Z"
+  },
+  {
    "player_name": "Scottie Barnes",
    "team": "Toronto Raptors",
    "status": "Out",
@@ -666,18 +673,18 @@
    "date": "2026-12-02T00:20Z"
   },
   {
-   "player_name": "Svi Mykhailiuk",
-   "team": "Utah Jazz",
-   "status": "Day-To-Day",
-   "detail": "Mykhailiuk (calf) has been ruled out for Tuesday's game against Golden State.",
-   "date": "2026-12-02T14:59Z"
-  },
-  {
    "player_name": "Josh Green",
    "team": "Utah Jazz",
-   "status": "Day-To-Day",
-   "detail": "Green (ankle) won't return to Tuesday's game versus Golden State. He finished with two points (1-1 FG) and one assist over three minutes.",
-   "date": "2026-12-02T14:57Z"
+   "status": "Out",
+   "detail": "Green (ankle) has been ruled out for Thursday's game against the Trail Blazers.",
+   "date": "2026-12-03T01:12Z"
+  },
+  {
+   "player_name": "Svi Mykhailiuk",
+   "team": "Utah Jazz",
+   "status": "Out",
+   "detail": "Mykhailiuk (calf) has been ruled out for Thursday's game against Portland.",
+   "date": "2026-12-03T01:05Z"
   },
   {
    "player_name": "Lauri Markkanen",
@@ -722,6 +729,6 @@
    "date": "2026-07-30T20:11Z"
   }
  ],
- "_generated_utc": "2026-12-03T01:02:45Z",
+ "_generated_utc": "2026-12-03T03:08:04Z",
  "source": "espn"
 }
