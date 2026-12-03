@@ -230,14 +230,14 @@
    "team_id": 23,
    "team": "Sacramento Kings",
    "conference": "Western Conference",
-   "avg_points_against": 119.4,
-   "avg_points_for": 106.5,
-   "differential": -12.9,
-   "games_behind": "14.5",
-   "losses": 18,
+   "avg_points_against": 119.2,
+   "avg_points_for": 106.2,
+   "differential": -13.0,
+   "games_behind": "15",
+   "losses": 19,
    "playoff_seed": 15,
-   "streak": "L4",
-   "win_percent": ".100",
+   "streak": "L5",
+   "win_percent": ".095",
    "wins": 2,
    "last_ten": "1-9"
   },
@@ -290,15 +290,15 @@
    "team_id": 21,
    "team": "Phoenix Suns",
    "conference": "Western Conference",
-   "avg_points_against": 114.3,
-   "avg_points_for": 112.2,
-   "differential": -2.1,
-   "games_behind": "7.5",
+   "avg_points_against": 113.6,
+   "avg_points_for": 112.3,
+   "differential": -1.3,
+   "games_behind": "7",
    "losses": 11,
    "playoff_seed": 11,
-   "streak": "L4",
-   "win_percent": ".450",
-   "wins": 9,
+   "streak": "W1",
+   "win_percent": ".476",
+   "wins": 10,
    "last_ten": "5-5"
   },
   {
@@ -452,6 +452,6 @@
    "last_ten": "7-3"
   }
  ],
- "_generated_utc": "2026-12-03T04:17:30Z",
+ "_generated_utc": "2026-12-03T05:37:51Z",
  "source": "espn"
 }
