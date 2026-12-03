@@ -10,11 +10,11 @@
    "player_id": 5104157,
    "player_name": "Victor Wembanyama",
    "team_abbrev": "SA",
-   "gp": 20,
+   "gp": 21,
    "window": 10,
-   "window_gmsc": 31.36,
-   "season_gmsc": 29.41,
-   "delta": 1.95
+   "window_gmsc": 30.3,
+   "season_gmsc": 29.58,
+   "delta": 0.72
   },
   {
    "player_id": 3032977,
@@ -30,11 +30,11 @@
    "player_id": 4278073,
    "player_name": "Shai Gilgeous-Alexander",
    "team_abbrev": "OKC",
-   "gp": 20,
+   "gp": 21,
    "window": 10,
-   "window_gmsc": 25.01,
-   "season_gmsc": 23.55,
-   "delta": 1.46
+   "window_gmsc": 26.13,
+   "season_gmsc": 23.81,
+   "delta": 2.32
   },
   {
    "player_id": 4433134,
@@ -67,16 +67,6 @@
    "delta": 0.18
   },
   {
-   "player_id": 4566434,
-   "player_name": "Franz Wagner",
-   "team_abbrev": "ORL",
-   "gp": 19,
-   "window": 10,
-   "window_gmsc": 23.53,
-   "season_gmsc": 19.89,
-   "delta": 3.64
-  },
-  {
    "player_id": 4871144,
    "player_name": "Alperen Sengun",
    "team_abbrev": "HOU",
@@ -85,6 +75,26 @@
    "window_gmsc": 23.46,
    "season_gmsc": 22.31,
    "delta": 1.15
+  },
+  {
+   "player_id": 4566434,
+   "player_name": "Franz Wagner",
+   "team_abbrev": "ORL",
+   "gp": 20,
+   "window": 10,
+   "window_gmsc": 22.82,
+   "season_gmsc": 19.91,
+   "delta": 2.91
+  },
+  {
+   "player_id": 3945274,
+   "player_name": "Luka Doncic",
+   "team_abbrev": "LAL",
+   "gp": 20,
+   "window": 10,
+   "window_gmsc": 22.62,
+   "season_gmsc": 27.41,
+   "delta": -4.79
   },
   {
    "player_id": 3975,
@@ -107,16 +117,6 @@
    "delta": 0.19
   },
   {
-   "player_id": 5041939,
-   "player_name": "Cooper Flagg",
-   "team_abbrev": "DAL",
-   "gp": 19,
-   "window": 10,
-   "window_gmsc": 21.96,
-   "season_gmsc": 21.73,
-   "delta": 0.23
-  },
-  {
    "player_id": 3136195,
    "player_name": "Karl-Anthony Towns",
    "team_abbrev": "NY",
@@ -125,6 +125,16 @@
    "window_gmsc": 21.76,
    "season_gmsc": 20.39,
    "delta": 1.37
+  },
+  {
+   "player_id": 4395628,
+   "player_name": "Zion Williamson",
+   "team_abbrev": "NO",
+   "gp": 20,
+   "window": 10,
+   "window_gmsc": 21.42,
+   "season_gmsc": 20.6,
+   "delta": 0.82
   },
   {
    "player_id": 4683021,
@@ -137,26 +147,6 @@
    "delta": 0.9
   },
   {
-   "player_id": 3945274,
-   "player_name": "Luka Doncic",
-   "team_abbrev": "LAL",
-   "gp": 19,
-   "window": 10,
-   "window_gmsc": 21.39,
-   "season_gmsc": 26.63,
-   "delta": -5.24
-  },
-  {
-   "player_id": 4395628,
-   "player_name": "Zion Williamson",
-   "team_abbrev": "NO",
-   "gp": 19,
-   "window": 10,
-   "window_gmsc": 21.38,
-   "season_gmsc": 20.46,
-   "delta": 0.92
-  },
-  {
    "player_id": 4432166,
    "player_name": "Cade Cunningham",
    "team_abbrev": "DET",
@@ -165,6 +155,16 @@
    "window_gmsc": 21.11,
    "season_gmsc": 20.48,
    "delta": 0.63
+  },
+  {
+   "player_id": 5041939,
+   "player_name": "Cooper Flagg",
+   "team_abbrev": "DAL",
+   "gp": 20,
+   "window": 10,
+   "window_gmsc": 21.02,
+   "season_gmsc": 22.02,
+   "delta": -1.0
   },
   {
    "player_id": 4066261,
@@ -217,16 +217,6 @@
    "delta": -0.85
   },
   {
-   "player_id": 4701230,
-   "player_name": "Jalen Johnson",
-   "team_abbrev": "ATL",
-   "gp": 17,
-   "window": 10,
-   "window_gmsc": 19.12,
-   "season_gmsc": 17.84,
-   "delta": 1.28
-  },
-  {
    "player_id": 4431678,
    "player_name": "Tyrese Maxey",
    "team_abbrev": "PHI",
@@ -235,6 +225,16 @@
    "window_gmsc": 19.03,
    "season_gmsc": 20.25,
    "delta": -1.22
+  },
+  {
+   "player_id": 3064514,
+   "player_name": "Julius Randle",
+   "team_abbrev": "BKN",
+   "gp": 21,
+   "window": 10,
+   "window_gmsc": 18.92,
+   "season_gmsc": 16.73,
+   "delta": 2.19
   },
   {
    "player_id": 4684740,
@@ -247,16 +247,16 @@
    "delta": 2.54
   },
   {
-   "player_id": 3064514,
-   "player_name": "Julius Randle",
-   "team_abbrev": "BKN",
-   "gp": 20,
+   "player_id": 3917376,
+   "player_name": "Jaylen Brown",
+   "team_abbrev": "PHI",
+   "gp": 16,
    "window": 10,
-   "window_gmsc": 18.39,
-   "season_gmsc": 16.76,
-   "delta": 1.63
+   "window_gmsc": 18.35,
+   "season_gmsc": 16.91,
+   "delta": 1.44
   }
  ],
- "_generated_utc": "2026-12-03T03:08:10Z",
+ "_generated_utc": "2026-12-03T04:17:49Z",
  "source": "local"
 }
