@@ -596,18 +596,18 @@
    "date": "2026-10-21T04:22Z"
   },
   {
+   "player_name": "Tobias Harris",
+   "team": "San Antonio Spurs",
+   "status": "Out",
+   "detail": "Harris was assigned to the G League's Austin Spurs and recalled Thursday.",
+   "date": "2026-12-04T15:06Z"
+  },
+  {
    "player_name": "Jayden Quaintance",
    "team": "San Antonio Spurs",
    "status": "Out",
    "detail": "Quaintance (knee) has been ruled out for Friday's game against the Mavericks.",
    "date": "2026-12-03T23:20Z"
-  },
-  {
-   "player_name": "Tobias Harris",
-   "team": "San Antonio Spurs",
-   "status": "Out",
-   "detail": "Harris (calf) is out for Friday's game against the Mavericks.",
-   "date": "2026-12-03T23:19Z"
   },
   {
    "player_name": "Collin Murray-Boyles",
@@ -708,6 +708,6 @@
    "date": "2026-07-30T20:11Z"
   }
  ],
- "_generated_utc": "2026-12-04T06:23:11Z",
+ "_generated_utc": "2026-12-04T15:19:08Z",
  "source": "espn"
 }
