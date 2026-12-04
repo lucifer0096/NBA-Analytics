@@ -117,6 +117,16 @@
    "delta": 0.37
   },
   {
+   "player_id": 4683021,
+   "player_name": "Deni Avdija",
+   "team_abbrev": "POR",
+   "gp": 20,
+   "window": 10,
+   "window_gmsc": 21.86,
+   "season_gmsc": 20.85,
+   "delta": 1.01
+  },
+  {
    "player_id": 3136195,
    "player_name": "Karl-Anthony Towns",
    "team_abbrev": "NY",
@@ -145,16 +155,6 @@
    "window_gmsc": 21.42,
    "season_gmsc": 20.6,
    "delta": 0.82
-  },
-  {
-   "player_id": 4683021,
-   "player_name": "Deni Avdija",
-   "team_abbrev": "POR",
-   "gp": 19,
-   "window": 10,
-   "window_gmsc": 21.39,
-   "season_gmsc": 20.49,
-   "delta": 0.9
   },
   {
    "player_id": 4432166,
@@ -257,6 +257,6 @@
    "delta": 3.24
   }
  ],
- "_generated_utc": "2026-12-04T04:50:12Z",
+ "_generated_utc": "2026-12-04T05:34:37Z",
  "source": "local"
 }

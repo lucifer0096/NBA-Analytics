@@ -245,14 +245,14 @@
    "team_id": 26,
    "team": "Utah Jazz",
    "conference": "Western Conference",
-   "avg_points_against": 114.9,
+   "avg_points_against": 115.0,
    "avg_points_for": 108.3,
-   "differential": -6.6,
-   "games_behind": "12.5",
-   "losses": 17,
+   "differential": -6.7,
+   "games_behind": "13",
+   "losses": 18,
    "playoff_seed": 14,
-   "streak": "W2",
-   "win_percent": ".227",
+   "streak": "L1",
+   "win_percent": ".217",
    "wins": 5,
    "last_ten": "4-6"
   },
@@ -362,21 +362,6 @@
    "last_ten": "5-5"
   },
   {
-   "team_id": 22,
-   "team": "Portland Trail Blazers",
-   "conference": "Western Conference",
-   "avg_points_against": 109.7,
-   "avg_points_for": 115.9,
-   "differential": 6.2,
-   "games_behind": "3",
-   "losses": 7,
-   "playoff_seed": 5,
-   "streak": "L1",
-   "win_percent": ".667",
-   "wins": 14,
-   "last_ten": "6-4"
-  },
-  {
    "team_id": 29,
    "team": "Memphis Grizzlies",
    "conference": "Western Conference",
@@ -388,6 +373,21 @@
    "playoff_seed": 6,
    "streak": "L3",
    "win_percent": ".652",
+   "wins": 15,
+   "last_ten": "6-4"
+  },
+  {
+   "team_id": 22,
+   "team": "Portland Trail Blazers",
+   "conference": "Western Conference",
+   "avg_points_against": 109.6,
+   "avg_points_for": 116.0,
+   "differential": 6.4,
+   "games_behind": "2.5",
+   "losses": 7,
+   "playoff_seed": 5,
+   "streak": "W1",
+   "win_percent": ".682",
    "wins": 15,
    "last_ten": "6-4"
   },
@@ -452,6 +452,6 @@
    "last_ten": "7-3"
   }
  ],
- "_generated_utc": "2026-12-04T04:49:56Z",
+ "_generated_utc": "2026-12-04T05:34:29Z",
  "source": "espn"
 }
