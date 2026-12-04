@@ -654,9 +654,9 @@
   {
    "player_name": "Josh Green",
    "team": "Utah Jazz",
-   "status": "Out",
+   "status": "Day-To-Day",
    "detail": "Green (ankle) has been ruled out for Thursday's game against the Trail Blazers.",
-   "date": "2026-12-03T01:12Z"
+   "date": "2026-12-04T05:50Z"
   },
   {
    "player_name": "Svi Mykhailiuk",
@@ -708,6 +708,6 @@
    "date": "2026-07-30T20:11Z"
   }
  ],
- "_generated_utc": "2026-12-04T02:33:40Z",
+ "_generated_utc": "2026-12-04T06:23:11Z",
  "source": "espn"
 }
