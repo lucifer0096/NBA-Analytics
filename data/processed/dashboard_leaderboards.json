@@ -1519,27 +1519,27 @@
    "team_abbrev": "BKN",
    "games": 20,
    "minutes": 671,
-   "fantasy_points": 657.0,
+   "fantasy_points": 656.0,
    "pts": 405,
-   "reb": 137,
-   "oreb": 15,
+   "reb": 136,
+   "oreb": 14,
    "dreb": 122,
    "ast": 38,
    "stl": 22,
    "blk": 6,
    "to": 45,
    "fgm": 133,
-   "fga": 289,
+   "fga": 288,
    "fg3m": 66,
    "fg3a": 168,
    "ftm": 73,
    "fta": 96,
    "plus_minus": -65,
-   "fgp": 46.0,
+   "fgp": 46.2,
    "fg3p": 39.3,
    "ftp": 76.0,
-   "efg": 57.4,
-   "ts": 61.1
+   "efg": 57.6,
+   "ts": 61.3
   },
   {
    "player_id": 4066383,
@@ -13666,6 +13666,6 @@
    "ts": null
   }
  ],
- "_generated_utc": "2026-12-03T08:09:45Z",
+ "_generated_utc": "2026-12-04T02:33:40Z",
  "source": "local"
 }
