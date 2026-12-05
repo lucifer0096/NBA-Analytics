@@ -1,6 +1,13 @@
 {
  "injuries": [
   {
+   "player_name": "Luguentz Dort",
+   "team": "Atlanta Hawks",
+   "status": "Day-To-Day",
+   "detail": "Dort (shoulder) won't return to Friday's game against the 76ers.",
+   "date": "2026-12-05T07:00Z"
+  },
+  {
    "player_name": "Asa Newell",
    "team": "Atlanta Hawks",
    "status": "Out",
@@ -94,23 +101,16 @@
   {
    "player_name": "Marcus Sasser",
    "team": "Dallas Mavericks",
-   "status": "Day-To-Day",
-   "detail": "Sasser (leg) is listed as doubtful for Friday's game against the Spurs.",
-   "date": "2026-12-03T22:51Z"
+   "status": "Out",
+   "detail": "Sasser (leg) won't play Friday against the Spurs.",
+   "date": "2026-12-05T01:44Z"
   },
   {
    "player_name": "Caleb Martin",
    "team": "Dallas Mavericks",
-   "status": "Day-To-Day",
-   "detail": "Martin (ankle) is doubtful for Friday's game against the Spurs.",
-   "date": "2026-12-03T22:50Z"
-  },
-  {
-   "player_name": "Tobi Lawal",
-   "team": "Dallas Mavericks",
    "status": "Out",
-   "detail": "Lawal (groin) is questionable for Friday's game against San Antonio.",
-   "date": "2026-12-03T22:48Z"
+   "detail": "Martin (ankle) has been ruled out for Friday's game against the Spurs.",
+   "date": "2026-12-05T01:43Z"
   },
   {
    "player_name": "Tarik Biberovic",
@@ -141,25 +141,25 @@
    "date": "2026-12-02T22:45Z"
   },
   {
-   "player_name": "Jalen Duren",
+   "player_name": "Ebuka Okorie",
    "team": "Detroit Pistons",
    "status": "Out",
-   "detail": "Duren is expected to remain sidelined for at least one more week after suffering a left ankle sprain during his rehab for a right hamstring strain, Brett Siegel of ClutchPoints.com reports.",
-   "date": "2026-12-02T20:03Z"
+   "detail": "Okorie (oblique) is questionable for Saturday's game versus Boston.",
+   "date": "2026-12-04T22:19Z"
   },
   {
    "player_name": "Cade Cunningham",
    "team": "Detroit Pistons",
    "status": "Out",
-   "detail": "Cunningham (knee) is listed as out for Wednesday's game versus Memphis.",
-   "date": "2026-12-02T18:05Z"
+   "detail": "Cunningham (knee) won't play Saturday against the Celtics.",
+   "date": "2026-12-04T22:19Z"
   },
   {
-   "player_name": "Ebuka Okorie",
+   "player_name": "Jalen Duren",
    "team": "Detroit Pistons",
    "status": "Out",
-   "detail": "The Pistons announced Tuesday that Okorie (oblique) will miss at least two weeks, per Eric Vincent of ClutchPoints.com.",
-   "date": "2026-11-24T18:37Z"
+   "detail": "Duren is expected to remain sidelined for at least one more week after suffering a left ankle sprain during his rehab for a right hamstring strain, Brett Siegel of ClutchPoints.com reports.",
+   "date": "2026-12-02T20:03Z"
   },
   {
    "player_name": "Taurean Prince",
@@ -197,20 +197,6 @@
    "date": "2026-10-16T16:11Z"
   },
   {
-   "player_name": "Fred VanVleet",
-   "team": "Houston Rockets",
-   "status": "Day-To-Day",
-   "detail": "VanVleet (rest) is out for Tuesday's game against Toronto.",
-   "date": "2026-12-02T14:57Z"
-  },
-  {
-   "player_name": "Isaiah Crawford",
-   "team": "Houston Rockets",
-   "status": "Day-To-Day",
-   "detail": "Crawford (knee) has been ruled out for Tuesday's game against Toronto.",
-   "date": "2026-12-02T14:57Z"
-  },
-  {
    "player_name": "Quenton Jackson",
    "team": "Indiana Pacers",
    "status": "Out",
@@ -246,6 +232,13 @@
    "date": "2026-10-28T21:41Z"
   },
   {
+   "player_name": "Yanic Konan Niederhauser",
+   "team": "LA Clippers",
+   "status": "Out",
+   "detail": "Niederhauser (toe, illness) won't travel with the Clippers for Sunday's game in Minnesota, per Ohm Youngmisuk of ESPN.com.",
+   "date": "2026-12-04T20:51Z"
+  },
+  {
    "player_name": "Darius Garland",
    "team": "LA Clippers",
    "status": "Day-To-Day",
@@ -265,13 +258,6 @@
    "status": "Day-To-Day",
    "detail": "Hachimura (hamstring) is out for Wednesday's game against the Timberwolves, NBA writer Justin Russo reports.",
    "date": "2026-12-03T06:04Z"
-  },
-  {
-   "player_name": "Yanic Konan Niederhauser",
-   "team": "LA Clippers",
-   "status": "Out",
-   "detail": "Niederhauser (toe) is out for Wednesday's game against Minnesota, Farbod Esnaashari of SI.com reports.",
-   "date": "2026-12-02T21:23Z"
   },
   {
    "player_name": "Bradley Beal",
@@ -547,25 +533,32 @@
    "date": "2026-09-11T16:03Z"
   },
   {
-   "player_name": "Robert Williams III",
-   "team": "Portland Trail Blazers",
-   "status": "Out",
-   "detail": "Williams (illness) has been ruled out for Thursday's game against the Jazz.",
-   "date": "2026-12-03T21:05Z"
-  },
-  {
    "player_name": "Yang Hansen",
    "team": "Portland Trail Blazers",
    "status": "Out",
-   "detail": "Hansen (ankle) is listed as out for Thursday's game versus Utah.",
-   "date": "2026-12-03T01:15Z"
+   "detail": "Hansen (ankle) is out for Saturday's game against the Grizzlies.",
+   "date": "2026-12-05T01:11Z"
+  },
+  {
+   "player_name": "Robert Williams III",
+   "team": "Portland Trail Blazers",
+   "status": "Out",
+   "detail": "Williams (illness) is listed as questionable for Saturday's game against the Grizzlies.",
+   "date": "2026-12-05T01:10Z"
+  },
+  {
+   "player_name": "Jrue Holiday",
+   "team": "Portland Trail Blazers",
+   "status": "Day-To-Day",
+   "detail": "Holiday is questionable for Saturday's game against the Grizzlies due to left shoulder soreness.",
+   "date": "2026-12-05T01:09Z"
   },
   {
    "player_name": "Damian Lillard",
    "team": "Portland Trail Blazers",
    "status": "Out",
-   "detail": "Lillard (calf) is listed as out for Thursday's game against Utah.",
-   "date": "2026-12-03T01:11Z"
+   "detail": "Lillard (calf) has been ruled out for Saturday's game against Memphis.",
+   "date": "2026-12-05T01:06Z"
   },
   {
    "player_name": "Vit Krejci",
@@ -610,6 +603,13 @@
    "date": "2026-12-03T23:20Z"
   },
   {
+   "player_name": "Kawhi Leonard",
+   "team": "Toronto Raptors",
+   "status": "Out",
+   "detail": "Leonard (knee) is expected to return in the coming weeks, per Shams Charania of ESPN.",
+   "date": "2026-12-04T20:43Z"
+  },
+  {
    "player_name": "Collin Murray-Boyles",
    "team": "Toronto Raptors",
    "status": "Day-To-Day",
@@ -636,13 +636,6 @@
    "status": "Day-To-Day",
    "detail": "Quickley (foot) has been ruled out for Wednesday's game against San Antonio due to right plantar fasciitis injury management, Esfandiar Baraheni of The Athletic",
    "date": "2026-12-03T05:53Z"
-  },
-  {
-   "player_name": "Kawhi Leonard",
-   "team": "Toronto Raptors",
-   "status": "Out",
-   "detail": "Leonard (knee) is anticipated to be cleared for live contact this week, Blake Murphy of Sportsnet.ca reports.",
-   "date": "2026-12-02T00:22Z"
   },
   {
    "player_name": "RJ Barrett",
@@ -708,6 +701,6 @@
    "date": "2026-07-30T20:11Z"
   }
  ],
- "_generated_utc": "2026-12-04T20:52:44Z",
+ "_generated_utc": "2026-12-05T09:47:11Z",
  "source": "espn"
 }

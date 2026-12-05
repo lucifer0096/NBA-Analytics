@@ -10,11 +10,11 @@
    "player_id": 5104157,
    "player_name": "Victor Wembanyama",
    "team_abbrev": "SA",
-   "gp": 21,
+   "gp": 22,
    "window": 10,
-   "window_gmsc": 30.3,
-   "season_gmsc": 29.58,
-   "delta": 0.72
+   "window_gmsc": 30.42,
+   "season_gmsc": 29.75,
+   "delta": 0.67
   },
   {
    "player_id": 3032977,
@@ -65,6 +65,16 @@
    "window_gmsc": 23.46,
    "season_gmsc": 22.31,
    "delta": 1.15
+  },
+  {
+   "player_id": 5041939,
+   "player_name": "Cooper Flagg",
+   "team_abbrev": "DAL",
+   "gp": 21,
+   "window": 10,
+   "window_gmsc": 22.89,
+   "season_gmsc": 22.37,
+   "delta": 0.52
   },
   {
    "player_id": 4566434,
@@ -167,16 +177,6 @@
    "delta": 0.63
   },
   {
-   "player_id": 5041939,
-   "player_name": "Cooper Flagg",
-   "team_abbrev": "DAL",
-   "gp": 20,
-   "window": 10,
-   "window_gmsc": 21.02,
-   "season_gmsc": 22.02,
-   "delta": -1.0
-  },
-  {
    "player_id": 3908809,
    "player_name": "Donovan Mitchell",
    "team_abbrev": "CLE",
@@ -197,14 +197,14 @@
    "delta": 0.0
   },
   {
-   "player_id": 4845367,
-   "player_name": "Stephon Castle",
-   "team_abbrev": "SA",
-   "gp": 22,
+   "player_id": 1966,
+   "player_name": "LeBron James",
+   "team_abbrev": "PHI",
+   "gp": 18,
    "window": 10,
-   "window_gmsc": 20.01,
-   "season_gmsc": 14.82,
-   "delta": 5.19
+   "window_gmsc": 19.72,
+   "season_gmsc": 17.21,
+   "delta": 2.51
   },
   {
    "player_id": 4065648,
@@ -217,14 +217,14 @@
    "delta": -0.85
   },
   {
-   "player_id": 4431678,
-   "player_name": "Tyrese Maxey",
-   "team_abbrev": "PHI",
-   "gp": 22,
+   "player_id": 4701230,
+   "player_name": "Jalen Johnson",
+   "team_abbrev": "ATL",
+   "gp": 19,
    "window": 10,
-   "window_gmsc": 19.03,
-   "season_gmsc": 20.25,
-   "delta": -1.22
+   "window_gmsc": 19.22,
+   "season_gmsc": 18.04,
+   "delta": 1.18
   },
   {
    "player_id": 3064514,
@@ -257,6 +257,6 @@
    "delta": 3.24
   }
  ],
- "_generated_utc": "2026-12-04T05:34:37Z",
+ "_generated_utc": "2026-12-05T09:47:31Z",
  "source": "local"
 }
