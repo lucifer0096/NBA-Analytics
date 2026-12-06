@@ -167,19 +167,19 @@
    "last_ten": "7-3"
   },
   {
-   "team_id": 2,
-   "team": "Boston Celtics",
+   "team_id": 8,
+   "team": "Detroit Pistons",
    "conference": "Eastern Conference",
-   "avg_points_against": 103.0,
-   "avg_points_for": 111.0,
-   "differential": 8.0,
+   "avg_points_against": 106.1,
+   "avg_points_for": 111.1,
+   "differential": 5.0,
    "games_behind": "3",
    "losses": 8,
    "playoff_seed": 5,
-   "streak": "W2",
+   "streak": "L1",
    "win_percent": ".636",
    "wins": 14,
-   "last_ten": "4-6"
+   "last_ten": "6-4"
   },
   {
    "team_id": 14,
@@ -197,19 +197,19 @@
    "last_ten": "9-1"
   },
   {
-   "team_id": 8,
-   "team": "Detroit Pistons",
+   "team_id": 2,
+   "team": "Boston Celtics",
    "conference": "Eastern Conference",
-   "avg_points_against": 105.6,
-   "avg_points_for": 111.5,
-   "differential": 5.9,
+   "avg_points_against": 103.0,
+   "avg_points_for": 111.3,
+   "differential": 8.3,
    "games_behind": "2.5",
-   "losses": 7,
+   "losses": 8,
    "playoff_seed": 3,
-   "streak": "W2",
-   "win_percent": ".667",
-   "wins": 14,
-   "last_ten": "6-4"
+   "streak": "W3",
+   "win_percent": ".652",
+   "wins": 15,
+   "last_ten": "4-6"
   },
   {
    "team_id": 20,
@@ -362,33 +362,33 @@
    "last_ten": "5-5"
   },
   {
-   "team_id": 29,
-   "team": "Memphis Grizzlies",
+   "team_id": 22,
+   "team": "Portland Trail Blazers",
    "conference": "Western Conference",
    "avg_points_against": 109.3,
-   "avg_points_for": 116.3,
-   "differential": 7.0,
+   "avg_points_for": 114.8,
+   "differential": 5.5,
    "games_behind": "3.5",
    "losses": 8,
    "playoff_seed": 6,
-   "streak": "L3",
+   "streak": "L1",
    "win_percent": ".652",
    "wins": 15,
    "last_ten": "6-4"
   },
   {
-   "team_id": 22,
-   "team": "Portland Trail Blazers",
+   "team_id": 29,
+   "team": "Memphis Grizzlies",
    "conference": "Western Conference",
-   "avg_points_against": 109.6,
-   "avg_points_for": 116.0,
-   "differential": 6.4,
+   "avg_points_against": 108.5,
+   "avg_points_for": 115.8,
+   "differential": 7.3,
    "games_behind": "3",
-   "losses": 7,
+   "losses": 8,
    "playoff_seed": 5,
    "streak": "W1",
-   "win_percent": ".682",
-   "wins": 15,
+   "win_percent": ".667",
+   "wins": 16,
    "last_ten": "6-4"
   },
   {
@@ -452,6 +452,6 @@
    "last_ten": "7-3"
   }
  ],
- "_generated_utc": "2026-12-05T09:47:11Z",
+ "_generated_utc": "2026-12-06T09:29:02Z",
  "source": "espn"
 }

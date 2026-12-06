@@ -78,6 +78,13 @@
    "date": "2026-11-12T21:35Z"
   },
   {
+   "player_name": "Jarrett Allen",
+   "team": "Cleveland Cavaliers",
+   "status": "Day-To-Day",
+   "detail": "Allen (oblique) is listed as questionable for Sunday's game versus Orlando.",
+   "date": "2026-12-05T22:07Z"
+  },
+  {
    "player_name": "Norchad Omier",
    "team": "Cleveland Cavaliers",
    "status": "Out",
@@ -141,6 +148,20 @@
    "date": "2026-12-02T22:45Z"
   },
   {
+   "player_name": "Paul Reed",
+   "team": "Detroit Pistons",
+   "status": "Day-To-Day",
+   "detail": "Reed (ankle) did not return to Saturday's 117-103 loss to Boston. He finished with two points (1-3 FG), one rebound, two assists and one steal across 12 minutes.",
+   "date": "2026-12-06T04:12Z"
+  },
+  {
+   "player_name": "Javonte Green",
+   "team": "Detroit Pistons",
+   "status": "Out",
+   "detail": "Green (groin) won't return to Saturday's game versus the Celtics. He will finish with zero points (0-1 FG) and one rebound over three minutes.",
+   "date": "2026-12-06T02:03Z"
+  },
+  {
    "player_name": "Cade Cunningham",
    "team": "Detroit Pistons",
    "status": "Out",
@@ -165,8 +186,8 @@
    "player_name": "Stephen Curry",
    "team": "Golden State Warriors",
    "status": "Out",
-   "detail": "Curry is expected to join the Warriors in full practices at the end of the week and could return as soon as next Monday against the Pelicans, Nick Friedell of The Athletic reports.",
-   "date": "2026-11-30T20:31Z"
+   "detail": "Head coach Steve Kerr said Saturday that Curry (abdomen) will be listed as questionable for Monday's game against the Pelicans, Luca Evans of the San Francisco Chronicle reports.",
+   "date": "2026-12-05T21:07Z"
   },
   {
    "player_name": "Kristaps Porzingis",
@@ -188,6 +209,20 @@
    "status": "Out",
    "detail": "Butler (knee) could return sometime between January and February as he continues recovering from a torn right ACL, Anthony Slater of ESPN reports.",
    "date": "2026-10-16T16:11Z"
+  },
+  {
+   "player_name": "Tari Eason",
+   "team": "Houston Rockets",
+   "status": "Day-To-Day",
+   "detail": "Eason (illness) is questionable for Sunday's game against the Suns.",
+   "date": "2026-12-05T23:21Z"
+  },
+  {
+   "player_name": "Isaiah Crawford",
+   "team": "Houston Rockets",
+   "status": "Day-To-Day",
+   "detail": "Crawford (knee) is listed as questionable Sunday's game against Phoenix.",
+   "date": "2026-12-05T23:18Z"
   },
   {
    "player_name": "Quenton Jackson",
@@ -225,27 +260,6 @@
    "date": "2026-12-04T20:51Z"
   },
   {
-   "player_name": "Darius Garland",
-   "team": "LA Clippers",
-   "status": "Day-To-Day",
-   "detail": "Garland did not return to Wednesday's 124-122 loss to Minnesota due to right groin soreness, finishing with eight points, three rebounds and eight assists in 20 minutes.",
-   "date": "2026-12-03T15:05Z"
-  },
-  {
-   "player_name": "Brandon Ingram",
-   "team": "LA Clippers",
-   "status": "Day-To-Day",
-   "detail": "Ingram (Achilles) is out for Wednesday's game against Minnesota, per NBA writer Justin Russo.",
-   "date": "2026-12-03T06:04Z"
-  },
-  {
-   "player_name": "Rui Hachimura",
-   "team": "LA Clippers",
-   "status": "Day-To-Day",
-   "detail": "Hachimura (hamstring) is out for Wednesday's game against the Timberwolves, NBA writer Justin Russo reports.",
-   "date": "2026-12-03T06:04Z"
-  },
-  {
    "player_name": "Bradley Beal",
    "team": "LA Clippers",
    "status": "Out",
@@ -258,13 +272,6 @@
    "status": "Out",
    "detail": "Miller underwent surgery Wednesday to repair a torn left rotator cuff and will be re-evaluated in six months, per Law Murray of The Athletic.",
    "date": "2026-08-26T20:04Z"
-  },
-  {
-   "player_name": "Matisse Thybulle",
-   "team": "Los Angeles Lakers",
-   "status": "Day-To-Day",
-   "detail": "Thybulle won't return to Wednesday's game against the Pelicans, Mike Trudell of Spectrum SportsNet reports. He finished with two points (1-3 FG, 0-2 3Pt), one rebounds, two steals and one block over 11 minutes.",
-   "date": "2026-12-03T05:42Z"
   },
   {
    "player_name": "Scotty Pippen Jr.",
@@ -312,15 +319,8 @@
    "player_name": "Kasparas Jakucionis",
    "team": "Milwaukee Bucks",
    "status": "Out",
-   "detail": "Milwaukee recalled Jakucionis from the G League's Wisconsin Herd on Wednesday.",
-   "date": "2026-12-03T15:34Z"
-  },
-  {
-   "player_name": "Cormac Ryan",
-   "team": "Milwaukee Bucks",
-   "status": "Day-To-Day",
-   "detail": "Ryan contributed 14 points (4-9 FG, 3-7 3Pt, 3-5 FT), six rebounds and one steal in 26 minutes during Wednesday's 125-104 preseason defeat against the Bulls.",
-   "date": "2026-12-02T16:01Z"
+   "detail": "Jakucionis (ankle) is listed as probable for Sunday's game against Utah.",
+   "date": "2026-12-05T23:55Z"
   },
   {
    "player_name": "Myles Turner",
@@ -330,18 +330,11 @@
    "date": "2026-11-30T19:18Z"
   },
   {
-   "player_name": "Rudy Gobert",
-   "team": "Minnesota Timberwolves",
-   "status": "Day-To-Day",
-   "detail": "Gobert (foot) has been ruled out for Wednesday's game against the Clippers, Law Murray of The Athletic reports.",
-   "date": "2026-12-03T06:04Z"
-  },
-  {
    "player_name": "LaMelo Ball",
    "team": "Minnesota Timberwolves",
    "status": "Out",
-   "detail": "Head coach Chris Finch said Ball (ankle) won't play in Wednesday's game against the Clippers, Charlie Walton of ZoneCoverage.com reports.",
-   "date": "2026-12-02T15:51Z"
+   "detail": "Ball (ankle) has been ruled out for Sunday's game against the Clippers.",
+   "date": "2026-12-05T22:10Z"
   },
   {
    "player_name": "Jaylen Clark",
@@ -395,23 +388,16 @@
   {
    "player_name": "Jordan Clarkson",
    "team": "New York Knicks",
-   "status": "Day-To-Day",
-   "detail": "Clarkson (foot) didn't participate in Saturday's practice, Jared Schwartz of the New York Post reports.",
-   "date": "2026-12-05T18:38Z"
-  },
-  {
-   "player_name": "Karl-Anthony Towns",
-   "team": "New York Knicks",
-   "status": "Day-To-Day",
-   "detail": "Towns (Achilles) participated in Saturday's practice, Jared Schwartz of the New York Post reports.",
-   "date": "2026-12-05T18:36Z"
-  },
-  {
-   "player_name": "Andre Drummond",
-   "team": "New York Knicks",
    "status": "Out",
-   "detail": "Drummond (concussion) practiced with the Knicks on Saturday, Jared Schwartz of the New York Post reports.",
-   "date": "2026-12-05T18:36Z"
+   "detail": "Clarkson (foot) has been ruled out for Sunday's game against Washington.",
+   "date": "2026-12-05T22:13Z"
+  },
+  {
+   "player_name": "OG Anunoby",
+   "team": "New York Knicks",
+   "status": "Day-To-Day",
+   "detail": "Anunoby is questionable for Sunday's game against the Wizards due to right hamstring tightness.",
+   "date": "2026-12-05T22:06Z"
   },
   {
    "player_name": "Jaden Akins",
@@ -419,13 +405,6 @@
    "status": "Day-To-Day",
    "detail": null,
    "date": "2026-12-05T16:09Z"
-  },
-  {
-   "player_name": "Ajay Mitchell",
-   "team": "Oklahoma City Thunder",
-   "status": "Day-To-Day",
-   "detail": "Mitchell (undisclosed) did not return to Wednesday's 119-111 loss to the Nets. He finished with 13 points (5-11 FG, 1-4 3Pt, 2-2 FT), two rebounds and four assists over 31 minutes.",
-   "date": "2026-12-03T04:05Z"
   },
   {
    "player_name": "Jaylin Williams",
@@ -515,8 +494,8 @@
    "player_name": "Dejounte Murray",
    "team": "Phoenix Suns",
    "status": "Out",
-   "detail": "The Pelicans traded Murray (ankle), a second-round pick and a second-round pick swap to Phoenix in exchange for Jalen Green (illness), Shams Charania of ESPN reports.",
-   "date": "2026-12-03T05:32Z"
+   "detail": "Murray is questionable for Sunday's game against the Rockets due to return to competition reconditioning.",
+   "date": "2026-12-05T23:29Z"
   },
   {
    "player_name": "Mark Williams",
@@ -526,25 +505,18 @@
    "date": "2026-09-11T16:03Z"
   },
   {
+   "player_name": "Jrue Holiday",
+   "team": "Portland Trail Blazers",
+   "status": "Out",
+   "detail": "Holiday (shoulder) has been ruled out for Saturday's game against the Grizzlies.",
+   "date": "2026-12-05T21:00Z"
+  },
+  {
    "player_name": "Yang Hansen",
    "team": "Portland Trail Blazers",
    "status": "Out",
    "detail": "Hansen (ankle) is out for Saturday's game against the Grizzlies.",
    "date": "2026-12-05T01:11Z"
-  },
-  {
-   "player_name": "Robert Williams III",
-   "team": "Portland Trail Blazers",
-   "status": "Out",
-   "detail": "Williams (illness) is listed as questionable for Saturday's game against the Grizzlies.",
-   "date": "2026-12-05T01:10Z"
-  },
-  {
-   "player_name": "Jrue Holiday",
-   "team": "Portland Trail Blazers",
-   "status": "Day-To-Day",
-   "detail": "Holiday is questionable for Saturday's game against the Grizzlies due to left shoulder soreness.",
-   "date": "2026-12-05T01:09Z"
   },
   {
    "player_name": "Damian Lillard",
@@ -617,18 +589,18 @@
    "date": "2026-12-03T05:54Z"
   },
   {
-   "player_name": "Josh Green",
-   "team": "Utah Jazz",
-   "status": "Day-To-Day",
-   "detail": "Green (ankle) has been ruled out for Thursday's game against the Trail Blazers.",
-   "date": "2026-12-04T05:50Z"
-  },
-  {
    "player_name": "Svi Mykhailiuk",
    "team": "Utah Jazz",
    "status": "Out",
-   "detail": "Mykhailiuk (calf) has been ruled out for Thursday's game against Portland.",
-   "date": "2026-12-03T01:05Z"
+   "detail": "Mykhailiuk (calf) has been ruled out for Sunday's game against the Bucks.",
+   "date": "2026-12-06T00:07Z"
+  },
+  {
+   "player_name": "Josh Green",
+   "team": "Utah Jazz",
+   "status": "Out",
+   "detail": "Green's sprained right ankle is scheduled for re-evaluation in roughly 10 days, Eric Spyropoulos of the Jazz's official site reports.",
+   "date": "2026-12-05T21:34Z"
   },
   {
    "player_name": "Lauri Markkanen",
@@ -643,6 +615,13 @@
    "status": "Out",
    "detail": "Jackson has been diagnosed with a torn MCL in his right knee and will be sidelined for 6-to-8 weeks, per Shams Charania of ESPN.",
    "date": "2026-10-27T19:25Z"
+  },
+  {
+   "player_name": "Deandre Ayton",
+   "team": "Washington Wizards",
+   "status": "Day-To-Day",
+   "detail": "Ayton (illness) is listed as questionable for Sunday's game against the Knicks.",
+   "date": "2026-12-05T21:48Z"
   },
   {
    "player_name": "Tristan Vukcevic",
@@ -673,6 +652,6 @@
    "date": "2026-07-30T20:11Z"
   }
  ],
- "_generated_utc": "2026-12-05T20:31:42Z",
+ "_generated_utc": "2026-12-06T09:29:02Z",
  "source": "espn"
 }

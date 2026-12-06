@@ -130,11 +130,11 @@
    "player_id": 4683021,
    "player_name": "Deni Avdija",
    "team_abbrev": "POR",
-   "gp": 20,
+   "gp": 21,
    "window": 10,
-   "window_gmsc": 21.86,
-   "season_gmsc": 20.85,
-   "delta": 1.01
+   "window_gmsc": 21.77,
+   "season_gmsc": 20.83,
+   "delta": 0.94
   },
   {
    "player_id": 3136195,
@@ -187,6 +187,16 @@
    "delta": 1.37
   },
   {
+   "player_id": 4065648,
+   "player_name": "Jayson Tatum",
+   "team_abbrev": "BOS",
+   "gp": 21,
+   "window": 10,
+   "window_gmsc": 20.13,
+   "season_gmsc": 20.7,
+   "delta": -0.57
+  },
+  {
    "player_id": 4396993,
    "player_name": "Tyrese Haliburton",
    "team_abbrev": "IND",
@@ -205,16 +215,6 @@
    "window_gmsc": 19.72,
    "season_gmsc": 17.21,
    "delta": 2.51
-  },
-  {
-   "player_id": 4065648,
-   "player_name": "Jayson Tatum",
-   "team_abbrev": "BOS",
-   "gp": 20,
-   "window": 10,
-   "window_gmsc": 19.72,
-   "season_gmsc": 20.57,
-   "delta": -0.85
   },
   {
    "player_id": 4701230,
@@ -257,6 +257,6 @@
    "delta": 3.24
   }
  ],
- "_generated_utc": "2026-12-05T09:47:31Z",
+ "_generated_utc": "2026-12-06T09:29:14Z",
  "source": "local"
 }
