@@ -30,11 +30,11 @@
    "player_id": 4278073,
    "player_name": "Shai Gilgeous-Alexander",
    "team_abbrev": "OKC",
-   "gp": 21,
+   "gp": 22,
    "window": 10,
-   "window_gmsc": 26.13,
-   "season_gmsc": 23.81,
-   "delta": 2.32
+   "window_gmsc": 25.97,
+   "season_gmsc": 23.66,
+   "delta": 2.31
   },
   {
    "player_id": 4433134,
@@ -47,24 +47,34 @@
    "delta": 2.47
   },
   {
+   "player_id": 6583,
+   "player_name": "Anthony Davis",
+   "team_abbrev": "WSH",
+   "gp": 20,
+   "window": 10,
+   "window_gmsc": 24.1,
+   "season_gmsc": 22.47,
+   "delta": 1.63
+  },
+  {
    "player_id": 3112335,
    "player_name": "Nikola Jokic",
    "team_abbrev": "DEN",
-   "gp": 20,
+   "gp": 21,
    "window": 10,
-   "window_gmsc": 23.97,
-   "season_gmsc": 23.79,
-   "delta": 0.18
+   "window_gmsc": 23.98,
+   "season_gmsc": 24.0,
+   "delta": -0.02
   },
   {
-   "player_id": 4871144,
-   "player_name": "Alperen Sengun",
-   "team_abbrev": "HOU",
-   "gp": 20,
+   "player_id": 4566434,
+   "player_name": "Franz Wagner",
+   "team_abbrev": "ORL",
+   "gp": 21,
    "window": 10,
-   "window_gmsc": 23.46,
-   "season_gmsc": 22.31,
-   "delta": 1.15
+   "window_gmsc": 23.24,
+   "season_gmsc": 20.48,
+   "delta": 2.76
   },
   {
    "player_id": 5041939,
@@ -77,24 +87,14 @@
    "delta": 0.52
   },
   {
-   "player_id": 4566434,
-   "player_name": "Franz Wagner",
-   "team_abbrev": "ORL",
-   "gp": 20,
-   "window": 10,
-   "window_gmsc": 22.82,
-   "season_gmsc": 19.91,
-   "delta": 2.91
-  },
-  {
    "player_id": 3945274,
    "player_name": "Luka Doncic",
    "team_abbrev": "LAL",
-   "gp": 20,
+   "gp": 21,
    "window": 10,
-   "window_gmsc": 22.62,
-   "season_gmsc": 27.41,
-   "delta": -4.79
+   "window_gmsc": 22.83,
+   "season_gmsc": 27.18,
+   "delta": -4.35
   },
   {
    "player_id": 3975,
@@ -107,24 +107,14 @@
    "delta": 0.0
   },
   {
-   "player_id": 3936299,
-   "player_name": "Jamal Murray",
-   "team_abbrev": "DEN",
-   "gp": 19,
+   "player_id": 4871144,
+   "player_name": "Alperen Sengun",
+   "team_abbrev": "HOU",
+   "gp": 21,
    "window": 10,
-   "window_gmsc": 22.33,
-   "season_gmsc": 22.14,
-   "delta": 0.19
-  },
-  {
-   "player_id": 6583,
-   "player_name": "Anthony Davis",
-   "team_abbrev": "WSH",
-   "gp": 19,
-   "window": 10,
-   "window_gmsc": 21.95,
-   "season_gmsc": 21.58,
-   "delta": 0.37
+   "window_gmsc": 22.25,
+   "season_gmsc": 22.71,
+   "delta": -0.46
   },
   {
    "player_id": 4683021,
@@ -135,16 +125,6 @@
    "window_gmsc": 21.77,
    "season_gmsc": 20.83,
    "delta": 0.94
-  },
-  {
-   "player_id": 3136195,
-   "player_name": "Karl-Anthony Towns",
-   "team_abbrev": "NY",
-   "gp": 20,
-   "window": 10,
-   "window_gmsc": 21.76,
-   "season_gmsc": 20.39,
-   "delta": 1.37
   },
   {
    "player_id": 4066261,
@@ -180,11 +160,31 @@
    "player_id": 3908809,
    "player_name": "Donovan Mitchell",
    "team_abbrev": "CLE",
+   "gp": 22,
+   "window": 10,
+   "window_gmsc": 21.09,
+   "season_gmsc": 19.44,
+   "delta": 1.65
+  },
+  {
+   "player_id": 3136195,
+   "player_name": "Karl-Anthony Towns",
+   "team_abbrev": "NY",
    "gp": 21,
    "window": 10,
-   "window_gmsc": 20.51,
-   "season_gmsc": 19.14,
-   "delta": 1.37
+   "window_gmsc": 20.87,
+   "season_gmsc": 20.07,
+   "delta": 0.8
+  },
+  {
+   "player_id": 3936299,
+   "player_name": "Jamal Murray",
+   "team_abbrev": "DEN",
+   "gp": 20,
+   "window": 10,
+   "window_gmsc": 20.7,
+   "season_gmsc": 21.63,
+   "delta": -0.93
   },
   {
    "player_id": 4065648,
@@ -237,26 +237,26 @@
    "delta": 2.19
   },
   {
-   "player_id": 4684740,
-   "player_name": "Amen Thompson",
-   "team_abbrev": "HOU",
-   "gp": 21,
-   "window": 10,
-   "window_gmsc": 18.78,
-   "season_gmsc": 16.24,
-   "delta": 2.54
-  },
-  {
    "player_id": 3992,
    "player_name": "James Harden",
    "team_abbrev": "CLE",
-   "gp": 20,
+   "gp": 21,
    "window": 10,
    "window_gmsc": 18.74,
-   "season_gmsc": 15.51,
-   "delta": 3.24
+   "season_gmsc": 15.08,
+   "delta": 3.66
+  },
+  {
+   "player_id": 4845367,
+   "player_name": "Stephon Castle",
+   "team_abbrev": "SA",
+   "gp": 23,
+   "window": 10,
+   "window_gmsc": 18.65,
+   "season_gmsc": 14.87,
+   "delta": 3.78
   }
  ],
- "_generated_utc": "2026-12-06T09:29:14Z",
+ "_generated_utc": "2026-12-07T10:32:16Z",
  "source": "local"
 }

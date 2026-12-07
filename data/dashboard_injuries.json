@@ -36,11 +36,18 @@
    "date": "2026-09-21T19:50Z"
   },
   {
+   "player_name": "Egor Demin",
+   "team": "Brooklyn Nets",
+   "status": "Day-To-Day",
+   "detail": "Demin (back) is listed as probable for Monday's game against the Bulls.",
+   "date": "2026-12-06T20:41Z"
+  },
+  {
    "player_name": "Moritz Wagner",
    "team": "Brooklyn Nets",
    "status": "Out",
-   "detail": "Wagner (knee) has been ruled out for Wednesday's game against the Thunder, Erik Slater of ClutchPoints.com reports.",
-   "date": "2026-11-30T23:18Z"
+   "detail": "Wagner (knee) has been ruled out for Monday's game against the Bulls.",
+   "date": "2026-12-06T20:36Z"
   },
   {
    "player_name": "Nolan Traore",
@@ -50,11 +57,11 @@
    "date": "2026-11-23T15:22Z"
   },
   {
-   "player_name": "Dennis Schroder",
+   "player_name": "Coby White",
    "team": "Charlotte Hornets",
-   "status": "Out",
-   "detail": "Schroder (hamstring) is out for Wednesday's game the Bulls.",
-   "date": "2026-11-24T22:32Z"
+   "status": "Day-To-Day",
+   "detail": "White (back) is listed as questionable for Monday's game in Toronto.",
+   "date": "2026-12-06T22:22Z"
   },
   {
    "player_name": "Kon Knueppel",
@@ -81,15 +88,8 @@
    "player_name": "Meleek Thomas",
    "team": "Cleveland Cavaliers",
    "status": "Day-To-Day",
-   "detail": "Thomas (illness) has been downgraded to questionable for Sunday's game against Orlando.",
-   "date": "2026-12-06T17:49Z"
-  },
-  {
-   "player_name": "Jarrett Allen",
-   "team": "Cleveland Cavaliers",
-   "status": "Day-To-Day",
-   "detail": "Allen (oblique) is listed as questionable for Sunday's game versus Orlando.",
-   "date": "2026-12-05T22:07Z"
+   "detail": "Thomas (illness) has been ruled out for Sunday's game against the Magic, Danny Cunningham of Sports Radio 92.3 The Fan Cleveland reports.",
+   "date": "2026-12-07T03:09Z"
   },
   {
    "player_name": "Norchad Omier",
@@ -218,25 +218,18 @@
    "date": "2026-10-16T16:11Z"
   },
   {
+   "player_name": "Johnny Furphy",
+   "team": "Indiana Pacers",
+   "status": "Out",
+   "detail": "Furphy (reconditioning) has been ruled out for Monday's game against the Heat.",
+   "date": "2026-12-06T22:20Z"
+  },
+  {
    "player_name": "Quenton Jackson",
    "team": "Indiana Pacers",
    "status": "Out",
    "detail": "Jackson (foot) is expected to miss 10-to-12 weeks, per Dustin Dopirak of The Indianapolis Star.",
    "date": "2026-12-04T18:42Z"
-  },
-  {
-   "player_name": "T.J. McConnell",
-   "team": "Indiana Pacers",
-   "status": "Day-To-Day",
-   "detail": "McConnell (hamstring) is out for Wednesday's game against Atlanta, Brad Rowland of the Locked On Podcast Network reports.",
-   "date": "2026-12-03T05:38Z"
-  },
-  {
-   "player_name": "Tyrese Haliburton",
-   "team": "Indiana Pacers",
-   "status": "Out",
-   "detail": "Haliburton (hamstring injury management) has been ruled out for Wednesday's game against the Hawks.",
-   "date": "2026-12-02T18:24Z"
   },
   {
    "player_name": "Ben Sheppard",
@@ -305,15 +298,15 @@
    "player_name": "Pelle Larsson",
    "team": "Miami Heat",
    "status": "Day-To-Day",
-   "detail": "Larsson (ankle) was a limited participant in Saturday's practice, Eric Nehm of The Athletic reports.",
-   "date": "2026-12-05T17:41Z"
+   "detail": "Larsson (ankle) is questionable for Monday's game against the Pacers.",
+   "date": "2026-12-06T20:52Z"
   },
   {
-   "player_name": "Kasparas Jakucionis",
-   "team": "Milwaukee Bucks",
-   "status": "Out",
-   "detail": "Jakucionis (ankle) is listed as probable for Sunday's game against Utah.",
-   "date": "2026-12-05T23:55Z"
+   "player_name": "Giannis Antetokounmpo",
+   "team": "Miami Heat",
+   "status": "Day-To-Day",
+   "detail": "Antetokounmpo (toe) is listed as questionable for Monday's game against the Pacers.",
+   "date": "2026-12-06T20:51Z"
   },
   {
    "player_name": "Myles Turner",
@@ -326,8 +319,8 @@
    "player_name": "Jaden McDaniels",
    "team": "Minnesota Timberwolves",
    "status": "Day-To-Day",
-   "detail": "McDaniels (illness) has been downgraded to questionable for Sunday's game against the Clippers.",
-   "date": "2026-12-06T17:27Z"
+   "detail": "McDaniels (illness) has been ruled out for Sunday's game against the Clippers.",
+   "date": "2026-12-07T03:11Z"
   },
   {
    "player_name": "LaMelo Ball",
@@ -358,25 +351,18 @@
    "date": "2026-10-29T18:33Z"
   },
   {
-   "player_name": "Jalen Green",
-   "team": "New Orleans Pelicans",
-   "status": "Day-To-Day",
-   "detail": "Head coach Jamahl Mosley said Saturday that the plan is for Green (illness) to make his Pelicans debut in Monday's game against Golden State, Jim Eichenhofer of the Pelicans' official site reports.",
-   "date": "2026-12-05T19:31Z"
-  },
-  {
-   "player_name": "Herbert Jones",
-   "team": "New Orleans Pelicans",
-   "status": "Day-To-Day",
-   "detail": "Jones (knee) is out for Wednesday's game against the Lakers.",
-   "date": "2026-12-03T05:52Z"
-  },
-  {
    "player_name": "Bennedict Mathurin",
    "team": "New Orleans Pelicans",
    "status": "Day-To-Day",
-   "detail": "Mathurin (foot) is out for Wednesday's game against the Lakers.",
-   "date": "2026-12-03T05:51Z"
+   "detail": "Mathurin (foot) is questionable to play in Monday's game against the Warriors.",
+   "date": "2026-12-06T21:29Z"
+  },
+  {
+   "player_name": "Karlo Matkovic",
+   "team": "New Orleans Pelicans",
+   "status": "Day-To-Day",
+   "detail": "Matkovic (Achilles) is listed as probable for Monday's game against the Warriors.",
+   "date": "2026-12-06T21:27Z"
   },
   {
    "player_name": "Julian Reese",
@@ -386,18 +372,18 @@
    "date": "2026-11-25T16:11Z"
   },
   {
+   "player_name": "OG Anunoby",
+   "team": "New York Knicks",
+   "status": "Day-To-Day",
+   "detail": "Anunoby (hamstring) has been ruled out for Sunday's game against the Wizards, Stefan Bondy of The New York Post reports.",
+   "date": "2026-12-07T03:10Z"
+  },
+  {
    "player_name": "Jordan Clarkson",
    "team": "New York Knicks",
    "status": "Out",
    "detail": "Clarkson (foot) has been ruled out for Sunday's game against Washington.",
    "date": "2026-12-05T22:13Z"
-  },
-  {
-   "player_name": "OG Anunoby",
-   "team": "New York Knicks",
-   "status": "Day-To-Day",
-   "detail": "Anunoby is questionable for Sunday's game against the Wizards due to right hamstring tightness.",
-   "date": "2026-12-05T22:06Z"
   },
   {
    "player_name": "Jaden Akins",
@@ -568,11 +554,18 @@
    "date": "2026-12-03T23:20Z"
   },
   {
+   "player_name": "Trayce Jackson-Davis",
+   "team": "Toronto Raptors",
+   "status": "Out",
+   "detail": "Jackson-Davis (ankle) has been ruled out for Monday's game against the Hornets, Blake Murphy of Sportsnet.ca reports.",
+   "date": "2026-12-06T21:14Z"
+  },
+  {
    "player_name": "RJ Barrett",
    "team": "Toronto Raptors",
    "status": "Out",
-   "detail": "Head coach Darko Rajakovic said Saturday that Barrett (hamstring) is progressing well in his recovery but still has a few more steps to complete before being cleared to play, Michael Grange of Sportsnet.ca reports.",
-   "date": "2026-12-05T17:57Z"
+   "detail": "Barrett (hamstring) is listed as questionable for Monday's game against the Hornets, Blake Murphy of Sportsnet.ca reports.",
+   "date": "2026-12-06T21:14Z"
   },
   {
    "player_name": "Kawhi Leonard",
@@ -580,13 +573,6 @@
    "status": "Out",
    "detail": "Leonard (knee) is expected to return in the coming weeks, per Shams Charania of ESPN.",
    "date": "2026-12-04T20:43Z"
-  },
-  {
-   "player_name": "Trayce Jackson-Davis",
-   "team": "Toronto Raptors",
-   "status": "Day-To-Day",
-   "detail": "Jackson-Davis (ankle) won't return to Wednesday's game against the Spurs, Josh Lewenberg of TSN.ca reports.",
-   "date": "2026-12-03T05:54Z"
   },
   {
    "player_name": "Svi Mykhailiuk",
@@ -619,9 +605,9 @@
   {
    "player_name": "Deandre Ayton",
    "team": "Washington Wizards",
-   "status": "Out",
+   "status": "Day-To-Day",
    "detail": "Ayton (illness) has been ruled out for Sunday's game against the Knicks.",
-   "date": "2026-12-06T17:18Z"
+   "date": "2026-12-07T03:10Z"
   },
   {
    "player_name": "Tristan Vukcevic",
@@ -652,6 +638,6 @@
    "date": "2026-07-30T20:11Z"
   }
  ],
- "_generated_utc": "2026-12-06T20:32:58Z",
+ "_generated_utc": "2026-12-07T10:32:03Z",
  "source": "espn"
 }
