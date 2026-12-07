@@ -36,13 +36,6 @@
    "date": "2026-09-21T19:50Z"
   },
   {
-   "player_name": "Egor Demin",
-   "team": "Brooklyn Nets",
-   "status": "Day-To-Day",
-   "detail": "Demin (back) is listed as probable for Monday's game against the Bulls.",
-   "date": "2026-12-06T20:41Z"
-  },
-  {
    "player_name": "Moritz Wagner",
    "team": "Brooklyn Nets",
    "status": "Out",
@@ -74,8 +67,8 @@
    "player_name": "Norman Powell",
    "team": "Chicago Bulls",
    "status": "Out",
-   "detail": "Powell (hamstring) is listed as doubtful for Monday's game against the Nets.",
-   "date": "2026-12-06T19:08Z"
+   "detail": "Powell (hamstring) has been ruled out for Monday's game against Brooklyn.",
+   "date": "2026-12-07T17:36Z"
   },
   {
    "player_name": "Caleb Wilson",
@@ -146,6 +139,13 @@
    "status": "Out",
    "detail": "De Larrea (knee) is out for Friday's game against the Suns.",
    "date": "2026-11-26T23:59Z"
+  },
+  {
+   "player_name": "Jamal Murray",
+   "team": "Denver Nuggets",
+   "status": "Day-To-Day",
+   "detail": "Murray recorded 15 points (7-14 FG, 1-7 3Pt), three rebounds, six assists, one block and one steal across 31 minutes during Sunday's 115-102 victory over the Kings.",
+   "date": "2026-12-07T19:30Z"
   },
   {
    "player_name": "Spencer Jones",
@@ -323,18 +323,18 @@
    "date": "2026-11-30T19:18Z"
   },
   {
-   "player_name": "Jaylen Clark",
-   "team": "Minnesota Timberwolves",
-   "status": "Out",
-   "detail": "Clark (hamstring) was assigned to the G League's Iowa Wolves on Monday.",
-   "date": "2026-12-07T17:24Z"
-  },
-  {
    "player_name": "Donte DiVincenzo",
    "team": "Minnesota Timberwolves",
    "status": "Out",
-   "detail": "DiVincenzo (Achilles) was assigned to the G League's Iowa Wolves on Monday.",
-   "date": "2026-12-07T17:22Z"
+   "detail": "DiVincenzo (Achilles) was recalled from the G League's Iowa Wolves by Minnesota on Monday.",
+   "date": "2026-12-07T20:00Z"
+  },
+  {
+   "player_name": "Jaylen Clark",
+   "team": "Minnesota Timberwolves",
+   "status": "Out",
+   "detail": "Clark (hamstring) was recalled from the G League's Iowa Wolves by Minnesota on Monday.",
+   "date": "2026-12-07T19:55Z"
   },
   {
    "player_name": "Jaden McDaniels",
@@ -358,18 +358,18 @@
    "date": "2026-10-29T18:33Z"
   },
   {
-   "player_name": "Bennedict Mathurin",
-   "team": "New Orleans Pelicans",
-   "status": "Day-To-Day",
-   "detail": "Mathurin (foot) is questionable to play in Monday's game against the Warriors.",
-   "date": "2026-12-06T21:29Z"
-  },
-  {
    "player_name": "Karlo Matkovic",
    "team": "New Orleans Pelicans",
-   "status": "Day-To-Day",
-   "detail": "Matkovic (Achilles) is listed as probable for Monday's game against the Warriors.",
-   "date": "2026-12-06T21:27Z"
+   "status": "Out",
+   "detail": "Matkovic (Achilles) has been ruled out for Monday's game against Golden State.",
+   "date": "2026-12-07T17:38Z"
+  },
+  {
+   "player_name": "Bennedict Mathurin",
+   "team": "New Orleans Pelicans",
+   "status": "Out",
+   "detail": "Mathurin (foot) has been ruled out for Monday's game against the Warriors.",
+   "date": "2026-12-07T17:38Z"
   },
   {
    "player_name": "Julian Reese",
@@ -398,13 +398,6 @@
    "status": "Out",
    "detail": "Clarkson (foot) has been ruled out for Sunday's game against Washington.",
    "date": "2026-12-05T22:13Z"
-  },
-  {
-   "player_name": "Jaden Akins",
-   "team": "New York Knicks",
-   "status": "Day-To-Day",
-   "detail": null,
-   "date": "2026-12-05T16:09Z"
   },
   {
    "player_name": "Jaylin Williams",
@@ -473,15 +466,15 @@
    "player_name": "Dean Wade",
    "team": "Philadelphia 76ers",
    "status": "Out",
-   "detail": "Wade (hamstring) has been ruled out for Friday's game against Atlanta.",
-   "date": "2026-12-03T22:07Z"
+   "detail": "Wade (illness) did not participate in Monday's practice, per Kyle Neubeck of AllPHLY.com",
+   "date": "2026-12-07T17:57Z"
   },
   {
    "player_name": "Jaylen Brown",
    "team": "Philadelphia 76ers",
    "status": "Out",
-   "detail": "Brown (hamstring) is out for Friday's game against Atlanta.",
-   "date": "2026-12-03T22:04Z"
+   "detail": "Brown (hamstring) didn't participate in Monday's practice, Kyle Neubeck of AllPHLY.com reports.",
+   "date": "2026-12-07T17:56Z"
   },
   {
    "player_name": "Ariel Hukporti",
@@ -652,6 +645,6 @@
    "date": "2026-07-30T20:11Z"
   }
  ],
- "_generated_utc": "2026-12-07T17:34:33Z",
+ "_generated_utc": "2026-12-07T20:09:47Z",
  "source": "espn"
 }
