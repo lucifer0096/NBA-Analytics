@@ -3,9 +3,9 @@
   {
    "player_name": "Luguentz Dort",
    "team": "Atlanta Hawks",
-   "status": "Day-To-Day",
-   "detail": "Dort (shoulder) won't return to Friday's game against the 76ers.",
-   "date": "2026-12-05T07:00Z"
+   "status": "Out",
+   "detail": "Dort has been diagnosed with an AC joint sprain in his left shoulder and will be re-evaluated in approximately seven to 10 days.",
+   "date": "2026-12-07T16:08Z"
   },
   {
    "player_name": "Asa Newell",
@@ -305,8 +305,8 @@
    "player_name": "Pelle Larsson",
    "team": "Miami Heat",
    "status": "Day-To-Day",
-   "detail": "Larsson (ankle) is questionable for Monday's game against the Pacers.",
-   "date": "2026-12-06T20:52Z"
+   "detail": "Larsson (ankle) has been upgraded to probable for Monday's game against the Pacers.",
+   "date": "2026-12-07T16:23Z"
   },
   {
    "player_name": "Giannis Antetokounmpo",
@@ -323,6 +323,20 @@
    "date": "2026-11-30T19:18Z"
   },
   {
+   "player_name": "Jaylen Clark",
+   "team": "Minnesota Timberwolves",
+   "status": "Out",
+   "detail": "Clark (hamstring) was assigned to the G League's Iowa Wolves on Monday.",
+   "date": "2026-12-07T17:24Z"
+  },
+  {
+   "player_name": "Donte DiVincenzo",
+   "team": "Minnesota Timberwolves",
+   "status": "Out",
+   "detail": "DiVincenzo (Achilles) was assigned to the G League's Iowa Wolves on Monday.",
+   "date": "2026-12-07T17:22Z"
+  },
+  {
    "player_name": "Jaden McDaniels",
    "team": "Minnesota Timberwolves",
    "status": "Day-To-Day",
@@ -335,20 +349,6 @@
    "status": "Out",
    "detail": "Ball (ankle) has been ruled out for Sunday's game against the Clippers.",
    "date": "2026-12-05T22:10Z"
-  },
-  {
-   "player_name": "Jaylen Clark",
-   "team": "Minnesota Timberwolves",
-   "status": "Out",
-   "detail": "Clark (hamstring) has begun individual on-court workouts and will be re-evaluated in 10 days.",
-   "date": "2026-11-29T19:07Z"
-  },
-  {
-   "player_name": "Donte DiVincenzo",
-   "team": "Minnesota Timberwolves",
-   "status": "Out",
-   "detail": "DiVincenzo (Achilles) has been cleared for team basketball activities and is targeting a return to game action in January, Jon Krawczynski of The Athletic reports.",
-   "date": "2026-11-24T17:10Z"
   },
   {
    "player_name": "Anthony Edwards",
@@ -377,6 +377,13 @@
    "status": "Day-To-Day",
    "detail": "The Pelicans transferred Reese from the G League's Laketown Squadron, and he will be available for New Orleans' game against the Warriors on Monday.",
    "date": "2026-11-25T16:11Z"
+  },
+  {
+   "player_name": "Dalton Knecht",
+   "team": "New York Knicks",
+   "status": "Day-To-Day",
+   "detail": "Knecht ended Wednesday's 135-105 win over the Bulls with 10 points (4-6 FG, 2-4 3Pt), seven rebounds, one assist and one block in 16 minutes.",
+   "date": "2026-12-07T16:31Z"
   },
   {
    "player_name": "OG Anunoby",
@@ -645,6 +652,6 @@
    "date": "2026-07-30T20:11Z"
   }
  ],
- "_generated_utc": "2026-12-07T16:13:46Z",
+ "_generated_utc": "2026-12-07T17:34:33Z",
  "source": "espn"
 }
