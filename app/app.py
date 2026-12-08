@@ -778,6 +778,54 @@ def _render_league(league: str, season: str, tab_labels: list) -> None:
                                    "the collector stores it as a final result.")
 
     # -------------------------------------------------------------------------
+    # Rest & back-to-back edge: season-level scheduling context at the END
+    # of the Schedule tab (the per-game views above stay first). The sample
+    # selector exists because one mid-season stretch of back-to-backs is far
+    # too thin to read anything into.
+    # -------------------------------------------------------------------------
+
+    with tabs["Schedule & Scores"]:
+        shared.section("Rest & back-to-back edge")
+        _seasons = shared.schedule_seasons(league)
+        if len(_seasons) < 2:
+            st.caption(
+                "Not enough committed schedules to measure rest yet -- a "
+                "rest interval needs the team's own previous game to "
+                "compare against.")
+        else:
+            _ranges = {
+                "Current season": _seasons[-1:],
+                "Last 3 seasons": _seasons[-3:],
+                "Last 5 seasons": _seasons[-5:],
+                "All seasons": _seasons,
+            }
+            _pick = st.radio(
+                "Sample", list(_ranges), horizontal=True,
+                key=f"rest_range_{league}",
+                help="Days off are measured between a team's own "
+                     "consecutive games inside each season; every number "
+                     "is a real final from the schedule files.")
+            rest_df, rest_note = shared.rest_edge(
+                tuple(_ranges[_pick]), league)
+            st.caption(
+                "Team win rate and average point margin by days off between "
+                "a team's own consecutive games (calendar days from the "
+                "schedule's UTC kickoff stamps; the first game of each "
+                "season is excluded -- there is no prior game to measure "
+                "rest against). Back-to-back means 0 days off. "
+                "Regular-season finals only. This is an observed "
+                "association across the stated sample, NOT causation and "
+                "NOT a prediction for any specific game: schedule "
+                "strength, load management and tanking all move these "
+                "numbers. " + rest_note)
+            if not rest_df.empty:
+                st.dataframe(
+                    rest_df.rename(columns={
+                        "rest": "Rest", "team_games": "Team-games",
+                        "win_rate": "Win %", "avg_margin": "Avg margin"}),
+                    width="stretch", hide_index=True)
+
+    # -------------------------------------------------------------------------
     # Awards Ladder: MVP / ROY / DPOY / 6th Man / MIP races + season stat
     # leaders
     # -------------------------------------------------------------------------

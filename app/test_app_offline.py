@@ -2508,3 +2508,125 @@ def test_load_scoreboard_parses_both_live_score_shapes(monkeypatch):
         assert frame.iloc[6]["status_period"] == "Q4"
     finally:
         shared_module.load_scoreboard.clear()
+
+
+# ---------------------------------------------------------------------------
+# Rest & back-to-back edge (Schedule tab)
+# ---------------------------------------------------------------------------
+
+def _rest_schedule(games):
+    """Synthetic schedule payload: games = [(date, home, away, hs, as)]."""
+    import pandas as pd
+
+    rows = [{"game_id": str(i), "date": d, "season": "2027-28",
+             "home_abbrev": h, "away_abbrev": a, "home_score": str(hs),
+             "away_score": str(as_), "status": "STATUS_FINAL",
+             "neutral": "False", "round": ""}
+            for i, (d, h, a, hs, as_) in enumerate(games)]
+    return pd.DataFrame(rows)
+
+
+def test_rest_edge_buckets_by_days_off(monkeypatch):
+    """Days off are a count, not a vibe: T1's own run gives exactly one
+    team-game per bucket (0/1/2/3+ days off) with the right win rate and
+    margin in each, the first game of the season is excluded, and every
+    opponent appears exactly once so their rows are firsts too -- nothing
+    leaks in from a team that only played one game."""
+    import shared as shared_module
+
+    # Jan 1 (first -> excluded), then gaps of 1/2/3/4 calendar days =
+    # 0/1/2/3 days off. Opponents X1..X5 each play only this one game.
+    synth = _rest_schedule([
+        ("2027-01-01T00:00Z", "T1", "X1", 100, 90),
+        ("2027-01-02T00:00Z", "T1", "X2", 110, 100),   # 0 off, +10 W
+        ("2027-01-04T00:00Z", "T1", "X3", 95, 100),    # 1 off, -5 L
+        ("2027-01-07T00:00Z", "T1", "X4", 105, 100),   # 2 off, +5 W
+        ("2027-01-11T00:00Z", "T1", "X5", 90, 100),    # 3+ off, -10 L
+    ])
+    monkeypatch.setattr(shared_module, "load_schedule",
+                        lambda season, league="nba": (synth, "synthetic"))
+    shared_module.rest_edge.clear()
+    try:
+        df, note = shared_module.rest_edge(("2027-28",), "nba")
+    finally:
+        shared_module.rest_edge.clear()
+
+    assert list(df["rest"]) == ["Back-to-back", "1 day off", "2 days off",
+                                "3+ days off"]
+    assert list(df["team_games"]) == [1, 1, 1, 1]
+    assert list(df["win_rate"]) == [100.0, 0.0, 100.0, 0.0]
+    assert list(df["avg_margin"]) == [10.0, -5.0, 5.0, -10.0]
+    # The note accounts for every exclusion instead of implying full cover.
+    assert "4 team-games" in note
+    assert "6 first-games-of-season excluded" in note
+    assert "Observed association only" in note
+
+
+def test_rest_edge_counts_same_utc_date_as_back_to_back(monkeypatch):
+    """Two of one team's games on the SAME UTC date give -1 days off, which
+    must land in Back-to-back -- pd.cut's bins are right-closed, and a
+    left edge of exactly -1 silently dropped all 4 such games from the
+    real 2026-27 count (680 slots -> 646 instead of 650) until pinned."""
+    import shared as shared_module
+
+    synth = _rest_schedule([
+        ("2027-03-01T01:00Z", "T1", "X1", 100, 90),
+        ("2027-03-01T23:00Z", "T1", "X2", 120, 100),
+    ])
+    monkeypatch.setattr(shared_module, "load_schedule",
+                        lambda season, league="nba": (synth, "synthetic"))
+    shared_module.rest_edge.clear()
+    try:
+        df, note = shared_module.rest_edge(("2027-28",), "nba")
+    finally:
+        shared_module.rest_edge.clear()
+
+    assert len(df) == 1, "the same-date game fell outside every bin"
+    assert df.loc[0, "rest"] == "Back-to-back"
+    assert df.loc[0, "team_games"] == 1
+    assert df.loc[0, "avg_margin"] == 20.0
+
+
+def test_rest_edge_honest_without_finals(monkeypatch):
+    """A schedule where nothing has been played yet must yield an empty
+    frame plus a note saying so -- never a table of fabricated zeros."""
+    import pandas as pd
+
+    import shared as shared_module
+
+    unplayed = pd.DataFrame([{
+        "game_id": "1", "date": "2027-10-01T00:00Z", "season": "2027-28",
+        "home_abbrev": "T1", "away_abbrev": "T2",
+        "home_score": "", "away_score": "", "status": "STATUS_SCHEDULED",
+        "neutral": "False", "round": ""}])
+    monkeypatch.setattr(shared_module, "load_schedule",
+                        lambda season, league="nba": (unplayed, "unplayed"))
+    shared_module.rest_edge.clear()
+    try:
+        df, note = shared_module.rest_edge(("2027-28",), "nba")
+    finally:
+        shared_module.rest_edge.clear()
+
+    assert df.empty
+    assert "No final games found" in note
+    assert "invented rather than measured" in note
+
+
+def test_schedule_tab_renders_rest_edge_section(offline_espn):
+    """The rest section reaches the Schedule tab with its method and its
+    causality guard on screen, the sample selector exists, and the table
+    (or an honest note) accompanies it -- every assertion holds on the
+    committed schedules a fresh checkout has."""
+    at = _render("app/app.py", offline_espn)
+    assert "Rest & back-to-back edge" in _markdown_text(at)
+
+    caps = " ".join(str(c.value) for c in at.caption).lower()
+    assert "days off between" in caps, "the method is never stated"
+    assert "association" in caps, "the causality guard is missing"
+    assert "first game of each season" in caps, (
+        "the first-game exclusion is never stated")
+
+    assert any(str(r.label) == "Sample" for r in at.radio), (
+        "the sample selector never rendered")
+    # Rows from the committed schedules, or rest_edge's own honest note.
+    assert "no final games found" in caps or "team-games" in caps

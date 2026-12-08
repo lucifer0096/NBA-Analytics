@@ -1403,6 +1403,128 @@ def filter_schedule_games(games: pd.DataFrame, team: str,
     return view
 
 
+def schedule_seasons(league: str = "nba") -> list:
+    """Season labels with a committed schedule file, oldest -> newest.
+    Derived from the directory itself rather than a hardcoded list, so a
+    newly collected season shows up without touching this function."""
+    return sorted(p.stem for p in _league_sub("schedules", league).glob("*.json"))
+
+
+@st.cache_data(ttl=300, show_spinner=False)
+def rest_edge(seasons: tuple, league: str = "nba") -> tuple:
+    """(DataFrame, note) -- team win rate and average point margin grouped
+    by days off between games, across the given seasons.
+
+    For every FINAL game in each season's schedule both teams get a row:
+    days off = calendar days between this game and the SAME team's previous
+    game in the SAME season (UTC dates from the schedule's own kickoff
+    stamps, so no timezone conversion can move a game across midnight and
+    invent or erase a back-to-back). Buckets: back-to-back (0 days off --
+    any same-UTC-day oddity lands here too), 1 day off, 2 days off, 3+
+    days off. The first game of each season is excluded: with no prior
+    game there is no rest to measure.
+
+    Honest by construction, and the caller's caption repeats each point:
+
+    - Regular-season schedules only (postseason lives in its own files
+      here), and only games with final scores -- an unfilled score cell
+      is excluded, never read as a 0-0.
+    - Observed association, NOT causation: schedule strength, which teams
+      actually get back-to-backs, load management and tanking all move
+      these numbers, so a rest edge is never a prediction for a specific
+      game.
+    - Fewer than two populated buckets (or no finals at all) -> honest
+      note and an empty frame, never a fabricated table."""
+    frames = []
+    skipped = 0
+    for season in seasons:
+        games, _ = load_schedule(season, league)
+        needed = {"date", "home_abbrev", "away_abbrev",
+                  "home_score", "away_score"}
+        if games.empty or not needed <= set(games.columns):
+            skipped += 1
+            continue
+        g = games.copy()
+        g["date"] = pd.to_datetime(g["date"], utc=True, errors="coerce")
+        for col in ("home_score", "away_score"):
+            # Unfilled score cells ('' / null) coerce to NaN: those games
+            # have not been played, so they are dropped, never zeroed.
+            g[col] = pd.to_numeric(g[col], errors="coerce")
+        g = g.dropna(subset=["date", "home_score", "away_score"])
+        if g.empty:
+            skipped += 1
+            continue
+        home = pd.DataFrame({
+            "season": season, "date": g["date"], "team": g["home_abbrev"],
+            "opp": g["away_abbrev"], "scored": g["home_score"],
+            "allowed": g["away_score"]})
+        away = pd.DataFrame({
+            "season": season, "date": g["date"], "team": g["away_abbrev"],
+            "opp": g["home_abbrev"], "scored": g["away_score"],
+            "allowed": g["home_score"]})
+        frames.append(pd.concat([home, away], ignore_index=True))
+
+    if not frames:
+        return pd.DataFrame(), (
+            f"No final games found in {len(seasons)} selected schedule "
+            "file(s): a rest split would be invented rather than measured.")
+
+    long = (pd.concat(frames, ignore_index=True)
+            .sort_values(["season", "team", "date"]))
+    # Previous game WITHIN the same season (grouping by season too, so a
+    # season's first game is a first -- not a months-long "rest" gap off
+    # the previous season's last game).
+    prev = long.groupby(["season", "team"])["date"].shift(1)
+    first_of_season = int(prev.isna().sum())
+    gap_days = (long["date"].dt.normalize() - prev.dt.normalize()).dt.days
+    off_days = gap_days - 1  # played yesterday -> 0 days off
+
+    valid = long[prev.notna()].copy()
+    if valid.empty:
+        return pd.DataFrame(), (
+            "Every selected game is a team's first of its season, so there "
+            "is no rest to measure yet.")
+
+    off = off_days[prev.notna()]
+    # bins are right-closed: (-10000, 0] catches 0 days off AND the
+    # negative off produced by two games on the same UTC date, so no row
+    # can silently fall outside every bin.
+    valid["rest"] = pd.cut(
+        off, bins=[-10_000, 0, 1, 2, 10_000],
+        labels=["Back-to-back", "1 day off", "2 days off",
+                "3+ days off"]).astype(str)
+    valid["margin"] = valid["scored"] - valid["allowed"]
+    valid["win"] = (valid["margin"] > 0).astype(int)
+
+    agg = (valid.groupby("rest", observed=False)
+           .agg(team_games=("win", "size"), wins=("win", "sum"),
+                avg_margin=("margin", "mean"))
+           .reindex(["Back-to-back", "1 day off", "2 days off",
+                     "3+ days off"])
+           .dropna(subset=["team_games"])
+           .reset_index())
+    if agg.empty:
+        return pd.DataFrame(), (
+            "No rest interval could be measured between finals in the "
+            "selected seasons.")
+    agg["win_rate"] = (100 * agg["wins"] / agg["team_games"]).round(1)
+    agg["avg_margin"] = agg["avg_margin"].round(1)
+    agg = agg[["rest", "team_games", "win_rate", "avg_margin"]]
+    agg["team_games"] = agg["team_games"].astype(int)
+
+    span = (f"{seasons[0]} to {seasons[-1]}" if len(seasons) > 1
+            else str(seasons[0]))
+    note = (
+        f"{int(agg['team_games'].sum())} team-games, {span} regular season "
+        f"({len(seasons)} selected, {skipped} without usable finals); "
+        f"{first_of_season} first-games-of-season excluded (no prior game "
+        "to measure rest against). Days off are calendar days between a "
+        "team's own consecutive games. Observed association only -- "
+        "schedule strength, load management and tanking move these "
+        "numbers, so this never predicts a specific game.")
+    return agg, note
+
+
 @st.cache_data(ttl=300, show_spinner=False)
 def load_race_history(season: str, league: str = "nba") -> tuple:
     """(snapshot list, note) from data/races/{season}.json (the WNBA's

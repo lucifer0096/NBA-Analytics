@@ -5,6 +5,40 @@ behind each batch. Automated `data:` collector refreshes are omitted --
 they carry no code change. Every batch below landed with its tests
 green and CI green.
 
+## 2026-12-09
+
+### feat(schedule): rest & back-to-back edge from the full schedule history
+
+The Schedule tab now ends with a **Rest & back-to-back edge** section:
+team win rate and average point margin grouped by days off between a
+team's own consecutive games, with a sample selector (Current season /
+Last 3 / Last 5 / All seasons). 17 seasons of committed schedules
+already carried this answer -- nothing on the dashboard asked the
+question.
+
+- **Days off is a count, not a vibe**: calendar days between a team's
+  UTC kickoff dates within the same season. Grouping by season too, so
+  a season's opener is a first game rather than a months-long "rest"
+  gap off last season's finale. Timezone conversion never enters, so no
+  game can move across midnight and invent or erase a back-to-back.
+- **Every exclusion is stated**: first games of each season (no prior
+  game to measure against), unplayed games (an unfilled score cell is
+  never read as 0-0), and postseason (its own files). The note counts
+  team-games, seasons, and exclusions instead of implying full cover.
+- **Association, never causation**: the caption says schedule strength,
+  load management and tanking all move these numbers, so it never
+  predicts a specific game.
+- **A real bin bug, caught by arithmetic**: `pd.cut` is right-closed, so
+  a left edge of exactly -1 silently dropped every same-UTC-date game
+  (4 in 2026-27: 680 team-slots became 646 instead of 650). The bins now
+  start far below zero, and a regression test pins a same-date pair to
+  Back-to-back.
+- 4 app tests: bucket math (win rate + margin per bucket, firsts
+  excluded), the same-date regression, the no-finals degradation, and a
+  render test pinning method + causality guard + the sample selector
+  (260 passed, 2 deselected, ruff clean).
+- `docs/DASHBOARD.md` updated.
+
 ## 2026-12-01
 
 ### feat(hotform): a who's-hot board from the accumulated box scores

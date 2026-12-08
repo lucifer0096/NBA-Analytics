@@ -183,6 +183,22 @@ per league, with that league's season and data.
    shows tip-off, status, venue and TV instead of pretending a box score
    exists. Unreachable ESPN degrades to a caption saying why -- the
    committed schedule carries scores, never per-player lines or PBP.
+   At the bottom of the tab sits **Rest & back-to-back edge**
+   (`rest_edge()` in `app/shared.py`): team win rate and average point
+   margin grouped by days off between a team's own consecutive games,
+   over a selectable sample (Current season / Last 3 / Last 5 / All
+   seasons). Days off are calendar days between UTC kickoff dates within
+   the same season, so no timezone conversion can move a game across
+   midnight and invent or erase a back-to-back; the first game of each
+   season is excluded (no prior game exists to measure rest against),
+   unplayed games are dropped (an unfilled score cell is never read as
+   0-0), and postseason stays out (its own files above). The caption
+   states it is an observed association only -- schedule strength, load
+   management and tanking all move these numbers, so it never predicts a
+   specific game. 17 seasons of committed schedules make this the one
+   historical question the per-season files could already answer: across
+   all of them, back-to-backs sit at 46.2% wins / -1.3 average margin vs
+   52.1% / +0.8 after 3+ days off.
 5. **Injuries**: ESPN's CURRENT injury report (site.api `/injuries`,
    live-first with a 600 s cache and `data/dashboard_injuries.json` as
    the committed fallback) as one table -- Status, Player, Team, Detail
