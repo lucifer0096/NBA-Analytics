@@ -22,7 +22,7 @@ import awards
 st.set_page_config(page_title="All-Time Stats", page_icon="📊", layout="wide")
 
 shared.inject_css()
-st.title("All-Time Stats")
+st.title("🏆 All-Time Stats")
 
 with st.sidebar:
     st.markdown("### Data inventory")

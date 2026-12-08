@@ -76,10 +76,10 @@ def test_home_page_renders_offline(offline_espn):
     # the season selector) even with every live call failing.
     assert any("NBA Analytics" in str(t.value) for t in at.title)
     tab_labels = [str(t.label) for t in at.tabs]
-    assert tab_labels == ["NBA", "Schedule & Scores", "Standings",
-                          "Injuries", "Awards Ladder", "Court View",
-                          "WNBA", "Schedule & Scores", "Standings",
-                          "Injuries", "Awards Ladder", "Court View"]
+    assert tab_labels == ["NBA", "📅 Schedule & Scores", "📊 Standings",
+                          "🩹 Injuries", "🏆 Awards Ladder", "🏟️ Court View",
+                          "WNBA", "📅 Schedule & Scores", "📊 Standings",
+                          "🩹 Injuries", "🏆 Awards Ladder", "🏟️ Court View"]
     # KPI strip is season-scoped: inventory, tip-off, scoring leader -- one
     # strip per league tab (the Model (validation) KPI was removed from
     # this page). NBA's three come first, then WNBA's.
@@ -131,7 +131,7 @@ def test_home_injuries_tab_renders_honest_state(offline_espn):
     fetch-failed note -- never a stack trace, never another season's
     rows under the header."""
     at = _render("app/app.py", offline_espn)
-    assert "Injuries" in [str(t.label) for t in at.tabs]
+    assert "🩹 Injuries" in [str(t.label) for t in at.tabs]
     captions = " ".join(str(c.value) for c in at.caption)
     infos = " ".join(str(i.value) for i in at.info)
     assert ("Offline fallback" in captions
@@ -1495,10 +1495,10 @@ def test_deep_link_league_reorders_league_tabs(offline_espn):
     at.run()
     assert not at.exception, f"page raised: {at.exception}"
     labels = [str(t.label) for t in at.tabs]
-    assert labels == ["WNBA", "Schedule & Scores", "Standings",
-                      "Injuries", "Awards Ladder", "Court View",
-                      "NBA", "Schedule & Scores", "Standings",
-                      "Injuries", "Awards Ladder", "Court View"]
+    assert labels == ["WNBA", "📅 Schedule & Scores", "📊 Standings",
+                      "🩹 Injuries", "🏆 Awards Ladder", "🏟️ Court View",
+                      "NBA", "📅 Schedule & Scores", "📊 Standings",
+                      "🩹 Injuries", "🏆 Awards Ladder", "🏟️ Court View"]
     # An unknown league label is ignored, not crashed on.
     plain = AppTest.from_file(str(REPO_ROOT / "app/app.py"),
                               default_timeout=30)
@@ -1518,10 +1518,10 @@ def test_deep_link_tab_reorders_tabs(offline_espn):
     at.run()
     assert not at.exception, f"page raised: {at.exception}"
     labels = [str(t.label) for t in at.tabs]
-    assert labels == ["NBA", "Court View", "Schedule & Scores", "Standings",
-                      "Injuries", "Awards Ladder", "WNBA", "Court View",
-                      "Schedule & Scores", "Standings", "Injuries",
-                      "Awards Ladder"]
+    assert labels == ["NBA", "🏟️ Court View", "📅 Schedule & Scores",
+                      "📊 Standings", "🩹 Injuries", "🏆 Awards Ladder",
+                      "WNBA", "🏟️ Court View", "📅 Schedule & Scores",
+                      "📊 Standings", "🩹 Injuries", "🏆 Awards Ladder"]
 
 
 def test_deep_link_player_opens_profile(offline_espn):

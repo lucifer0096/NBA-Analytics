@@ -69,7 +69,7 @@ import awards
 st.set_page_config(page_title="NBA Analytics", page_icon="🏀", layout="wide")
 
 shared.inject_css()
-st.title("NBA Analytics")
+st.title("🏀 NBA Analytics")
 
 # ---------------------------------------------------------------------------
 # Sidebar: one season selector per league + both inventories + freshness
@@ -250,7 +250,11 @@ def _render_league(league: str, season: str, tab_labels: list) -> None:
 
     # Section sub-tabs: the caller owns the ?tab= reordering so both league
     # tabs show the requested section first (labels are identical).
-    tabs = dict(zip(tab_labels, st.tabs(tab_labels)))
+    tabs = dict(zip(
+        tab_labels,
+        st.tabs([f"{TAB_ICONS.get(label, '')} {label}".strip()
+                 for label in tab_labels]),
+    ))
 
     # -------------------------------------------------------------------------
     # Standings
@@ -309,7 +313,7 @@ def _render_league(league: str, season: str, tab_labels: list) -> None:
                 table = full[full["conference"] == conference].copy()
                 if table.empty:
                     continue
-                shared.section(conference)
+                shared.section(f"📊 {conference}")
                 table = table.sort_values(
                     "playoff_seed", na_position="last"
                 ).reset_index(drop=True)
@@ -442,7 +446,7 @@ def _render_league(league: str, season: str, tab_labels: list) -> None:
         # the US's PREVIOUS date) instead of tomorrow's games or nothing.
         today = shared.local_today(tz)
         scoreboard, sb_note = shared.load_today_scoreboard(league, str(tz))
-        shared.section("Today's games")
+        shared.section("🏀 Today's games")
         if scoreboard.empty:
             off_note = (
                 "The NBA offseason runs Jun–Oct; historical results and the "
@@ -489,7 +493,7 @@ def _render_league(league: str, season: str, tab_labels: list) -> None:
             )
             shared.source_caption(sb_note)
 
-        shared.section(f"{season} schedule & results")
+        shared.section(f"📅 {season} schedule & results")
         if games.empty:
             st.info(f"No collected schedule for {season} yet: run the collector "
                     f"(`{snapshot_cmd}`).")
@@ -632,7 +636,7 @@ def _render_league(league: str, season: str, tab_labels: list) -> None:
             # Same team/venue filters as the results above, its own CSV, and
             # an honest empty state for a bracket that doesn't exist yet.
             # -----------------------------------------------------------------
-            shared.section(f"{season} postseason")
+            shared.section(f"🏆 {season} postseason")
             post, post_note = shared.load_postseason_schedule(season, league)
             post_view = shared.filter_schedule_games(post, team_pick,
                                                      venue_pick)
@@ -706,7 +710,7 @@ def _render_league(league: str, season: str, tab_labels: list) -> None:
             # yet -- fetched live from ESPN's summary endpoint (cached 15
             # min), because the committed schedule carries scores but not
             # per-player lines or PBP. Postseason labels carry a (PO) mark.
-            shared.section("Game detail: box score & play-by-play")
+            shared.section("📋 Game detail: box score & play-by-play")
             labels: list = []
             game_ids: list = []
             seen: set = set()
@@ -785,7 +789,7 @@ def _render_league(league: str, season: str, tab_labels: list) -> None:
     # -------------------------------------------------------------------------
 
     with tabs["Schedule & Scores"]:
-        shared.section("Rest & back-to-back edge")
+        shared.section("😴 Rest & back-to-back edge")
         _seasons = shared.schedule_seasons(league)
         if len(_seasons) < 2:
             st.caption(
@@ -830,7 +834,7 @@ def _render_league(league: str, season: str, tab_labels: list) -> None:
         # error is measured here instead of assumed. Same section pattern
         # as above -- and the weights are read from the file, never
         # restated from memory.
-        shared.section("Projection accuracy (projected vs final)")
+        shared.section("🎯 Projection accuracy (projected vs final)")
         proj_rows, proj_meta, proj_note = shared.load_projection_accuracy(
             season, league)
         _weights = proj_meta.get("weights") or {}
@@ -880,7 +884,7 @@ def _render_league(league: str, season: str, tab_labels: list) -> None:
         # leader. Unconditional (an unannounced season renders honest
         # pending rows), and the stat leaders stay below the races where
         # they were.
-        shared.section("Official season awards")
+        shared.section("🏆 Official season awards")
         official_top = shared.load_official_winners(season, league)
         st.markdown(
             shared.season_award_row_html(
@@ -907,7 +911,7 @@ def _render_league(league: str, season: str, tab_labels: list) -> None:
         # daily snapshots; the MVP trend chart below already covers the
         # trend, so it is never drawn twice.
         if season == shared.current_season_label(league):
-            shared.section("MVP progress tracker -- ESPN, live")
+            shared.section("👑 MVP progress tracker -- ESPN, live")
             live_rows, live_note = shared.load_live_mvp_race(season, league)
             if live_rows:
                 snapshots, _ = shared.load_race_history(season, league)
@@ -932,7 +936,7 @@ def _render_league(league: str, season: str, tab_labels: list) -> None:
             # draft class (one cached call that also names the row); no
             # standings call -- the ROY formula scales by nothing but the
             # games the rookie played.
-            shared.section("ROY progress tracker -- ESPN, live")
+            shared.section("⭐ ROY progress tracker -- ESPN, live")
             roy_rows, roy_note = shared.load_live_rookie_race(season, league)
             if roy_rows:
                 snapshots, _ = shared.load_race_history(season, league)
@@ -956,7 +960,7 @@ def _render_league(league: str, season: str, tab_labels: list) -> None:
         # is played (the series block names the Finals mid-series); an
         # honest info row when the Finals isn't in the record yet or ESPN
         # is unreachable, never a guess.
-        shared.section("Finals MVP calculator -- official vs formula")
+        shared.section("🏆 Finals MVP calculator -- official vs formula")
         fmvp_rows, fmvp_info, fmvp_note = shared.load_finals_series(
             season, league)
         if fmvp_rows:
@@ -1003,7 +1007,7 @@ def _render_league(league: str, season: str, tab_labels: list) -> None:
             # The ESPN-vs-app split, named: the live ESPN trackers sit at
             # the top of the tab; everything under this header is computed
             # HERE from collected box scores (the five race ladders below).
-            shared.section("Calculated races -- the app's own math")
+            shared.section("🧮 Calculated races -- the app's own math")
             col_l, col_r = st.columns(2)
 
             def _race(key: str) -> None:
@@ -1077,7 +1081,7 @@ def _render_league(league: str, season: str, tab_labels: list) -> None:
             # carrying the SELECTED race there is no line to draw --
             # the caption says what is missing instead of a one-point
             # chart (never a fabricated flat line).
-            shared.section("Race trend")
+            shared.section("📈 Race trend")
             trend_key = st.radio(
                 "Race", ["mvp", "dpoy", "sixth_man", "mip", "roy"],
                 horizontal=True, key=f"trend_race_{league}",
@@ -1112,7 +1116,7 @@ def _render_league(league: str, season: str, tab_labels: list) -> None:
             # Official vs algorithm: each race's homegrown #1 next to the
             # season's ACTUAL award winner from ESPN's award index -- a
             # transparent scorecard, not official voting on either side.
-            shared.section("Official vs algorithm winners")
+            shared.section("⚖️ Official vs algorithm winners")
             official_here = shared.load_official_winners(season, league)
             for race_key in ("mvp", "dpoy", "sixth_man", "mip", "roy"):
                 st.markdown(
@@ -1287,6 +1291,11 @@ league_tabs = shared.league_tabs()
 # way).
 tab_labels = ["Schedule & Scores", "Standings", "Injuries",
               "Awards Ladder", "Court View"]
+# Icons are DISPLAY-only: the ?tab= deep link and the tabs dict inside
+# _render_league both keep matching the PLAIN names, so ?tab=Court View
+# still works after the labels gain an emoji.
+TAB_ICONS = {"Schedule & Scores": "📅", "Standings": "📊",
+             "Injuries": "🩹", "Awards Ladder": "🏆", "Court View": "🏟️"}
 deep_tab = st.query_params.get("tab") or ""
 if deep_tab in tab_labels:
     tab_labels = [deep_tab] + [label for label in tab_labels

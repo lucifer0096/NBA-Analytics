@@ -21,7 +21,7 @@ import awards
 st.set_page_config(page_title="GOAT Rankings", page_icon="🐐", layout="wide")
 
 shared.inject_css()
-st.title("GOAT Rankings")
+st.title("🐐 GOAT Rankings")
 
 with st.sidebar:
     st.markdown("### Data inventory")

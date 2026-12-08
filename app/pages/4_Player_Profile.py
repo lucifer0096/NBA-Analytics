@@ -33,7 +33,7 @@ st.set_page_config(page_title="Player Profile", page_icon="🧑‍🏀",
                    layout="wide")
 
 shared.inject_css()
-st.title("Player Profile")
+st.title("👤 Player Profile")
 
 with st.sidebar:
     st.markdown("### Data inventory")

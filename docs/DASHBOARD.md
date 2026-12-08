@@ -494,6 +494,12 @@ width so nothing is squeezed or hidden:
 
 All styling is one CSS block in `shared.inject_css()`, CSS-only with no JS:
 
+- basketball-orange accent (`#F58426`, pinned in
+  `.streamlit/config.toml` on the dark arena base) with hardwood as the
+  second mark: the hero strip carries pure-CSS court markings -- the
+  three-point arc (a huge ring centred off-canvas so only its left arc
+  shows), free-throw circle, lane lines, backboard, hoop, and hardwood
+  plank lines -- all at low opacity so the pills stay the reading focus,
 - accent-gradient page title, hero strip with season and
   reader-local-today pills plus the consolidated freshness note,
 - quiet metric tiles, accent-underlined tabs (inactive ones faded),
@@ -508,8 +514,14 @@ All styling is one CSS block in `shared.inject_css()`, CSS-only with no JS:
   are pure CSS (`:hover`), including the image fallback (headshot `<img>`
   over a team-logo `background-image`, so a CDN 404 just shows the logo);
 - every color derived from Streamlit's own theme tokens
-  (`--primary-color`, `--secondary-background-color`, `--text-color`), so
-  a theme change can't break contrast;
+  (`--primary-color`, `--secondary-background-color`, `--text-color`, plus
+  the local `--na-accent`/`--na-gold`/`--na-hardwood` palette at the top of
+  the block), so a theme change can't break contrast;
+- icons everywhere a section starts: tab labels carry one each
+  (📅 Schedule & Scores, 📊 Standings, 🩹 Injuries, 🏆 Awards Ladder,
+  🏟️ Court View), as do the page titles and every `shared.section()`
+  header -- but the icons are DISPLAY-only, so `?tab=Court View` and the
+  internal `tabs[...]` lookup keys keep matching the plain names;
 - small screens: nothing is fixed-width (every table/chart takes
   `width="stretch"` with native horizontal scroll), the hero/court/
   bench strips wrap (`flex-wrap`) and race rows carry `min-width: 0`

@@ -52,7 +52,10 @@ CSS = """
 <style>
 :root {
   --na-gold: #F5C542;
-  --na-accent: var(--primary-color, #FF4B2B);
+  /* Basketball orange: the accent reads 'court', not 'generic alert red'.
+     Hardwood is the arena's second mark, used only as a warm wash. */
+  --na-accent: var(--primary-color, #F58426);
+  --na-hardwood: #C68642;
   --na-card: color-mix(in srgb, var(--secondary-background-color) 70%, transparent);
   --na-border: color-mix(in srgb, var(--text-color) 14%, transparent);
 }
@@ -71,9 +74,54 @@ CSS = """
   display: flex; flex-wrap: wrap; align-items: center; gap: 10px;
   padding: 12px 16px; margin: 4px 0 14px;
   border: 1px solid var(--na-border); border-radius: 14px;
+  position: relative; overflow: hidden;
   background: linear-gradient(120deg,
-    color-mix(in srgb, var(--na-accent) 14%, transparent), transparent 55%),
+    color-mix(in srgb, var(--na-accent) 14%, transparent),
+    color-mix(in srgb, var(--na-hardwood) 7%, transparent) 45%,
+    transparent 70%),
     var(--na-card);
+}
+/* Court markings, pure CSS, right side of the hero: hardwood plank lines,
+   the three-point arc (a huge ring centred off-canvas so only its left arc
+   shows), free-throw circle, lane lines, backboard and hoop. All at low
+   opacity so the pills stay the reading focus. */
+.na-hero::before {
+  content: "";
+  position: absolute; inset: 0; pointer-events: none;
+  background-image:
+    radial-gradient(circle, color-mix(in srgb, var(--na-accent) 45%, transparent) 4px, transparent 5px),
+    linear-gradient(color-mix(in srgb, var(--text-color) 22%, transparent),
+                    color-mix(in srgb, var(--text-color) 22%, transparent)),
+    radial-gradient(circle, transparent 34px,
+        color-mix(in srgb, var(--text-color) 11%, transparent) 35px,
+        color-mix(in srgb, var(--text-color) 11%, transparent) 37px, transparent 38px),
+    radial-gradient(circle, transparent 198px,
+        color-mix(in srgb, var(--text-color) 9%, transparent) 199px,
+        color-mix(in srgb, var(--text-color) 9%, transparent) 201px, transparent 202px),
+    linear-gradient(color-mix(in srgb, var(--text-color) 9%, transparent),
+                    color-mix(in srgb, var(--text-color) 9%, transparent)),
+    linear-gradient(color-mix(in srgb, var(--text-color) 9%, transparent),
+                    color-mix(in srgb, var(--text-color) 9%, transparent)),
+    repeating-linear-gradient(0deg,
+        color-mix(in srgb, var(--na-hardwood) 6%, transparent) 0 1px,
+        transparent 1px 22px);
+  background-repeat: no-repeat;
+  background-position:
+    calc(100% - 24px) 50%,
+    calc(100% - 12px) 50%,
+    calc(100% - 190px) 50%,
+    calc(100% - 232px) 50%,
+    calc(100% - 152px) calc(50% - 36px),
+    calc(100% - 152px) calc(50% + 34px),
+    0 0;
+  background-size:
+    12px 12px,
+    2px 34px,
+    76px 76px,
+    400px 400px,
+    152px 2px,
+    152px 2px,
+    100% 100%;
 }
 .na-pill {
   display: inline-block; padding: 3px 12px; border-radius: 999px;

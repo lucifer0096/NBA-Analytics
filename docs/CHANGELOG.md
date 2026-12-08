@@ -7,6 +7,26 @@ green and CI green.
 
 ## 2026-12-09
 
+### feat(ui): basketball-specific theme + icons on every section
+
+The app leaned on Streamlit's generic dark theme with a red-ish accent.
+It now carries a basketball identity end to end:
+
+- **Pinned theme**: `.streamlit/config.toml` primary is basketball orange
+  `#F58426` (was the generic red-orange `#FF4B2B`) on the same dark arena
+  base; the CSS palette gains `--na-hardwood` beside the orange and gold.
+- **Court markings in the hero**, pure CSS: the three-point arc (a huge
+  ring centred off-canvas so only its left arc shows), free-throw circle,
+  lane lines, backboard, hoop and hardwood plank lines -- all low
+  opacity so the season/today pills stay the reading focus.
+- **Icons on every section**: the five content tabs (📅 Schedule &
+  Scores, 📊 Standings, 🩹 Injuries, 🏆 Awards Ladder, 🏟️ Court View), the
+  page titles (🏀 NBA Analytics, 🏆 All-Time Stats, 🐐 GOAT Rankings,
+  👤 Player Profile) and all 15 plain `shared.section()` headers. The
+  icons are DISPLAY-only: `?tab=` deep links and the internal tabs dict
+  keep matching the plain labels, which the tests pin explicitly.
+- 268 passed / 2 deselected, ruff clean. Documented in docs/DASHBOARD.md.
+
 ### feat(projections): an accuracy ledger -- projections measured against finals
 
 The near-term projections were overwritten every run, so nothing could
