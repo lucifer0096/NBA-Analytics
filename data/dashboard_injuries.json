@@ -59,9 +59,9 @@
   {
    "player_name": "Josh Giddey",
    "team": "Chicago Bulls",
-   "status": "Out",
+   "status": "Day-To-Day",
    "detail": "Giddey (hamstring) won't play in Monday's game against the Nets, Will Gottlieb reports.",
-   "date": "2026-12-07T23:30Z"
+   "date": "2026-12-08T06:48Z"
   },
   {
    "player_name": "Norman Powell",
@@ -311,9 +311,16 @@
   {
    "player_name": "Giannis Antetokounmpo",
    "team": "Miami Heat",
-   "status": "Out",
+   "status": "Day-To-Day",
    "detail": "Antetokounmpo (toe) has been ruled out for Monday's game against the Pacers.",
-   "date": "2026-12-07T23:03Z"
+   "date": "2026-12-08T02:33Z"
+  },
+  {
+   "player_name": "Klay Thompson",
+   "team": "Miami Heat",
+   "status": "Day-To-Day",
+   "detail": "Thompson will not return to Monday's game against the Pacers after rolling his left ankle.",
+   "date": "2026-12-08T02:21Z"
   },
   {
    "player_name": "Myles Turner",
@@ -645,6 +652,6 @@
    "date": "2026-07-30T20:11Z"
   }
  ],
- "_generated_utc": "2026-12-08T02:01:43Z",
+ "_generated_utc": "2026-12-08T12:23:10Z",
  "source": "espn"
 }
