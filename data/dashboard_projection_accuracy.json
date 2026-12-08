@@ -1,0 +1,28 @@
+{
+ "bucket_order": [
+  "Same day",
+  "1-2 days out",
+  "3-7 days out",
+  "8-14 days out",
+  "15-21 days out"
+ ],
+ "weights": {
+  "pts": 1.0,
+  "reb": 1.0,
+  "ast": 2.0,
+  "stl": 3.0,
+  "blk": 3.0,
+  "to": -1.0
+ },
+ "seasons": {
+  "2026-27": {
+   "buckets": [],
+   "scored": 0,
+   "no_player_row": 0,
+   "dnp_zero": 0,
+   "pending": 5014
+  }
+ },
+ "_generated_utc": "2026-12-08T21:18:04Z",
+ "source": "local"
+}

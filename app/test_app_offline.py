@@ -2630,3 +2630,92 @@ def test_schedule_tab_renders_rest_edge_section(offline_espn):
         "the sample selector never rendered")
     # Rows from the committed schedules, or rest_edge's own honest note.
     assert "no final games found" in caps or "team-games" in caps
+
+
+# ---------------------------------------------------------------------------
+# Projection accuracy (Schedule tab)
+# ---------------------------------------------------------------------------
+
+def test_load_projection_accuracy_serves_the_selected_season(monkeypatch):
+    """The loader returns the requested season's buckets and repeats the
+    scoring weights + settlement counts the collector recorded; an
+    unrecorded season is an honest empty, never another season's numbers
+    under this label."""
+    import shared as shared_module
+
+    payload = {
+        "_generated_utc": "2026-12-09T00:00:00Z",
+        "bucket_order": ["Same day"],
+        "weights": {"pts": 1.0, "ast": 2.0},
+        "seasons": {"2026-27": {
+            "buckets": [{"bucket": "Same day", "n": 2, "mae": 6.0,
+                         "bias": -4.0, "rmse": 7.21}],
+            "scored": 2, "no_player_row": 1, "dnp_zero": 1, "pending": 3}},
+    }
+    monkeypatch.setattr(
+        shared_module, "_read_fallback",
+        lambda name, league="nba": payload)
+    shared_module.load_projection_accuracy.clear()
+
+    rows, meta, note = shared_module.load_projection_accuracy("2026-27")
+
+    assert rows[0]["mae"] == 6.0
+    assert meta["weights"] == {"pts": 1.0, "ast": 2.0}
+    assert meta["pending"] == 3 and meta["no_player_row"] == 1
+    assert "as of" in note
+
+    # A season the ledger never ran for: empty + a note naming the reason.
+    rows2, meta2, note2 = shared_module.load_projection_accuracy("2025-26")
+    assert rows2 == [] and meta2 == {}
+    assert "No projection ledger for 2025-26" in note2
+    shared_module.load_projection_accuracy.clear()
+
+
+def test_schedule_tab_renders_projection_accuracy_section(offline_espn):
+    """The accuracy section reaches the Schedule tab with its method, units
+    and causality-free framing on screen, and with whichever state the
+    committed data is in: per-bucket rows, or the honest 'nothing settled
+    yet' note (the current state -- the ledger only just started
+    recording). Both branches are pinned so the test holds as data lands."""
+    import shared as shared_module
+
+    shared_module.load_projection_accuracy.clear()
+    at = _render("app/app.py", offline_espn)
+
+    assert "Projection accuracy (projected vs final)" in _markdown_text(at)
+    caps = " ".join(str(c.value) for c in at.caption).lower()
+    assert "settled against the real final" in caps
+    assert "bias = mean(actual − projected)" in caps, (
+        "the bias sign is never explained")
+    assert "never scored as 0" in caps, (
+        "the no-box-score-row handling is never stated")
+
+    has_table = any(
+        "Days before the game" in list(getattr(df, "columns", []))
+        for df in at.dataframe)
+    honest_empty = "no settled projections yet" in caps
+    assert has_table or honest_empty, (
+        "neither the accuracy table nor its honest empty note rendered")
+    shared_module.load_projection_accuracy.clear()
+
+
+def test_schedule_tab_draws_projection_table_when_settled(
+        offline_espn, monkeypatch):
+    """With settled buckets available the section draws them as a TABLE
+    (not only a caption) -- patched at the loader, so the test needs no raw
+    box score to prove the rendering path."""
+    import shared as shared_module
+
+    monkeypatch.setattr(
+        shared_module, "load_projection_accuracy",
+        lambda season, league="nba": (
+            [{"bucket": "Same day", "n": 2, "mae": 6.0, "bias": -4.0,
+              "rmse": 7.21}],
+            {"weights": {"pts": 1.0}, "scored": 2, "no_player_row": 0,
+             "dnp_zero": 0, "pending": 0},
+            "Settled against real finals."))
+    at = _render("app/app.py", offline_espn)
+    cols = [list(getattr(getattr(df, "value", None), "columns", []))
+            for df in at.dataframe]
+    assert any("Days before the game" in c and "MAE" in c for c in cols), (
+        "settled buckets rendered no table")

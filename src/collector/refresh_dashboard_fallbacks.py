@@ -992,6 +992,264 @@ def refresh_projections(season: str, horizon_days: int = 21) -> dict:
         return {}
 
 
+# --- projection accuracy ledger -------------------------------------------
+# dashboard_projections.json is overwritten every run, so nothing could ever
+# say how good a projection was. The ledger keeps the LAST projection per
+# (game, player, horizon bucket) for games not yet settled; once a game's box
+# score exists, each stored projection moves to the accuracy trail with its
+# real final. The dashboard then shows error BY HORIZON (same day vs three
+# weeks out) from measured finals instead of asking anyone to trust the model.
+
+PROJECTION_BUCKETS = (
+    ("Same day", 0, 0),
+    ("1-2 days out", 1, 2),
+    ("3-7 days out", 3, 7),
+    ("8-14 days out", 8, 14),
+    ("15-21 days out", 15, 21),
+)
+
+
+def _projection_bucket(days_before: int):
+    """Horizon label for a projection made `days_before` the game, or None
+    outside the published window (which is simply not recorded)."""
+    for label, lo, hi in PROJECTION_BUCKETS:
+        if lo <= days_before <= hi:
+            return label
+    return None
+
+
+def _proj_paths(season: str) -> tuple:
+    """(pending ledger CSV, settled accuracy trail CSV) for one season.
+    DATA_DIR-relative like every other fallback: the projection model is
+    NBA-only, so only the NBA tree ever carries these."""
+    return (os.path.join(DATA_DIR, "projection_ledger", f"{season}.csv"),
+            os.path.join(DATA_DIR, "projection_accuracy", f"{season}.csv"))
+
+
+def _actual_points(season: str) -> tuple:
+    """({(game_id, player_id): {"fp", "played", "name"}}, {settled game
+    ids}) from this season's raw box scores, priced with scoring.score_row
+    -- the exact target the projection model was trained on, so projected
+    and actual are never in different units. A box-score row flagged
+    did_not_play is a real 0 (that is what a points league scores it); a
+    game whose file exists counts as settled even for players with no row
+    in it (see the caller: those are recorded, not scored as 0). An
+    unreadable file is skipped with a warning, never fatal -- the next
+    snapshot run re-fetches it."""
+    import glob
+
+    sys.path.insert(0, os.path.join(REPO_ROOT, "src", "model"))
+    import scoring
+
+    actuals: dict = {}
+    games: set = set()
+    skipped = 0
+    for path in sorted(glob.glob(
+            os.path.join(RAW_DIR, season, "games", "*.json"))):
+        try:
+            with open(path, encoding="utf-8") as f:
+                payload = json.load(f)
+            rows = payload.get("players") or []
+            if not isinstance(rows, list):
+                raise ValueError("players field is not a list")
+            # The file is named by game id, so the game is settled even if
+            # no player row in it parses.
+            games.add(os.path.splitext(os.path.basename(path))[0])
+            for row in rows:
+                if row.get("game_id") is None or row.get("player_id") is None:
+                    continue
+                key = (str(row["game_id"]), str(row["player_id"]))
+                dnp = bool(row.get("did_not_play"))
+                actuals[key] = {
+                    "fp": 0.0 if dnp else scoring.score_row(row),
+                    "played": not dnp,
+                    "name": row.get("player_name") or "",
+                }
+        except (OSError, ValueError, TypeError, KeyError, AttributeError,
+                json.JSONDecodeError):
+            skipped += 1
+            continue
+    if skipped:
+        print(f"  WARNING [{season}]: skipped {skipped} unreadable box "
+              "score file(s) while settling projections -- kept pending")
+    return actuals, games
+
+
+def refresh_projection_accuracy(season: str, payload: dict = None) -> dict:
+    """Advance the projection ledger and rebuild the accuracy fallback.
+
+    1. Upsert this run's fresh projections (only when `payload` was just
+       written -- re-upserting an old file would file stale numbers under
+       today's horizon bucket) keyed by (game, player, bucket), so the file
+       stays bounded: at most one row per horizon per projected player.
+    2. Move every ledger row whose game now has a box score to the settled
+       accuracy trail with its real final, and drop it from the ledger.
+    3. Rebuild data/dashboard_projection_accuracy.json from ALL settled
+       trails, per season and per horizon bucket.
+
+    Honest by construction: players projected but absent from a settled
+    game's box score are recorded with an EMPTY actual (counted in the
+    note, excluded from the error math) rather than scored as 0 -- nobody
+    can tell "didn't play" from "left the team" after the fact, and
+    inventing a 0 would overstate the model's error in a way the data
+    can't back. Did-not-play rows ARE in the box score and score their
+    real 0. A season with no ledger at all is an honest empty, never a
+    fabricated table.
+    """
+    import pandas as pd
+
+    if LEAGUE != "nba":
+        print("  projection accuracy: the trained model is NBA-only -- "
+              f"skipping for {leagues.display(LEAGUE)}")
+        return {}
+    ledger_path, accuracy_path = _proj_paths(season)
+    today = datetime.now(timezone.utc).date()
+    key_cols = ["game_id", "player_id", "bucket"]
+    ledger_cols = key_cols + ["date", "team_id", "position",
+                              "projected_points", "snapshot_date"]
+    trail_cols = key_cols + ["player_name", "position", "projected",
+                             "actual", "played"]
+
+    def _read(path, cols):
+        if not os.path.exists(path):
+            return pd.DataFrame(columns=cols)
+        try:
+            df = pd.read_csv(path, dtype=str)
+        except (OSError, ValueError):
+            print(f"  WARNING: {path} unreadable -- starting a fresh one")
+            return pd.DataFrame(columns=cols)
+        missing = [c for c in cols if c not in df.columns]
+        return df if not missing else df.reindex(columns=cols)
+
+    ledger = _read(ledger_path, ledger_cols)
+    trail = _read(accuracy_path, trail_cols)
+
+    # 1. Upsert this run's projections by (game, player, bucket).
+    if payload and str(payload.get("season")) == str(season):
+        fresh = []
+        for row in payload.get("projections") or []:
+            game_date = _as_date(row.get("date"))
+            if game_date is None or row.get("player_id") is None:
+                continue
+            bucket = _projection_bucket((game_date - today).days)
+            if bucket is None:
+                continue  # outside the published window: not recorded
+            fresh.append({
+                "game_id": str(row.get("game_id")),
+                "player_id": str(row.get("player_id")),
+                "bucket": bucket,
+                "date": row.get("date"),
+                "team_id": str(row.get("team_id")),
+                "position": row.get("position"),
+                "projected_points": float(row.get("projected_points") or 0),
+                "snapshot_date": today.isoformat(),
+            })
+        if fresh:
+            ledger = pd.concat([ledger, pd.DataFrame(fresh)],
+                               ignore_index=True)
+            # keep="last": the newest run's value wins inside a bucket.
+            ledger = ledger.drop_duplicates(key_cols, keep="last")
+
+    # 2. Settle rows whose game has a box score.
+    actuals, settled_games = _actual_points(season)
+    if not ledger.empty:
+        is_settled = ledger["game_id"].isin(settled_games)
+        settled = ledger[is_settled]
+        if not settled.empty:
+            settled_rows = []
+            for _, r in settled.iterrows():
+                hit = actuals.get((r["game_id"], r["player_id"]))
+                settled_rows.append({
+                    "game_id": r["game_id"],
+                    "player_id": r["player_id"],
+                    "bucket": r["bucket"],
+                    "player_name": hit["name"] if hit else "",
+                    "position": r.get("position") or "",
+                    "projected": float(r["projected_points"] or 0),
+                    # Empty (not 0) when the player has no box-score row:
+                    # the note counts those, the error math skips them.
+                    "actual": float(hit["fp"]) if hit else "",
+                    "played": int(hit["played"]) if hit else "",
+                })
+            trail = pd.concat([trail, pd.DataFrame(settled_rows)],
+                              ignore_index=True)
+            trail = trail.drop_duplicates(key_cols, keep="last")
+            ledger = ledger[~is_settled]
+
+    # 3. Rebuild the dashboard aggregate from EVERY settled trail, so a
+    #    finished season keeps its record and the selector can show it.
+    #    The trail is persisted FIRST so this run's settled rows are part
+    #    of this run's aggregate, not tomorrow's.
+    trail_dir = os.path.dirname(accuracy_path)
+    if not trail.empty:
+        os.makedirs(trail_dir, exist_ok=True)
+        trail.sort_values(key_cols + ["position"]).to_csv(
+            accuracy_path, index=False)
+    seasons_payload = {}
+    if os.path.isdir(trail_dir):
+        for name in sorted(os.listdir(trail_dir)):
+            if not name.endswith(".csv"):
+                continue
+            df = _read(os.path.join(trail_dir, name), trail_cols)
+            if df.empty:
+                continue
+            actual = pd.to_numeric(df["actual"], errors="coerce")
+            projected = pd.to_numeric(df["projected"], errors="coerce")
+            scored = df[actual.notna() & projected.notna()].copy()
+            scored["actual"] = actual[scored.index]
+            scored["projected"] = projected[scored.index]
+            buckets = []
+            for label, _, _ in PROJECTION_BUCKETS:
+                b = scored[scored["bucket"] == label]
+                if b.empty:
+                    continue
+                err = b["actual"] - b["projected"]
+                buckets.append({
+                    "bucket": label,
+                    "n": int(len(b)),
+                    "mae": round(float(err.abs().mean()), 2),
+                    "bias": round(float(err.mean()), 2),
+                    "rmse": round(float((err ** 2).mean() ** 0.5), 2),
+                })
+            seasons_payload[name[:-4]] = {
+                "buckets": buckets,
+                "scored": int(len(scored)),
+                "no_player_row": int(actual.isna().sum()),
+                "dnp_zero": int(
+                    (pd.to_numeric(df["played"], errors="coerce") == 0).sum()),
+                "pending": 0,
+            }
+    # The season being refreshed carries the live pending count.
+    entry = seasons_payload.setdefault(season, {
+        "buckets": [], "scored": 0, "no_player_row": 0,
+        "dnp_zero": 0, "pending": 0})
+    entry["pending"] = int(len(ledger))
+
+    sys.path.insert(0, os.path.join(REPO_ROOT, "src", "model"))
+    import scoring
+    out = _stamp({
+        "bucket_order": [b[0] for b in PROJECTION_BUCKETS],
+        # The scoring line is stated from here, so the UI caption can never
+        # describe a different target than the model was trained on.
+        "weights": scoring.DEFAULT_POINTS_WEIGHTS,
+        "seasons": seasons_payload,
+    }, "local")
+    _write(_dash("dashboard_projection_accuracy.json"), out)
+
+    # Persist the pending ledger: it shrinks as games settle. An empty
+    # ledger is deleted rather than left as a header-only file.
+    if ledger.empty:
+        if os.path.exists(ledger_path):
+            os.remove(ledger_path)
+    else:
+        os.makedirs(os.path.dirname(ledger_path), exist_ok=True)
+        ledger.sort_values(["date", "game_id", "player_id", "bucket"]).to_csv(
+            ledger_path, index=False)
+    print(f"  projection ledger: {len(ledger)} pending, "
+          f"{len(trail)} settled row(s) on the trail")
+    return out
+
+
 def refresh_hotform(season: str) -> dict:
     """Who's-hot board: each player's last-window Game Score vs his own
     season mean, from the CURRENT season's collected box scores.
@@ -1051,8 +1309,12 @@ def main(argv=None) -> None:
         refresh_hotform(current)
         # Near-term projections for the deployed app -- silently skipped
         # until train.py has produced models/proj_model.txt (bootstrap
-        # state) or when refreshing the WNBA (NBA-trained model only).
-        refresh_projections(current)
+        # state) or when refreshing the WNBA (NBA-trained model only). The
+        # payload feeds the accuracy ledger below, which settles stored
+        # projections against finals and rebuilds the accuracy fallback
+        # even when today's projection run was skipped.
+        payload = refresh_projections(current)
+        refresh_projection_accuracy(current, payload)
     print("Done.")
 
 

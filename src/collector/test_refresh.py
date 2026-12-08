@@ -933,3 +933,162 @@ def test_refresh_awards_career_build_failure_keeps_previous_career(
     assert envelope["seasons"]["2024-25"]["races"]["mvp"][0]["player_id"] == 9
     assert envelope["goat"] == partial_raw_env["prior"]["goat"]
     assert envelope["career_note"] == partial_raw_env["prior"]["career_note"]
+
+
+# ---------------------------------------------------------------------------
+# projection accuracy ledger
+# ---------------------------------------------------------------------------
+
+def _proj_payload(rows: list, season: str = "2026-27") -> dict:
+    return {"season": season, "projections": rows}
+
+
+def _proj_row(game_id: str, player_id: int, days_out: int,
+              projected: float, position: str = "F") -> dict:
+    """A projection made for a game `days_out` days from today."""
+    from datetime import datetime, timedelta, timezone
+
+    game_day = datetime.now(timezone.utc).date() + timedelta(days=days_out)
+    return {"game_id": game_id, "date": f"{game_day.isoformat()}T20:00Z",
+            "season": "2026-27", "player_id": player_id, "team_id": 4,
+            "opponent_id": 2, "is_home": True, "position": position,
+            "projected_points": projected}
+
+
+def test_projection_accuracy_upserts_by_bucket(isolated):
+    """The ledger keeps the LAST projection per (game, player, horizon
+    bucket): a re-run inside a bucket overwrites, a later horizon adds a
+    row, and a game outside the 21-day window is not recorded at all --
+    that is what keeps the committed file bounded."""
+    first = refresh.refresh_projection_accuracy(
+        "2026-27", _proj_payload([_proj_row("4019", 1, days_out=10,
+                                           projected=18.0)]))
+    assert first["seasons"]["2026-27"]["pending"] == 1
+
+    # Same bucket, same key: newest value wins, still one row.
+    refresh.refresh_projection_accuracy(
+        "2026-27", _proj_payload([_proj_row("4019", 1, days_out=9,
+                                           projected=21.5)]))
+    # Closer horizon: a NEW bucket row for the same player.
+    refresh.refresh_projection_accuracy(
+        "2026-27", _proj_payload([_proj_row("4019", 1, days_out=1,
+                                           projected=24.0)]))
+    # Outside the window: not recorded, ledger stays at 2 rows.
+    out = refresh.refresh_projection_accuracy(
+        "2026-27", _proj_payload([_proj_row("4019", 1, days_out=30,
+                                           projected=1.0)]))
+
+    import pandas as pd
+
+    ledger = pd.read_csv(Path(isolated['data']) / "projection_ledger"
+                         / "2026-27.csv", dtype=str)
+    assert len(ledger) == 2
+    assert sorted(ledger["bucket"]) == ["1-2 days out", "8-14 days out"]
+    # The same-bucket overwrite kept the newest projection, not the first.
+    assert float(ledger[ledger["bucket"] == "8-14 days out"]
+                 ["projected_points"].iloc[0]) == 21.5
+    assert out["seasons"]["2026-27"]["pending"] == 2
+
+
+def test_projection_accuracy_settles_against_box_score(isolated):
+    """Once a game's box score exists, its ledger rows move to the settled
+    trail with the REAL final: a played row scores its actual points from
+    scoring.score_row, a did-not-play row scores 0, a projected player with
+    no box-score row is recorded with an empty actual (counted, never
+    scored as 0), and games without a box score stay pending."""
+    games_dir = Path(isolated["raw"]) / "2026-27" / "games"
+    games_dir.mkdir(parents=True)
+
+    refresh.refresh_projection_accuracy(
+        "2026-27",
+        _proj_payload([
+            _proj_row("4019", 1, days_out=2, projected=20.0),
+            _proj_row("4019", 2, days_out=2, projected=10.0),
+            _proj_row("4019", 3, days_out=2, projected=5.0),
+            _proj_row("4020", 4, days_out=1, projected=8.0),
+        ]))
+
+    (games_dir / "4019.json").write_text(json.dumps({"players": [
+        # 10 + 5 + 2*3 + 3*1 + 3*0 - 2 = 22 under the default line.
+        {"game_id": "4019", "player_id": 1, "player_name": "P One",
+         "did_not_play": False, "min": 30, "pts": 10, "reb": 5, "ast": 3,
+         "stl": 1, "blk": 0, "to": 2},
+        {"game_id": "4019", "player_id": 2, "player_name": "P Two",
+         "did_not_play": True, "min": 0, "pts": 0, "reb": 0, "ast": 0,
+         "stl": 0, "blk": 0, "to": 0},
+    ]}), encoding="utf-8")
+
+    out = refresh.refresh_projection_accuracy("2026-27")
+    entry = out["seasons"]["2026-27"]
+
+    # Errors are over the two rows with a real final: |22-20| and |0-10|.
+    assert entry["scored"] == 2
+    assert entry["no_player_row"] == 1
+    assert entry["dnp_zero"] == 1
+    assert entry["pending"] == 1, "the game without a box score must stay"
+    bucket = entry["buckets"][0]
+    assert bucket["bucket"] == "1-2 days out"
+    assert bucket["n"] == 2
+    assert bucket["mae"] == 6.0
+    assert bucket["bias"] == -4.0
+    assert bucket["rmse"] == 7.21
+
+    import pandas as pd
+
+    trail = pd.read_csv(Path(isolated['data']) / "projection_accuracy"
+                        / "2026-27.csv", dtype=str)
+    assert len(trail) == 3
+    by_pid = trail.set_index("player_id")
+    assert float(by_pid.loc["1", "actual"]) == 22.0
+    assert by_pid.loc["1", "played"] == "1"
+    assert float(by_pid.loc["2", "actual"]) == 0.0
+    assert by_pid.loc["2", "played"] == "0"
+    assert pd.isna(by_pid.loc["3", "actual"])
+
+    ledger = pd.read_csv(Path(isolated['data']) / "projection_ledger"
+                         / "2026-27.csv", dtype=str)
+    assert list(ledger["game_id"]) == ["4020"]
+
+
+def test_projection_accuracy_deletes_an_empty_ledger(isolated):
+    """When the last pending row settles, the ledger file is removed
+    instead of lingering as a header-only file the workflow would keep
+    committing forever."""
+    games_dir = Path(isolated["raw"]) / "2026-27" / "games"
+    games_dir.mkdir(parents=True)
+    refresh.refresh_projection_accuracy(
+        "2026-27", _proj_payload([_proj_row("4019", 1, days_out=1,
+                                           projected=12.0)]))
+    (games_dir / "4019.json").write_text(json.dumps({"players": [
+        {"game_id": "4019", "player_id": 1, "player_name": "P One",
+         "did_not_play": False, "min": 10, "pts": 4, "reb": 1, "ast": 0,
+         "stl": 0, "blk": 0, "to": 0},
+    ]}), encoding="utf-8")
+
+    refresh.refresh_projection_accuracy("2026-27")
+
+    assert not (Path(isolated['data']) / "projection_ledger"
+                / "2026-27.csv").exists()
+
+
+def test_projection_accuracy_is_nba_only(isolated, monkeypatch):
+    """The projection model is NBA-trained, so the WNBA pass must skip the
+    ledger entirely -- no file, no aggregate, an honest no-op."""
+    monkeypatch.setattr(refresh, "LEAGUE", "wnba")
+    out = refresh.refresh_projection_accuracy(
+        "2026-27", _proj_payload([_proj_row("4019", 1, days_out=1,
+                                           projected=12.0)]))
+    assert out == {}
+    assert not (Path(isolated['data']) / "projection_ledger").exists()
+
+
+def test_projection_buckets_cover_the_whole_window():
+    """Every day from 0 to 21 maps to exactly one bucket, and anything
+    outside that window maps to none (so it is never silently filed under
+    the nearest bucket)."""
+    labels = [refresh._projection_bucket(d) for d in range(22)]
+    assert all(label is not None for label in labels)
+    assert labels[0] == "Same day"
+    assert labels[21] == "15-21 days out"
+    assert refresh._projection_bucket(22) is None
+    assert refresh._projection_bucket(-1) is None

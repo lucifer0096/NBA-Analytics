@@ -199,6 +199,23 @@ per league, with that league's season and data.
    historical question the per-season files could already answer: across
    all of them, back-to-backs sit at 46.2% wins / -1.3 average margin vs
    52.1% / +0.8 after 3+ days off.
+   Next to it, **Projection accuracy (projected vs final)**
+   (`load_projection_accuracy()`): the near-term projections are no longer
+   take-it-or-leave-it -- a ledger (`data/projection_ledger/{season}.csv`,
+   written by the collector) keeps the last projection per game, player and
+   horizon bucket (same day / 1-2 / 3-7 / 8-14 / 15-21 days out), and once a
+   game's box score exists each stored projection moves to a settled trail
+   (`data/projection_accuracy/{season}.csv`) with its real final, priced by
+   the same `scoring.score_row` the model was trained on. The section shows
+   per-bucket MAE, bias (mean actual − projected; negative = the model
+   under-projects) and RMSE in points, with the scoring line read from the
+   file's own `weights` (never restated from memory). A did-not-play row
+   scores its real 0; a projected player absent from the box score is
+   recorded with an empty actual and counted, never scored as 0 -- nobody
+   can tell "didn't play" from "left the team" after the fact. The ledger is
+   bounded by design: rows settle out, an emptied ledger file is deleted,
+   and each bucket holds one row per player instead of one per run. Early
+   on the section honestly says nothing has settled yet.
 5. **Injuries**: ESPN's CURRENT injury report (site.api `/injuries`,
    live-first with a 600 s cache and `data/dashboard_injuries.json` as
    the committed fallback) as one table -- Status, Player, Team, Detail

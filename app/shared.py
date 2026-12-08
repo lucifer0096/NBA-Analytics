@@ -2352,6 +2352,42 @@ def load_hotform(season: str = None, league: str = "nba") -> tuple:
 
 
 @st.cache_data(ttl=300, show_spinner=False)
+def load_projection_accuracy(season: str, league: str = "nba") -> tuple:
+    """(buckets, meta, note) -- how accurate the near-term projections have
+    actually been for `season`, from data/dashboard_projection_accuracy.json.
+
+    Each stored projection (kept by refresh_dashboard_fallbacks.py in a
+    horizon-bucketed ledger) is settled against the real final once its
+    game's box score exists, then aggregated per horizon bucket. `meta`
+    repeats the scoring weights the collector used and the settlement
+    counts, so the UI's caption states them verbatim instead of keeping a
+    second copy. A season without a ledger is an honest empty with a note
+    saying why -- never another season's numbers under this label."""
+    payload = _read_fallback("dashboard_projection_accuracy.json", league)
+    if not payload:
+        return ([], {}, "No committed projection-accuracy data yet: "
+                        "computed where raw box scores exist "
+                        "(refresh_dashboard_fallbacks.py)")
+    entry = (payload.get("seasons") or {}).get(str(season))
+    if not entry:
+        return ([], {}, f"No projection ledger for {season}: the ledger "
+                        "records projections from the season it first runs "
+                        "in, so earlier seasons have no accuracy record.")
+    meta = {
+        "season": str(season),
+        "weights": payload.get("weights") or {},
+        "scored": entry.get("scored", 0),
+        "no_player_row": entry.get("no_player_row", 0),
+        "dnp_zero": entry.get("dnp_zero", 0),
+        "pending": entry.get("pending", 0),
+    }
+    stamp = payload.get("_generated_utc")
+    note = (f"Settled against real finals, as of {stamp}" if stamp
+            else "Settled against real finals")
+    return (entry.get("buckets") or []), meta, note
+
+
+@st.cache_data(ttl=300, show_spinner=False)
 def load_awards_career(league: str = "nba") -> tuple:
     """(alltime dict, goat dict, window dict, note) -- the cross-season
     sections of the committed awards file (per league): career totals across

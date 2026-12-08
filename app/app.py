@@ -825,6 +825,47 @@ def _render_league(league: str, season: str, tab_labels: list) -> None:
                         "win_rate": "Win %", "avg_margin": "Avg margin"}),
                     width="stretch", hide_index=True)
 
+        # Projection accuracy: the ledger settles each stored projection
+        # against the real final once the box score exists, so the model's
+        # error is measured here instead of assumed. Same section pattern
+        # as above -- and the weights are read from the file, never
+        # restated from memory.
+        shared.section("Projection accuracy (projected vs final)")
+        proj_rows, proj_meta, proj_note = shared.load_projection_accuracy(
+            season, league)
+        _weights = proj_meta.get("weights") or {}
+        _weight_text = " ".join(
+            f"{v:+g}·{k}" for k, v in _weights.items()) or "—"
+        st.caption(
+            "How good the near-term projections actually are, measured "
+            "instead of assumed: every stored projection is settled "
+            "against the real final once its game's box score exists, "
+            "grouped by how many days before the game it was made. The "
+            "target is fantasy points under the default points-league "
+            f"line ({_weight_text}); a did-not-play row scores its real "
+            "0. Bias = mean(actual − projected), so a negative bias means "
+            "the model under-projects on average; MAE and RMSE are in "
+            "points. Players projected but absent from the box score are "
+            "counted, never scored as 0. " + proj_note)
+        if proj_rows:
+            _proj_df = pd.DataFrame(proj_rows).rename(columns={
+                "bucket": "Days before the game", "n": "Settled games",
+                "mae": "MAE", "bias": "Bias", "rmse": "RMSE"})
+            st.dataframe(_proj_df, width="stretch", hide_index=True)
+            st.caption(
+                f"{proj_meta['scored']} settled player-game(s) · "
+                f"{proj_meta['dnp_zero']} did-not-play zero(s) · "
+                f"{proj_meta['no_player_row']} projected player(s) with no "
+                f"box-score row (excluded) · {proj_meta['pending']} "
+                "projection(s) still pending. Every row is a real final "
+                "from the collected box scores -- an empty cell means no "
+                "projection has settled in that horizon yet, never a 0.")
+        else:
+            st.caption(
+                "No settled projections yet -- the ledger records each "
+                "day's projections and fills in as games finish and their "
+                "box scores are collected.")
+
     # -------------------------------------------------------------------------
     # Awards Ladder: MVP / ROY / DPOY / 6th Man / MIP races + season stat
     # leaders

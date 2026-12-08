@@ -7,6 +7,36 @@ green and CI green.
 
 ## 2026-12-09
 
+### feat(projections): an accuracy ledger -- projections measured against finals
+
+The near-term projections were overwritten every run, so nothing could
+ever say how good they were. Now a ledger keeps the last projection per
+(game, player, horizon bucket), settles each one against the real final
+once its game's box score exists, and the Schedule tab shows error by
+horizon: per-bucket MAE, bias and RMSE instead of take-it-or-leave-it
+numbers.
+
+- **Same units both sides**: actuals are priced with `scoring.score_row`,
+  the exact target the model was trained on, and the UI's scoring line is
+  read from the file's own `weights` -- caption and model cannot drift.
+- **Five horizon buckets** (same day, 1-2, 3-7, 8-14, 15-21 days out),
+  each capped so a row is never filed under a label that doesn't cover
+  it (a 22-day-old projection is simply not recorded).
+- **Bounded file**: one row per (game, player, bucket) -- a bucket holds
+  the newest value, settled rows move to the trail, and an emptied ledger
+  is deleted rather than committed forever as a header.
+- **Honest exclusions**: a did-not-play row scores its real 0; a projected
+  player with no box-score row is recorded with an EMPTY actual and
+  counted in the note -- after the fact nobody can tell "didn't play"
+  from "left the team", and inventing a 0 would overstate the error.
+- **NBA-only**, like the model itself: the WNBA pass is an explicit
+  no-op.
+- 5 collector tests (bucket upsert/overwrite/window cap, settlement math
+  incl. DNP and missing rows, empty-ledger deletion, NBA-only skip, bucket
+  coverage) + 3 app tests (loader contract incl. the unrecorded-season
+  note, the rendered section in both data states, the settled table).
+  Full suite green, ruff clean. Documented in docs/DASHBOARD.md.
+
 ### feat(schedule): rest & back-to-back edge from the full schedule history
 
 The Schedule tab now ends with a **Rest & back-to-back edge** section:
