@@ -260,6 +260,13 @@
    "date": "2026-08-26T20:04Z"
   },
   {
+   "player_name": "Ty Jerome",
+   "team": "Memphis Grizzlies",
+   "status": "Out",
+   "detail": "Jerome (hamstring) has been ruled out for Tuesday's game against the Spurs.",
+   "date": "2026-12-08T17:55Z"
+  },
+  {
    "player_name": "Cedric Coward",
    "team": "Memphis Grizzlies",
    "status": "Day-To-Day",
@@ -279,13 +286,6 @@
    "status": "Out",
    "detail": "Pippen (back) is questionable for Tuesday's game against the Spurs.",
    "date": "2026-12-07T23:08Z"
-  },
-  {
-   "player_name": "Ty Jerome",
-   "team": "Memphis Grizzlies",
-   "status": "Day-To-Day",
-   "detail": "Jerome (hamstring) is questionable for Tuesday's game against the Spurs.",
-   "date": "2026-12-07T23:07Z"
   },
   {
    "player_name": "Cameron Boozer",
@@ -473,15 +473,15 @@
    "player_name": "Dean Wade",
    "team": "Philadelphia 76ers",
    "status": "Out",
-   "detail": "Wade (illness) did not participate in Monday's practice, per Kyle Neubeck of AllPHLY.com",
-   "date": "2026-12-07T17:57Z"
+   "detail": "Wade (hamstring/illness) didn't practice Tuesday, Ky Carlin of USA Today reports.",
+   "date": "2026-12-08T17:50Z"
   },
   {
    "player_name": "Jaylen Brown",
    "team": "Philadelphia 76ers",
    "status": "Out",
-   "detail": "Brown (hamstring) didn't participate in Monday's practice, Kyle Neubeck of AllPHLY.com reports.",
-   "date": "2026-12-07T17:56Z"
+   "detail": "Brown (hamstring) was a partial participant in Tuesday's practice, Ky Carlin of USA Today reports.",
+   "date": "2026-12-08T17:45Z"
   },
   {
    "player_name": "Ariel Hukporti",
@@ -552,6 +552,13 @@
    "status": "Out",
    "detail": "Simmons underwent successful surgery Tuesday to repair a torn right Achilles tendon, James Ham of ESPN 1320 Sacramento reports.",
    "date": "2026-10-21T04:22Z"
+  },
+  {
+   "player_name": "Luke Kornet",
+   "team": "San Antonio Spurs",
+   "status": "Out",
+   "detail": "Kornet (personal) is out for Tuesday's game against Memphis, Jared Weiss of The Athletic reports.",
+   "date": "2026-12-08T18:19Z"
   },
   {
    "player_name": "Tobias Harris",
@@ -652,6 +659,6 @@
    "date": "2026-07-30T20:11Z"
   }
  ],
- "_generated_utc": "2026-12-08T15:54:40Z",
+ "_generated_utc": "2026-12-08T19:00:42Z",
  "source": "espn"
 }
