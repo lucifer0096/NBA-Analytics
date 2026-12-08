@@ -50,18 +50,18 @@
    "date": "2026-11-23T15:22Z"
   },
   {
-   "player_name": "Coby White",
-   "team": "Charlotte Hornets",
-   "status": "Day-To-Day",
-   "detail": "White (back) is listed as questionable for Monday's game in Toronto.",
-   "date": "2026-12-06T22:22Z"
-  },
-  {
    "player_name": "Kon Knueppel",
    "team": "Charlotte Hornets",
    "status": "Out",
    "detail": "Knueppel (hamstring) was diagnosed with a left hamstring strain Sunday and will be re-evaluated in four weeks.",
    "date": "2026-11-08T22:31Z"
+  },
+  {
+   "player_name": "Josh Giddey",
+   "team": "Chicago Bulls",
+   "status": "Out",
+   "detail": "Giddey (hamstring) won't play in Monday's game against the Nets, Will Gottlieb reports.",
+   "date": "2026-12-07T23:30Z"
   },
   {
    "player_name": "Norman Powell",
@@ -197,13 +197,6 @@
    "date": "2026-12-07T14:59Z"
   },
   {
-   "player_name": "Stephen Curry",
-   "team": "Golden State Warriors",
-   "status": "Out",
-   "detail": "Head coach Steve Kerr said Saturday that Curry (abdomen) will be listed as questionable for Monday's game against the Pelicans, Luca Evans of the San Francisco Chronicle reports.",
-   "date": "2026-12-05T21:07Z"
-  },
-  {
    "player_name": "Kristaps Porzingis",
    "team": "Golden State Warriors",
    "status": "Out",
@@ -267,11 +260,32 @@
    "date": "2026-08-26T20:04Z"
   },
   {
+   "player_name": "Cedric Coward",
+   "team": "Memphis Grizzlies",
+   "status": "Day-To-Day",
+   "detail": "Coward (calf) is listed as questionable for Tuesday's game against the Spurs.",
+   "date": "2026-12-07T23:14Z"
+  },
+  {
+   "player_name": "Jerami Grant",
+   "team": "Memphis Grizzlies",
+   "status": "Out",
+   "detail": "Grant (calf) is listed as questionable for Tuesday's game against the Spurs.",
+   "date": "2026-12-07T23:09Z"
+  },
+  {
    "player_name": "Scotty Pippen Jr.",
    "team": "Memphis Grizzlies",
    "status": "Out",
-   "detail": "Pippen (back) is out for Wednesday's game against the Clippers.",
-   "date": "2026-11-24T23:04Z"
+   "detail": "Pippen (back) is questionable for Tuesday's game against the Spurs.",
+   "date": "2026-12-07T23:08Z"
+  },
+  {
+   "player_name": "Ty Jerome",
+   "team": "Memphis Grizzlies",
+   "status": "Day-To-Day",
+   "detail": "Jerome (hamstring) is questionable for Tuesday's game against the Spurs.",
+   "date": "2026-12-07T23:07Z"
   },
   {
    "player_name": "Cameron Boozer",
@@ -279,13 +293,6 @@
    "status": "Out",
    "detail": "Boozer (ankle) will be re-evaluated in four weeks, Brett Siegel of ClutchPoints.com reports.",
    "date": "2026-11-23T23:07Z"
-  },
-  {
-   "player_name": "Jerami Grant",
-   "team": "Memphis Grizzlies",
-   "status": "Out",
-   "detail": "Grant was diagnosed with a grade 1 left calf strain and will be re-evaluated in two weeks.",
-   "date": "2026-11-23T04:04Z"
   },
   {
    "player_name": "GG Jackson",
@@ -302,18 +309,11 @@
    "date": "2026-11-07T17:24Z"
   },
   {
-   "player_name": "Pelle Larsson",
-   "team": "Miami Heat",
-   "status": "Day-To-Day",
-   "detail": "Larsson (ankle) has been upgraded to probable for Monday's game against the Pacers.",
-   "date": "2026-12-07T16:23Z"
-  },
-  {
    "player_name": "Giannis Antetokounmpo",
    "team": "Miami Heat",
-   "status": "Day-To-Day",
-   "detail": "Antetokounmpo (toe) is listed as questionable for Monday's game against the Pacers.",
-   "date": "2026-12-06T20:51Z"
+   "status": "Out",
+   "detail": "Antetokounmpo (toe) has been ruled out for Monday's game against the Pacers.",
+   "date": "2026-12-07T23:03Z"
   },
   {
    "player_name": "Myles Turner",
@@ -550,8 +550,8 @@
    "player_name": "Tobias Harris",
    "team": "San Antonio Spurs",
    "status": "Out",
-   "detail": "Harris (calf) was a full participant in Sunday's practice, Tom Orsborn of the San Antonio Express-News reports.",
-   "date": "2026-12-06T18:52Z"
+   "detail": "Harris (calf) is out for Tuesday's game against Memphis, Paul Garcia of ProjectSpurs.com reports.",
+   "date": "2026-12-07T22:59Z"
   },
   {
    "player_name": "Jayden Quaintance",
@@ -561,18 +561,18 @@
    "date": "2026-12-03T23:20Z"
   },
   {
+   "player_name": "RJ Barrett",
+   "team": "Toronto Raptors",
+   "status": "Out",
+   "detail": "Barrett (hamstring) has been ruled out for Monday's game against the Hornets, Blake Murphy of Sportsnet.ca reports.",
+   "date": "2026-12-07T22:57Z"
+  },
+  {
    "player_name": "Trayce Jackson-Davis",
    "team": "Toronto Raptors",
    "status": "Out",
    "detail": "Jackson-Davis (ankle) will miss at least two weeks, Blake Murphy of Sportsnet.ca reports.",
    "date": "2026-12-07T15:38Z"
-  },
-  {
-   "player_name": "RJ Barrett",
-   "team": "Toronto Raptors",
-   "status": "Out",
-   "detail": "Barrett (hamstring) is listed as questionable for Monday's game against the Hornets, Blake Murphy of Sportsnet.ca reports.",
-   "date": "2026-12-06T21:14Z"
   },
   {
    "player_name": "Kawhi Leonard",
@@ -645,6 +645,6 @@
    "date": "2026-07-30T20:11Z"
   }
  ],
- "_generated_utc": "2026-12-07T20:09:47Z",
+ "_generated_utc": "2026-12-08T02:01:43Z",
  "source": "espn"
 }
