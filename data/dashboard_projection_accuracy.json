@@ -16,13 +16,21 @@
  },
  "seasons": {
   "2026-27": {
-   "buckets": [],
-   "scored": 0,
-   "no_player_row": 0,
-   "dnp_zero": 0,
-   "pending": 5024
+   "buckets": [
+    {
+     "bucket": "1-2 days out",
+     "n": 50,
+     "mae": 5.56,
+     "bias": -0.94,
+     "rmse": 7.62
+    }
+   ],
+   "scored": 50,
+   "no_player_row": 21,
+   "dnp_zero": 8,
+   "pending": 5946
   }
  },
- "_generated_utc": "2026-12-08T23:39:27Z",
+ "_generated_utc": "2026-12-09T13:41:35Z",
  "source": "local"
 }

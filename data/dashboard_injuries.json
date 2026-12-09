@@ -276,30 +276,16 @@
   {
    "player_name": "Ty Jerome",
    "team": "Memphis Grizzlies",
-   "status": "Out",
-   "detail": "Jerome (hamstring) has been ruled out for Tuesday's game against the Spurs.",
-   "date": "2026-12-08T17:55Z"
-  },
-  {
-   "player_name": "Cedric Coward",
-   "team": "Memphis Grizzlies",
    "status": "Day-To-Day",
-   "detail": "Coward (calf) is listed as questionable for Tuesday's game against the Spurs.",
-   "date": "2026-12-07T23:14Z"
+   "detail": "Jerome (hamstring) has been ruled out for Tuesday's game against the Spurs.",
+   "date": "2026-12-09T05:33Z"
   },
   {
    "player_name": "Jerami Grant",
    "team": "Memphis Grizzlies",
    "status": "Out",
-   "detail": "Grant (calf) is listed as questionable for Tuesday's game against the Spurs.",
-   "date": "2026-12-07T23:09Z"
-  },
-  {
-   "player_name": "Scotty Pippen Jr.",
-   "team": "Memphis Grizzlies",
-   "status": "Out",
-   "detail": "Pippen (back) is questionable for Tuesday's game against the Spurs.",
-   "date": "2026-12-07T23:08Z"
+   "detail": "Grant (calf) has been ruled out for Tuesday's game against the Spurs.",
+   "date": "2026-12-09T01:36Z"
   },
   {
    "player_name": "Cameron Boozer",
@@ -570,9 +556,23 @@
   {
    "player_name": "Luke Kornet",
    "team": "San Antonio Spurs",
-   "status": "Out",
+   "status": "Day-To-Day",
    "detail": "Kornet (personal) is out for Tuesday's game against Memphis, Jared Weiss of The Athletic reports.",
-   "date": "2026-12-08T18:19Z"
+   "date": "2026-12-09T05:33Z"
+  },
+  {
+   "player_name": "Keldon Johnson",
+   "team": "San Antonio Spurs",
+   "status": "Day-To-Day",
+   "detail": "Johnson (hamstring) won't return to Tuesday's game against Memphis, Michael C. Wright of ESPN.com reports. He'll finish with six points (2-8 FG, 0-2 3Pt, 2-2 FT), two rebounds, one assist and one steal in 16 minutes.",
+   "date": "2026-12-09T05:03Z"
+  },
+  {
+   "player_name": "Dylan Harper",
+   "team": "San Antonio Spurs",
+   "status": "Day-To-Day",
+   "detail": "Harper (ankle) will not return to Tuesday's game against the Grizzlies, Vanessa Richardson of ESPN reports. He'll finish with five points (2-3 FG, 0-1 3Pt, 1-1 FT), one rebound and one steal in eight minutes.",
+   "date": "2026-12-09T03:43Z"
   },
   {
    "player_name": "Tobias Harris",
@@ -673,6 +673,6 @@
    "date": "2026-07-30T20:11Z"
   }
  ],
- "_generated_utc": "2026-12-08T23:35:24Z",
+ "_generated_utc": "2026-12-09T13:38:16Z",
  "source": "espn"
 }
