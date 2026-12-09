@@ -57,18 +57,18 @@
    "date": "2026-12-08T20:35Z"
   },
   {
-   "player_name": "Josh Giddey",
-   "team": "Chicago Bulls",
-   "status": "Day-To-Day",
-   "detail": "Giddey (hamstring) won't play in Monday's game against the Nets, Will Gottlieb reports.",
-   "date": "2026-12-08T06:48Z"
-  },
-  {
    "player_name": "Norman Powell",
    "team": "Chicago Bulls",
    "status": "Out",
-   "detail": "Powell (hamstring) has been ruled out for Monday's game against Brooklyn.",
-   "date": "2026-12-07T17:36Z"
+   "detail": "Powell (hamstring) was a full participant in Wednesday's practice, K.C. Johnson of Chicago Sports Network reports.",
+   "date": "2026-12-09T17:58Z"
+  },
+  {
+   "player_name": "Josh Giddey",
+   "team": "Chicago Bulls",
+   "status": "Day-To-Day",
+   "detail": "Giddey (hamstring) participated in portions of Wednesday's practice, K.C. Johnson of Chicago Sports Network reports.",
+   "date": "2026-12-09T17:54Z"
   },
   {
    "player_name": "Caleb Wilson",
@@ -309,18 +309,18 @@
    "date": "2026-11-07T17:24Z"
   },
   {
-   "player_name": "Giannis Antetokounmpo",
-   "team": "Miami Heat",
-   "status": "Day-To-Day",
-   "detail": "Antetokounmpo (toe) has been ruled out for Monday's game against the Pacers.",
-   "date": "2026-12-08T02:33Z"
-  },
-  {
    "player_name": "Klay Thompson",
    "team": "Miami Heat",
    "status": "Day-To-Day",
-   "detail": "Thompson will not return to Monday's game against the Pacers after rolling his left ankle.",
-   "date": "2026-12-08T02:21Z"
+   "detail": "Thompson (ankle) worked on the side during Wednesday's practice, Anthony Chiang of the Miami Herald reports.",
+   "date": "2026-12-09T18:10Z"
+  },
+  {
+   "player_name": "Giannis Antetokounmpo",
+   "team": "Miami Heat",
+   "status": "Day-To-Day",
+   "detail": "Antetokounmpo (toe) worked on the side during Wednesday's practice, Anthony Chiang of the Miami Herald reports.",
+   "date": "2026-12-09T18:07Z"
   },
   {
    "player_name": "Myles Turner",
@@ -386,11 +386,18 @@
    "date": "2026-11-25T16:11Z"
   },
   {
+   "player_name": "Jordan Clarkson",
+   "team": "New York Knicks",
+   "status": "Out",
+   "detail": "Clarkson did not participate in Wednesday's practice in full, per Steve Popper of Newsday.",
+   "date": "2026-12-09T17:58Z"
+  },
+  {
    "player_name": "OG Anunoby",
    "team": "New York Knicks",
    "status": "Day-To-Day",
-   "detail": "Anunoby practiced Tuesday and is also expected to practice Wednesday, per Ian Begley of SportsNet New York.",
-   "date": "2026-12-08T19:45Z"
+   "detail": "Anunoby (hamstring) was a full participant in Wednesday's practice, Steve Popper of Newsday reports.",
+   "date": "2026-12-09T17:55Z"
   },
   {
    "player_name": "Dalton Knecht",
@@ -398,13 +405,6 @@
    "status": "Day-To-Day",
    "detail": "Knecht ended Wednesday's 135-105 win over the Bulls with 10 points (4-6 FG, 2-4 3Pt), seven rebounds, one assist and one block in 16 minutes.",
    "date": "2026-12-07T16:31Z"
-  },
-  {
-   "player_name": "Jordan Clarkson",
-   "team": "New York Knicks",
-   "status": "Out",
-   "detail": "Clarkson (foot) has been ruled out for Sunday's game against Washington.",
-   "date": "2026-12-05T22:13Z"
   },
   {
    "player_name": "Jaylin Williams",
@@ -470,18 +470,18 @@
    "date": "2026-12-04T17:10Z"
   },
   {
-   "player_name": "Dean Wade",
-   "team": "Philadelphia 76ers",
-   "status": "Out",
-   "detail": "Wade (hamstring/illness) didn't practice Tuesday, Ky Carlin of USA Today reports.",
-   "date": "2026-12-08T17:50Z"
-  },
-  {
    "player_name": "Jaylen Brown",
    "team": "Philadelphia 76ers",
    "status": "Out",
-   "detail": "Brown (hamstring) was a partial participant in Tuesday's practice, Ky Carlin of USA Today reports.",
-   "date": "2026-12-08T17:45Z"
+   "detail": "Brown (hamstring) was a full participant in Wednesday's practice, Ky Carlin of USA Today reports.",
+   "date": "2026-12-09T17:27Z"
+  },
+  {
+   "player_name": "Dean Wade",
+   "team": "Philadelphia 76ers",
+   "status": "Out",
+   "detail": "Wade (illness) missed Wednesday's practice, per Ky Carlin of USA Today",
+   "date": "2026-12-09T17:26Z"
   },
   {
    "player_name": "Ariel Hukporti",
@@ -592,8 +592,8 @@
    "player_name": "RJ Barrett",
    "team": "Toronto Raptors",
    "status": "Out",
-   "detail": "Barrett (hamstring) has been ruled out for Monday's game against the Hornets, Blake Murphy of Sportsnet.ca reports.",
-   "date": "2026-12-07T22:57Z"
+   "detail": "Barrett (hamstring) was a full participant in Wednesday's practice, Ryan Wolstat of the Toronto Sun reports.",
+   "date": "2026-12-09T17:53Z"
   },
   {
    "player_name": "Trayce Jackson-Davis",
@@ -673,6 +673,6 @@
    "date": "2026-07-30T20:11Z"
   }
  ],
- "_generated_utc": "2026-12-09T13:38:16Z",
+ "_generated_utc": "2026-12-09T18:24:18Z",
  "source": "espn"
 }
