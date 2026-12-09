@@ -57,18 +57,11 @@
    "date": "2026-12-08T20:35Z"
   },
   {
-   "player_name": "Norman Powell",
-   "team": "Chicago Bulls",
-   "status": "Out",
-   "detail": "Powell (hamstring) was a full participant in Wednesday's practice, K.C. Johnson of Chicago Sports Network reports.",
-   "date": "2026-12-09T17:58Z"
-  },
-  {
    "player_name": "Josh Giddey",
    "team": "Chicago Bulls",
    "status": "Day-To-Day",
-   "detail": "Giddey (hamstring) participated in portions of Wednesday's practice, K.C. Johnson of Chicago Sports Network reports.",
-   "date": "2026-12-09T17:54Z"
+   "detail": "Giddey (hamstring) is probable for Thursday's game against Orlando.",
+   "date": "2026-12-09T19:35Z"
   },
   {
    "player_name": "Caleb Wilson",
@@ -491,13 +484,6 @@
    "date": "2026-10-06T19:17Z"
   },
   {
-   "player_name": "Dejounte Murray",
-   "team": "Phoenix Suns",
-   "status": "Out",
-   "detail": "Murray (reconditioning) is trending toward making his Suns debut in Thursday's game against Oklahoma City, Duane Rankin of The Arizona Republic reports",
-   "date": "2026-12-08T21:00Z"
-  },
-  {
    "player_name": "Mark Williams",
    "team": "Phoenix Suns",
    "status": "Out",
@@ -673,6 +659,6 @@
    "date": "2026-07-30T20:11Z"
   }
  ],
- "_generated_utc": "2026-12-09T19:28:20Z",
+ "_generated_utc": "2026-12-09T21:38:44Z",
  "source": "espn"
 }
