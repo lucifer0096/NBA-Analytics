@@ -312,15 +312,15 @@
    "player_name": "Klay Thompson",
    "team": "Miami Heat",
    "status": "Day-To-Day",
-   "detail": "Thompson (ankle) worked on the side during Wednesday's practice, Anthony Chiang of the Miami Herald reports.",
-   "date": "2026-12-09T18:10Z"
+   "detail": "Thompson (ankle) is questionable for Thursday's game against Cleveland, Anthony Chiang of the Miami Herald reports.",
+   "date": "2026-12-09T18:28Z"
   },
   {
    "player_name": "Giannis Antetokounmpo",
    "team": "Miami Heat",
    "status": "Day-To-Day",
-   "detail": "Antetokounmpo (toe) worked on the side during Wednesday's practice, Anthony Chiang of the Miami Herald reports.",
-   "date": "2026-12-09T18:07Z"
+   "detail": "Antetokounmpo (toe) is questionable for Thursday's game against Cleveland, Anthony Chiang of the Miami Herald reports.",
+   "date": "2026-12-09T18:26Z"
   },
   {
    "player_name": "Myles Turner",
@@ -589,6 +589,13 @@
    "date": "2026-12-03T23:20Z"
   },
   {
+   "player_name": "Kawhi Leonard",
+   "team": "Toronto Raptors",
+   "status": "Out",
+   "detail": "Leonard (knee) was assigned to G League's Raptors 905 on Wednesday, Josh Lewenberg of TSN.ca reports.",
+   "date": "2026-12-09T19:14Z"
+  },
+  {
    "player_name": "RJ Barrett",
    "team": "Toronto Raptors",
    "status": "Out",
@@ -601,13 +608,6 @@
    "status": "Out",
    "detail": "Jackson-Davis (ankle) will miss at least two weeks, Blake Murphy of Sportsnet.ca reports.",
    "date": "2026-12-07T15:38Z"
-  },
-  {
-   "player_name": "Kawhi Leonard",
-   "team": "Toronto Raptors",
-   "status": "Out",
-   "detail": "Leonard (knee) is expected to return in the coming weeks, per Shams Charania of ESPN.",
-   "date": "2026-12-04T20:43Z"
   },
   {
    "player_name": "Lauri Markkanen",
@@ -673,6 +673,6 @@
    "date": "2026-07-30T20:11Z"
   }
  ],
- "_generated_utc": "2026-12-09T18:24:18Z",
+ "_generated_utc": "2026-12-09T19:28:20Z",
  "source": "espn"
 }
