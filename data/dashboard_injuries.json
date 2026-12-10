@@ -211,13 +211,6 @@
    "date": "2026-10-16T16:11Z"
   },
   {
-   "player_name": "Johnny Furphy",
-   "team": "Indiana Pacers",
-   "status": "Out",
-   "detail": "Furphy (reconditioning) is out for Thursday's game against the Wizards.",
-   "date": "2026-12-09T22:17Z"
-  },
-  {
    "player_name": "Quenton Jackson",
    "team": "Indiana Pacers",
    "status": "Out",
@@ -365,18 +358,25 @@
    "date": "2026-10-29T18:33Z"
   },
   {
-   "player_name": "Bennedict Mathurin",
+   "player_name": "DeAndre Jordan",
    "team": "New Orleans Pelicans",
    "status": "Day-To-Day",
-   "detail": "Mathurin (foot) is questionable for Thursday's game against the Nets.",
-   "date": "2026-12-09T22:00Z"
+   "detail": "Jordan is not listed in the starting lineup for Wednesday's game against the Lakers.",
+   "date": "2026-12-10T15:41Z"
   },
   {
    "player_name": "Karlo Matkovic",
    "team": "New Orleans Pelicans",
    "status": "Day-To-Day",
-   "detail": "Matkovic (Achilles) is probable for Thursday's game against the Nets.",
-   "date": "2026-12-09T21:57Z"
+   "detail": "Matkovic (Achilles) has been downgraded to questionable for Thursday's game against the Nets.",
+   "date": "2026-12-10T15:39Z"
+  },
+  {
+   "player_name": "Bennedict Mathurin",
+   "team": "New Orleans Pelicans",
+   "status": "Day-To-Day",
+   "detail": "Mathurin (foot) is questionable for Thursday's game against the Nets.",
+   "date": "2026-12-09T22:00Z"
   },
   {
    "player_name": "Julian Reese",
@@ -519,13 +519,6 @@
    "date": "2026-12-09T22:58Z"
   },
   {
-   "player_name": "Yang Hansen",
-   "team": "Portland Trail Blazers",
-   "status": "Out",
-   "detail": "Hansen (ankle) is out for Saturday's game against the Grizzlies.",
-   "date": "2026-12-05T01:11Z"
-  },
-  {
    "player_name": "Vit Krejci",
    "team": "Portland Trail Blazers",
    "status": "Out",
@@ -666,6 +659,6 @@
    "date": "2026-07-30T20:11Z"
   }
  ],
- "_generated_utc": "2026-12-10T03:03:24Z",
+ "_generated_utc": "2026-12-10T15:59:42Z",
  "source": "espn"
 }
