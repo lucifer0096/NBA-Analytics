@@ -57,18 +57,18 @@
    "date": "2026-12-08T20:35Z"
   },
   {
+   "player_name": "Caleb Wilson",
+   "team": "Chicago Bulls",
+   "status": "Out",
+   "detail": "Wilson (hand) has been dribbling, shooting and doing conditioning work for over a week, though he has yet to be cleared for contact or practice, K.C. Johnson of Chicago Sports Network reports.",
+   "date": "2026-12-10T16:41Z"
+  },
+  {
    "player_name": "Josh Giddey",
    "team": "Chicago Bulls",
    "status": "Day-To-Day",
    "detail": "Giddey (hamstring) is probable for Thursday's game against Orlando.",
    "date": "2026-12-09T19:35Z"
-  },
-  {
-   "player_name": "Caleb Wilson",
-   "team": "Chicago Bulls",
-   "status": "Out",
-   "detail": "Wilson (hand) is expected to miss four to six weeks, Shams Charania of ESPN reports.",
-   "date": "2026-11-12T21:35Z"
   },
   {
    "player_name": "Craig Porter Jr.",
@@ -209,6 +209,13 @@
    "status": "Out",
    "detail": "Butler (knee) could return sometime between January and February as he continues recovering from a torn right ACL, Anthony Slater of ESPN reports.",
    "date": "2026-10-16T16:11Z"
+  },
+  {
+   "player_name": "Johnny Furphy",
+   "team": "Indiana Pacers",
+   "status": "Out",
+   "detail": "Furphy (reconditioning) is out for Thursday's game against the Wizards.",
+   "date": "2026-12-10T16:43Z"
   },
   {
    "player_name": "Quenton Jackson",
@@ -361,8 +368,8 @@
    "player_name": "DeAndre Jordan",
    "team": "New Orleans Pelicans",
    "status": "Day-To-Day",
-   "detail": "Jordan is not listed in the starting lineup for Wednesday's game against the Lakers.",
-   "date": "2026-12-10T15:41Z"
+   "detail": "Jordan (illness) has been downgraded to questionable for Thursday's game against the Nets.",
+   "date": "2026-12-10T15:43Z"
   },
   {
    "player_name": "Karlo Matkovic",
@@ -547,18 +554,18 @@
    "date": "2026-10-21T04:22Z"
   },
   {
+   "player_name": "Keldon Johnson",
+   "team": "San Antonio Spurs",
+   "status": "Out",
+   "detail": "Johnson will miss at least a few weeks due to a right hamstring strain, Shams Charania of ESPN reports.",
+   "date": "2026-12-10T16:22Z"
+  },
+  {
    "player_name": "Luke Kornet",
    "team": "San Antonio Spurs",
    "status": "Day-To-Day",
    "detail": "Kornet (personal) is out for Tuesday's game against Memphis, Jared Weiss of The Athletic reports.",
    "date": "2026-12-09T05:33Z"
-  },
-  {
-   "player_name": "Keldon Johnson",
-   "team": "San Antonio Spurs",
-   "status": "Day-To-Day",
-   "detail": "Johnson (hamstring) won't return to Tuesday's game against Memphis, Michael C. Wright of ESPN.com reports. He'll finish with six points (2-8 FG, 0-2 3Pt, 2-2 FT), two rebounds, one assist and one steal in 16 minutes.",
-   "date": "2026-12-09T05:03Z"
   },
   {
    "player_name": "Dylan Harper",
@@ -659,6 +666,6 @@
    "date": "2026-07-30T20:11Z"
   }
  ],
- "_generated_utc": "2026-12-10T15:59:42Z",
+ "_generated_utc": "2026-12-10T17:15:39Z",
  "source": "espn"
 }
