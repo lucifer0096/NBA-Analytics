@@ -141,6 +141,13 @@
    "date": "2026-12-02T22:45Z"
   },
   {
+   "player_name": "Cade Cunningham",
+   "team": "Detroit Pistons",
+   "status": "Out",
+   "detail": "Cunningham (knee) will miss at least two more weeks, per Shams Charania of ESPN.",
+   "date": "2026-12-10T20:24Z"
+  },
+  {
    "player_name": "Jalen Duren",
    "team": "Detroit Pistons",
    "status": "Out",
@@ -160,13 +167,6 @@
    "status": "Out",
    "detail": "Reed (ankle) has been ruled out for Thursday's game against the 76ers.",
    "date": "2026-12-09T22:14Z"
-  },
-  {
-   "player_name": "Cade Cunningham",
-   "team": "Detroit Pistons",
-   "status": "Out",
-   "detail": "Cunningham (knee) is out for Thursday's matchup against the 76ers, Hunter Patterson of The Athletic reports.",
-   "date": "2026-12-09T22:08Z"
   },
   {
    "player_name": "Taurean Prince",
@@ -293,6 +293,13 @@
    "status": "Day-To-Day",
    "detail": "Antetokounmpo (toe) is questionable for Thursday's game against Cleveland, Anthony Chiang of the Miami Herald reports.",
    "date": "2026-12-09T18:26Z"
+  },
+  {
+   "player_name": "Gary Trent Jr.",
+   "team": "Milwaukee Bucks",
+   "status": "Out",
+   "detail": "Trent (adductor) is out for Thursday's game against Toronto.",
+   "date": "2026-12-10T20:48Z"
   },
   {
    "player_name": "Myles Turner",
@@ -477,6 +484,13 @@
    "date": "2026-10-06T19:17Z"
   },
   {
+   "player_name": "Luke Kennard",
+   "team": "Phoenix Suns",
+   "status": "Day-To-Day",
+   "detail": "Kennard (back) is questionable for Thursday's game against the Thunder, according to Hayden Cilley of ClutchPoints.com.",
+   "date": "2026-12-10T21:01Z"
+  },
+  {
    "player_name": "Mark Williams",
    "team": "Phoenix Suns",
    "status": "Out",
@@ -652,6 +666,6 @@
    "date": "2026-07-30T20:11Z"
   }
  ],
- "_generated_utc": "2026-12-10T20:10:46Z",
+ "_generated_utc": "2026-12-10T21:22:48Z",
  "source": "espn"
 }
