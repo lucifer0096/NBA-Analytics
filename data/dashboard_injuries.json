@@ -246,13 +246,6 @@
    "date": "2026-08-26T20:04Z"
   },
   {
-   "player_name": "Adou Thiero",
-   "team": "Los Angeles Lakers",
-   "status": "Day-To-Day",
-   "detail": "Thiero (illness) is listed as questionable for Thursday's game against Utah.",
-   "date": "2026-12-10T01:28Z"
-  },
-  {
    "player_name": "Luka Doncic",
    "team": "Los Angeles Lakers",
    "status": "Out",
@@ -262,9 +255,9 @@
   {
    "player_name": "Ty Jerome",
    "team": "Memphis Grizzlies",
-   "status": "Day-To-Day",
-   "detail": "Jerome (hamstring) has been ruled out for Tuesday's game against the Spurs.",
-   "date": "2026-12-09T05:33Z"
+   "status": "Out",
+   "detail": "Jerome will miss at least three weeks due to a moderate right hamstring strain, NBA reporter Marc Stein reports.",
+   "date": "2026-12-10T19:22Z"
   },
   {
    "player_name": "Jerami Grant",
@@ -311,16 +304,9 @@
   {
    "player_name": "Joan Beringer",
    "team": "Minnesota Timberwolves",
-   "status": "Day-To-Day",
-   "detail": "Beringer (knee) is listed as questionable for Thursday's game against the Kings.",
-   "date": "2026-12-10T01:43Z"
-  },
-  {
-   "player_name": "Terrence Shannon Jr.",
-   "team": "Minnesota Timberwolves",
-   "status": "Day-To-Day",
-   "detail": "Shannon (knee) is listed as questionable for Thursday's game against the Kings.",
-   "date": "2026-12-10T01:39Z"
+   "status": "Out",
+   "detail": "Beringer (knee) is listed as out for Thursday's game against the Kings.",
+   "date": "2026-12-10T19:51Z"
   },
   {
    "player_name": "Jaylen Clark",
@@ -666,6 +652,6 @@
    "date": "2026-07-30T20:11Z"
   }
  ],
- "_generated_utc": "2026-12-10T18:56:42Z",
+ "_generated_utc": "2026-12-10T20:10:46Z",
  "source": "espn"
 }
