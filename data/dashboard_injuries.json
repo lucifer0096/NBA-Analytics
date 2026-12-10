@@ -53,8 +53,8 @@
    "player_name": "Kon Knueppel",
    "team": "Charlotte Hornets",
    "status": "Out",
-   "detail": "Knueppel hamstring) has progressed to individual basketball activity, Brett Siegel of ClutchPoints.com reports.",
-   "date": "2026-12-08T20:35Z"
+   "detail": "Knueppel (hamstring) remains without a timetable for a return, Owen O'Connor of SI.com reports.",
+   "date": "2026-12-10T22:44Z"
   },
   {
    "player_name": "Caleb Wilson",
@@ -64,11 +64,18 @@
    "date": "2026-12-10T16:41Z"
   },
   {
+   "player_name": "Evan Mobley",
+   "team": "Cleveland Cavaliers",
+   "status": "Out",
+   "detail": "Mobley (toe) is listed as probable for Thursday's game against Miami, Danny Cunningham of Sports Radio 92.3 The Fan Cleveland reports.",
+   "date": "2026-12-10T23:14Z"
+  },
+  {
    "player_name": "Meleek Thomas",
    "team": "Cleveland Cavaliers",
-   "status": "Day-To-Day",
+   "status": "Out",
    "detail": "Thomas (illness) is doubtful for Thursday's game in Miami.",
-   "date": "2026-12-10T18:04Z"
+   "date": "2026-12-10T23:12Z"
   },
   {
    "player_name": "Craig Porter Jr.",
@@ -76,13 +83,6 @@
    "status": "Out",
    "detail": "Porter has been ruled out for Thursday's game in Miami due to an illness.",
    "date": "2026-12-09T22:09Z"
-  },
-  {
-   "player_name": "Evan Mobley",
-   "team": "Cleveland Cavaliers",
-   "status": "Out",
-   "detail": "Mobley (toe) is listed as probable for Thursday's game against Miami, Danny Cunningham of Sports Radio 92.3 The Fan Cleveland reports.",
-   "date": "2026-12-09T21:49Z"
   },
   {
    "player_name": "Norchad Omier",
@@ -97,20 +97,6 @@
    "status": "Out",
    "detail": "Tomlin was recently re-evaluated, with imaging revealing no significant improvement in the back injury.",
    "date": "2026-11-30T18:16Z"
-  },
-  {
-   "player_name": "Walter Clayton Jr.",
-   "team": "Dallas Mavericks",
-   "status": "Day-To-Day",
-   "detail": "Clayton (knee) is questionable for Thursday's game against the Trail Blazers.",
-   "date": "2026-12-09T22:21Z"
-  },
-  {
-   "player_name": "P.J. Washington",
-   "team": "Dallas Mavericks",
-   "status": "Day-To-Day",
-   "detail": "Washington (illness) is questionable for Thursday's game against Portland.",
-   "date": "2026-12-09T22:19Z"
   },
   {
    "player_name": "Dereck Lively II",
@@ -291,8 +277,8 @@
    "player_name": "Giannis Antetokounmpo",
    "team": "Miami Heat",
    "status": "Day-To-Day",
-   "detail": "Antetokounmpo (toe) is questionable for Thursday's game against Cleveland, Anthony Chiang of the Miami Herald reports.",
-   "date": "2026-12-09T18:26Z"
+   "detail": "Antetokounmpo (toe) was spotted participating in pregame warmups ahead of Thursday's game against Cleveland, Zachary Weinberger of ClutchPoints.com reports.",
+   "date": "2026-12-10T23:05Z"
   },
   {
    "player_name": "Gary Trent Jr.",
@@ -372,18 +358,18 @@
    "date": "2026-11-25T16:11Z"
   },
   {
+   "player_name": "OG Anunoby",
+   "team": "New York Knicks",
+   "status": "Out",
+   "detail": "Anunoby (hamstring) is out for Thursday's game against Charlotte.",
+   "date": "2026-12-10T21:45Z"
+  },
+  {
    "player_name": "Jordan Clarkson",
    "team": "New York Knicks",
    "status": "Out",
    "detail": "Clarkson (foot) has been ruled out for Thursday's game against Charlotte.",
    "date": "2026-12-09T22:10Z"
-  },
-  {
-   "player_name": "OG Anunoby",
-   "team": "New York Knicks",
-   "status": "Day-To-Day",
-   "detail": "Anunoby (hamstring) is doubtful for Thursday's game against the Hornets.",
-   "date": "2026-12-09T21:52Z"
   },
   {
    "player_name": "Dalton Knecht",
@@ -459,15 +445,8 @@
    "player_name": "Dean Wade",
    "team": "Philadelphia 76ers",
    "status": "Out",
-   "detail": "Wade (hamstring/illness) won't play in Thursday's game against the Pistons.",
-   "date": "2026-12-09T22:22Z"
-  },
-  {
-   "player_name": "Adem Bona",
-   "team": "Philadelphia 76ers",
-   "status": "Day-To-Day",
-   "detail": "Bona (back) is probable for Thursday's game against the Pistons, Keith Pompey of The Philadelphia Inquirer reports.",
-   "date": "2026-12-09T22:14Z"
+   "detail": "Wade (hamstring/illness) completed an on-court workout Thursday, Noah Levick of NBC Sports Philadelphia reports.",
+   "date": "2026-12-10T22:32Z"
   },
   {
    "player_name": "Jaylen Brown",
@@ -488,7 +467,7 @@
    "team": "Phoenix Suns",
    "status": "Day-To-Day",
    "detail": "Kennard (back) is questionable for Thursday's game against the Thunder, according to Hayden Cilley of ClutchPoints.com.",
-   "date": "2026-12-10T21:01Z"
+   "date": "2026-12-10T23:23Z"
   },
   {
    "player_name": "Mark Williams",
@@ -631,13 +610,6 @@
    "date": "2026-12-05T21:34Z"
   },
   {
-   "player_name": "AJ Dybantsa",
-   "team": "Washington Wizards",
-   "status": "Day-To-Day",
-   "detail": "Dybantsa (illness) has been downgraded to questionable for Thursday's game against Indiana.",
-   "date": "2026-12-10T17:36Z"
-  },
-  {
    "player_name": "Tristan Vukcevic",
    "team": "Washington Wizards",
    "status": "Out",
@@ -666,6 +638,6 @@
    "date": "2026-07-30T20:11Z"
   }
  ],
- "_generated_utc": "2026-12-10T21:22:48Z",
+ "_generated_utc": "2026-12-10T23:28:44Z",
  "source": "espn"
 }
