@@ -281,11 +281,25 @@
    "date": "2026-11-07T17:24Z"
   },
   {
+   "player_name": "Pelle Larsson",
+   "team": "Miami Heat",
+   "status": "Day-To-Day",
+   "detail": "Larsson (ankle) is doubtful for Saturday's game against the Knicks.",
+   "date": "2026-12-11T21:52Z"
+  },
+  {
    "player_name": "Gary Trent Jr.",
    "team": "Milwaukee Bucks",
    "status": "Day-To-Day",
-   "detail": "Trent (adductor) is out for Thursday's game against Toronto.",
-   "date": "2026-12-11T04:19Z"
+   "detail": "Trent (adductor) is listed as questionable for Saturday's game at Memphis.",
+   "date": "2026-12-11T21:38Z"
+  },
+  {
+   "player_name": "Kyle Kuzma",
+   "team": "Milwaukee Bucks",
+   "status": "Out",
+   "detail": "Kuzma (adductor) is out for Saturday's game at Memphis.",
+   "date": "2026-12-11T21:36Z"
   },
   {
    "player_name": "Myles Turner",
@@ -351,18 +365,25 @@
    "date": "2026-11-25T16:11Z"
   },
   {
-   "player_name": "OG Anunoby",
+   "player_name": "Miles McBride",
    "team": "New York Knicks",
-   "status": "Day-To-Day",
-   "detail": "Anunoby (hamstring) is out for Thursday's game against Charlotte.",
-   "date": "2026-12-11T07:03Z"
+   "status": "Out",
+   "detail": "McBride (groin) is out for Saturday's game against Miami, Stefan Bondy of The New York Post reports.",
+   "date": "2026-12-11T21:58Z"
   },
   {
    "player_name": "Jordan Clarkson",
    "team": "New York Knicks",
    "status": "Out",
-   "detail": "Clarkson (foot) has been ruled out for Thursday's game against Charlotte.",
-   "date": "2026-12-09T22:10Z"
+   "detail": "Clarkson (foot) is out for Saturday's game against Miami, Stefan Bondy of The New York Post reports.",
+   "date": "2026-12-11T21:56Z"
+  },
+  {
+   "player_name": "OG Anunoby",
+   "team": "New York Knicks",
+   "status": "Day-To-Day",
+   "detail": "Anunoby (hamstring) is questionable for Saturday's game against the Heat.",
+   "date": "2026-12-11T21:49Z"
   },
   {
    "player_name": "Jaylin Williams",
@@ -431,15 +452,15 @@
    "player_name": "Dean Wade",
    "team": "Philadelphia 76ers",
    "status": "Out",
-   "detail": "Wade (hamstring/illness) completed an on-court workout Thursday, Noah Levick of NBC Sports Philadelphia reports.",
-   "date": "2026-12-10T22:32Z"
+   "detail": "Wade (hamstring/illness) won't play in Saturday's game against the Magic, Kyle Neubeck of AllPHLY.com reports.",
+   "date": "2026-12-11T22:13Z"
   },
   {
    "player_name": "Jaylen Brown",
    "team": "Philadelphia 76ers",
    "status": "Out",
-   "detail": "Brown (hamstring) has been ruled out for Thursday's game against the Pistons, Derek Bodner of AllPHLY.com reports.",
-   "date": "2026-12-09T22:11Z"
+   "detail": "Brown (hamstring) won't play Saturday against the Magic, Kyle Neubeck of AllPHLY.com reports.",
+   "date": "2026-12-11T22:06Z"
   },
   {
    "player_name": "Ariel Hukporti",
@@ -453,7 +474,7 @@
    "team": "Phoenix Suns",
    "status": "Day-To-Day",
    "detail": "Kennard (back) is out for Thursday's game against the Thunder, Hayden Cilley of ClutchPoints.com reports.",
-   "date": "2026-12-11T21:01Z"
+   "date": "2026-12-11T22:12Z"
   },
   {
    "player_name": "Mark Williams",
@@ -610,6 +631,6 @@
    "date": "2026-07-30T20:11Z"
   }
  ],
- "_generated_utc": "2026-12-11T21:24:12Z",
+ "_generated_utc": "2026-12-11T22:26:19Z",
  "source": "espn"
 }
