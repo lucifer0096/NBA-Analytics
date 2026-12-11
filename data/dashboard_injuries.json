@@ -253,13 +253,6 @@
    "date": "2026-12-10T19:22Z"
   },
   {
-   "player_name": "Jerami Grant",
-   "team": "Memphis Grizzlies",
-   "status": "Out",
-   "detail": "Grant (calf) has been ruled out for Tuesday's game against the Spurs.",
-   "date": "2026-12-09T01:36Z"
-  },
-  {
    "player_name": "Cameron Boozer",
    "team": "Memphis Grizzlies",
    "status": "Out",
@@ -309,25 +302,25 @@
    "date": "2026-11-30T19:18Z"
   },
   {
-   "player_name": "Joan Beringer",
-   "team": "Minnesota Timberwolves",
-   "status": "Day-To-Day",
-   "detail": "Beringer (knee) is listed as out for Thursday's game against the Kings.",
-   "date": "2026-12-11T05:53Z"
-  },
-  {
    "player_name": "Jaylen Clark",
    "team": "Minnesota Timberwolves",
    "status": "Out",
-   "detail": "Clark (hamstring) is out for Thursday's game in Sacramento.",
-   "date": "2026-12-10T01:23Z"
+   "detail": "Clark (hamstring) is listed as questionable for Saturday's game against the Suns, Dane Moore of 'The Dane Moore NBA Podcast' reports.",
+   "date": "2026-12-11T23:45Z"
   },
   {
    "player_name": "LaMelo Ball",
    "team": "Minnesota Timberwolves",
    "status": "Out",
-   "detail": "Ball (ankle) will remain on the inactive list for Thursday's game in Sacramento.",
-   "date": "2026-12-10T01:21Z"
+   "detail": "Ball (ankle) has been cleared for full-contact, 5-on-5 work, but he will remain sidelined for Saturday's game in Phoenix, Dane Moore of 'The Dane Moore NBA Podcast' reports.",
+   "date": "2026-12-11T23:40Z"
+  },
+  {
+   "player_name": "Joan Beringer",
+   "team": "Minnesota Timberwolves",
+   "status": "Day-To-Day",
+   "detail": "Beringer (knee) is listed as out for Thursday's game against the Kings.",
+   "date": "2026-12-11T05:53Z"
   },
   {
    "player_name": "Donte DiVincenzo",
@@ -421,6 +414,13 @@
    "date": "2026-10-31T01:02Z"
   },
   {
+   "player_name": "Alex Morales",
+   "team": "Orlando Magic",
+   "status": "Day-To-Day",
+   "detail": "Morales is questionable for Saturday's game against the 76ers due to a sprained left thumb.",
+   "date": "2026-12-11T22:36Z"
+  },
+  {
    "player_name": "Izaiyah Nelson",
    "team": "Orlando Magic",
    "status": "Out",
@@ -474,7 +474,7 @@
    "team": "Phoenix Suns",
    "status": "Day-To-Day",
    "detail": "Kennard (back) is out for Thursday's game against the Thunder, Hayden Cilley of ClutchPoints.com reports.",
-   "date": "2026-12-11T22:12Z"
+   "date": "2026-12-11T23:41Z"
   },
   {
    "player_name": "Mark Williams",
@@ -631,6 +631,6 @@
    "date": "2026-07-30T20:11Z"
   }
  ],
- "_generated_utc": "2026-12-11T22:26:19Z",
+ "_generated_utc": "2026-12-11T23:54:40Z",
  "source": "espn"
 }
