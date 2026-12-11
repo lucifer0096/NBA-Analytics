@@ -1,6 +1,13 @@
 {
  "injuries": [
   {
+   "player_name": "Mouhamed Gueye",
+   "team": "Atlanta Hawks",
+   "status": "Out",
+   "detail": "Gueye (foot) is continuing to progress in his on-court activities and will be re-evaluated in approximately three-to-four weeks, Kevin Chouinard of the Hawks' official site reports.",
+   "date": "2026-12-11T20:12Z"
+  },
+  {
    "player_name": "Luguentz Dort",
    "team": "Atlanta Hawks",
    "status": "Out",
@@ -20,13 +27,6 @@
    "status": "Out",
    "detail": "McCollum (calf) will miss at least four weeks, per Brad Rowland of the Locked On Podcast Network.",
    "date": "2026-11-17T21:08Z"
-  },
-  {
-   "player_name": "Mouhamed Gueye",
-   "team": "Atlanta Hawks",
-   "status": "Out",
-   "detail": "Gueye (foot) is ready to begin on-court activities and will be re-evaluated in four weeks, Brad Rowland of the Locked On Podcast Network reports.",
-   "date": "2026-11-13T00:06Z"
   },
   {
    "player_name": "Henri Veesaar",
@@ -127,6 +127,13 @@
    "date": "2026-12-02T22:45Z"
   },
   {
+   "player_name": "Jalen Duren",
+   "team": "Detroit Pistons",
+   "status": "Out",
+   "detail": "Duren (ankle) has been cleared to resume on-court activity and is considered day-to-day, Hunter Patterson of The Athletic reports.",
+   "date": "2026-12-11T20:19Z"
+  },
+  {
    "player_name": "Paul Reed",
    "team": "Detroit Pistons",
    "status": "Day-To-Day",
@@ -146,13 +153,6 @@
    "status": "Out",
    "detail": "Cunningham (knee) will miss at least two more weeks, per Shams Charania of ESPN.",
    "date": "2026-12-10T20:24Z"
-  },
-  {
-   "player_name": "Jalen Duren",
-   "team": "Detroit Pistons",
-   "status": "Out",
-   "detail": "Duren (ankle, hamstring) is out for Thursday's matchup against the 76ers, Eric Vincent of ClutchPoints.com reports.",
-   "date": "2026-12-09T22:35Z"
   },
   {
    "player_name": "Taurean Prince",
@@ -365,13 +365,6 @@
    "date": "2026-12-09T22:10Z"
   },
   {
-   "player_name": "Dalton Knecht",
-   "team": "New York Knicks",
-   "status": "Day-To-Day",
-   "detail": "Knecht ended Wednesday's 135-105 win over the Bulls with 10 points (4-6 FG, 2-4 3Pt), seven rebounds, one assist and one block in 16 minutes.",
-   "date": "2026-12-07T16:31Z"
-  },
-  {
    "player_name": "Jaylin Williams",
    "team": "Oklahoma City Thunder",
    "status": "Out",
@@ -460,7 +453,7 @@
    "team": "Phoenix Suns",
    "status": "Day-To-Day",
    "detail": "Kennard (back) is out for Thursday's game against the Thunder, Hayden Cilley of ClutchPoints.com reports.",
-   "date": "2026-12-11T20:01Z"
+   "date": "2026-12-11T21:01Z"
   },
   {
    "player_name": "Mark Williams",
@@ -617,6 +610,6 @@
    "date": "2026-07-30T20:11Z"
   }
  ],
- "_generated_utc": "2026-12-11T20:07:59Z",
+ "_generated_utc": "2026-12-11T21:24:12Z",
  "source": "espn"
 }
