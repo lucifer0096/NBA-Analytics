@@ -453,7 +453,7 @@
    "team": "Phoenix Suns",
    "status": "Day-To-Day",
    "detail": "Kennard (back) is out for Thursday's game against the Thunder, Hayden Cilley of ClutchPoints.com reports.",
-   "date": "2026-12-11T16:27Z"
+   "date": "2026-12-11T18:01Z"
   },
   {
    "player_name": "Mark Williams",
@@ -505,6 +505,13 @@
    "date": "2026-10-21T04:22Z"
   },
   {
+   "player_name": "Victor Wembanyama",
+   "team": "San Antonio Spurs",
+   "status": "Day-To-Day",
+   "detail": "Wembanyama (knee) went through shootaround, and there's \"optimism\" that he'll play Friday against the Celtics in the NBA Cup Final, Maxime Aubin of L'Equipe reports.",
+   "date": "2026-12-11T17:45Z"
+  },
+  {
    "player_name": "Luke Kornet",
    "team": "San Antonio Spurs",
    "status": "Out",
@@ -524,13 +531,6 @@
    "status": "Day-To-Day",
    "detail": "Harper (ankle) is listed as questionable for Friday's game against Boston.",
    "date": "2026-12-10T17:26Z"
-  },
-  {
-   "player_name": "Victor Wembanyama",
-   "team": "San Antonio Spurs",
-   "status": "Day-To-Day",
-   "detail": "Wembanyama is questionable for Friday's NBA Cup championship game against Boston due to a left knee contusion.",
-   "date": "2026-12-10T17:25Z"
   },
   {
    "player_name": "Keldon Johnson",
@@ -610,6 +610,6 @@
    "date": "2026-07-30T20:11Z"
   }
  ],
- "_generated_utc": "2026-12-11T17:09:02Z",
+ "_generated_utc": "2026-12-11T18:39:10Z",
  "source": "espn"
 }
