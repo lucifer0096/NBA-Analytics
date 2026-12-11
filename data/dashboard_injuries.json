@@ -71,18 +71,18 @@
    "date": "2026-12-10T16:41Z"
   },
   {
-   "player_name": "Meleek Thomas",
-   "team": "Cleveland Cavaliers",
-   "status": "Day-To-Day",
-   "detail": "Thomas (illness) has been ruled out for Thursday's game against the Heat, Chris Fedor of The Cleveland Plain Dealer reports.",
-   "date": "2026-12-11T04:14Z"
-  },
-  {
    "player_name": "Craig Porter Jr.",
    "team": "Cleveland Cavaliers",
    "status": "Day-To-Day",
-   "detail": "Porter has been ruled out for Thursday's game in Miami due to an illness.",
-   "date": "2026-12-11T04:14Z"
+   "detail": "Porter (illness) is questionable for Saturday's game against the Warriors.",
+   "date": "2026-12-11T19:49Z"
+  },
+  {
+   "player_name": "Meleek Thomas",
+   "team": "Cleveland Cavaliers",
+   "status": "Day-To-Day",
+   "detail": "Thomas (illness) is questionable for Saturday's game against the Warriors.",
+   "date": "2026-12-11T19:47Z"
   },
   {
    "player_name": "Norchad Omier",
@@ -165,15 +165,22 @@
    "player_name": "De'Anthony Melton",
    "team": "Golden State Warriors",
    "status": "Day-To-Day",
-   "detail": "Melton isn't available for Thursday's game against Denver due to back spasms, Luca Evans of the San Francisco Chronicle reports.",
-   "date": "2026-12-11T05:54Z"
+   "detail": "Melton is questionable for Saturday's game Cleveland Denver due to right lower-back tightness.",
+   "date": "2026-12-11T18:39Z"
+  },
+  {
+   "player_name": "Charles Bassey",
+   "team": "Golden State Warriors",
+   "status": "Day-To-Day",
+   "detail": "Bassey is questionable for Saturday's game against the Cavaliers due to left quadriceps soreness.",
+   "date": "2026-12-11T18:36Z"
   },
   {
    "player_name": "Draymond Green",
    "team": "Golden State Warriors",
    "status": "Day-To-Day",
-   "detail": "Green has been ruled out for Thursday's game against the Nuggets due to a neck injury.",
-   "date": "2026-12-11T05:54Z"
+   "detail": "Green is questionable for Saturday's game against the Cavaliers due to a stiff neck.",
+   "date": "2026-12-11T18:33Z"
   },
   {
    "player_name": "Moses Moody",
@@ -453,7 +460,7 @@
    "team": "Phoenix Suns",
    "status": "Day-To-Day",
    "detail": "Kennard (back) is out for Thursday's game against the Thunder, Hayden Cilley of ClutchPoints.com reports.",
-   "date": "2026-12-11T18:01Z"
+   "date": "2026-12-11T20:01Z"
   },
   {
    "player_name": "Mark Williams",
@@ -505,11 +512,18 @@
    "date": "2026-10-21T04:22Z"
   },
   {
+   "player_name": "Dylan Harper",
+   "team": "San Antonio Spurs",
+   "status": "Day-To-Day",
+   "detail": "ESPN's Shams Charania reports Friday that Harper (ankle) is expected to play in the NBA Cup Final against the Celtics.",
+   "date": "2026-12-11T19:09Z"
+  },
+  {
    "player_name": "Victor Wembanyama",
    "team": "San Antonio Spurs",
    "status": "Day-To-Day",
-   "detail": "Wembanyama (knee) went through shootaround, and there's \"optimism\" that he'll play Friday against the Celtics in the NBA Cup Final, Maxime Aubin of L'Equipe reports.",
-   "date": "2026-12-11T17:45Z"
+   "detail": "ESPN's Shams Charania reports Friday that Wembanyama (knee) is expected to play in the NBA Cup Final versus Boston.",
+   "date": "2026-12-11T19:05Z"
   },
   {
    "player_name": "Luke Kornet",
@@ -524,13 +538,6 @@
    "status": "Out",
    "detail": "Harris (calf) has been ruled out for Friday's game against Boston.",
    "date": "2026-12-10T17:28Z"
-  },
-  {
-   "player_name": "Dylan Harper",
-   "team": "San Antonio Spurs",
-   "status": "Day-To-Day",
-   "detail": "Harper (ankle) is listed as questionable for Friday's game against Boston.",
-   "date": "2026-12-10T17:26Z"
   },
   {
    "player_name": "Keldon Johnson",
@@ -610,6 +617,6 @@
    "date": "2026-07-30T20:11Z"
   }
  ],
- "_generated_utc": "2026-12-11T18:39:10Z",
+ "_generated_utc": "2026-12-11T20:07:59Z",
  "source": "espn"
 }
