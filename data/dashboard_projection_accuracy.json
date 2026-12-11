@@ -19,18 +19,25 @@
    "buckets": [
     {
      "bucket": "1-2 days out",
-     "n": 50,
-     "mae": 5.56,
-     "bias": -0.94,
-     "rmse": 7.62
+     "n": 360,
+     "mae": 6.95,
+     "bias": -0.52,
+     "rmse": 9.26
+    },
+    {
+     "bucket": "3-7 days out",
+     "n": 310,
+     "mae": 7.17,
+     "bias": -0.46,
+     "rmse": 9.5
     }
    ],
-   "scored": 50,
-   "no_player_row": 21,
-   "dnp_zero": 8,
-   "pending": 7436
+   "scored": 670,
+   "no_player_row": 253,
+   "dnp_zero": 106,
+   "pending": 7393
   }
  },
- "_generated_utc": "2026-12-10T03:07:48Z",
+ "_generated_utc": "2026-12-11T05:58:09Z",
  "source": "local"
 }

@@ -259,14 +259,14 @@
    "team_id": 17
   },
   {
-   "player_id": 3907823,
-   "player_name": "Terance Mann",
-   "position": "G",
+   "player_id": 4687718,
+   "player_name": "Josh Minott",
+   "position": "F",
    "team_id": 17
   },
   {
-   "player_id": 4687718,
-   "player_name": "Josh Minott",
+   "player_id": 4397688,
+   "player_name": "Trey Murphy III",
    "position": "F",
    "team_id": 17
   },
@@ -277,9 +277,9 @@
    "team_id": 17
   },
   {
-   "player_id": 4278104,
-   "player_name": "Michael Porter Jr.",
-   "position": "F",
+   "player_id": 4277956,
+   "player_name": "Jordan Poole",
+   "position": "G",
    "team_id": 17
   },
   {
@@ -1975,6 +1975,12 @@
    "team_id": 3
   },
   {
+   "player_id": 3907823,
+   "player_name": "Terance Mann",
+   "position": "G",
+   "team_id": 3
+  },
+  {
    "player_id": 4683634,
    "player_name": "Bennedict Mathurin",
    "position": "G",
@@ -1999,21 +2005,15 @@
    "team_id": 3
   },
   {
-   "player_id": 4397688,
-   "player_name": "Trey Murphy III",
-   "position": "F",
-   "team_id": 3
-  },
-  {
    "player_id": 4703115,
    "player_name": "Jaron Pierre Jr.",
    "position": "G",
    "team_id": 3
   },
   {
-   "player_id": 4277956,
-   "player_name": "Jordan Poole",
-   "position": "G",
+   "player_id": 4278104,
+   "player_name": "Michael Porter Jr.",
+   "position": "F",
    "team_id": 3
   },
   {
@@ -3193,6 +3193,6 @@
    "team_id": 27
   }
  ],
- "_generated_utc": "2026-12-09T13:38:16Z",
+ "_generated_utc": "2026-12-11T05:54:23Z",
  "source": "local"
 }

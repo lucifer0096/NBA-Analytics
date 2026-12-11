@@ -36,6 +36,13 @@
    "date": "2026-09-21T19:50Z"
   },
   {
+   "player_name": "Grant Nelson",
+   "team": "Brooklyn Nets",
+   "status": "Day-To-Day",
+   "detail": "Nelson won't return to Thursday's game against New Orleans due to a right ankle sprain. He'll finish with two points (1-2 FG, three rebounds, five assists and one block in 16 minutes.",
+   "date": "2026-12-11T02:40Z"
+  },
+  {
    "player_name": "Moritz Wagner",
    "team": "Brooklyn Nets",
    "status": "Out",
@@ -64,25 +71,18 @@
    "date": "2026-12-10T16:41Z"
   },
   {
-   "player_name": "Evan Mobley",
-   "team": "Cleveland Cavaliers",
-   "status": "Out",
-   "detail": "Mobley (toe) is listed as probable for Thursday's game against Miami, Danny Cunningham of Sports Radio 92.3 The Fan Cleveland reports.",
-   "date": "2026-12-10T23:14Z"
-  },
-  {
    "player_name": "Meleek Thomas",
    "team": "Cleveland Cavaliers",
-   "status": "Out",
-   "detail": "Thomas (illness) is doubtful for Thursday's game in Miami.",
-   "date": "2026-12-10T23:12Z"
+   "status": "Day-To-Day",
+   "detail": "Thomas (illness) has been ruled out for Thursday's game against the Heat, Chris Fedor of The Cleveland Plain Dealer reports.",
+   "date": "2026-12-11T04:14Z"
   },
   {
    "player_name": "Craig Porter Jr.",
    "team": "Cleveland Cavaliers",
-   "status": "Out",
+   "status": "Day-To-Day",
    "detail": "Porter has been ruled out for Thursday's game in Miami due to an illness.",
-   "date": "2026-12-09T22:09Z"
+   "date": "2026-12-11T04:14Z"
   },
   {
    "player_name": "Norchad Omier",
@@ -127,6 +127,20 @@
    "date": "2026-12-02T22:45Z"
   },
   {
+   "player_name": "Paul Reed",
+   "team": "Detroit Pistons",
+   "status": "Day-To-Day",
+   "detail": "Reed (ankle) has been ruled out for Thursday's game against the 76ers.",
+   "date": "2026-12-11T03:25Z"
+  },
+  {
+   "player_name": "Javonte Green",
+   "team": "Detroit Pistons",
+   "status": "Day-To-Day",
+   "detail": "Green (groin) has been ruled out for Thursday's game against the 76ers.",
+   "date": "2026-12-11T03:25Z"
+  },
+  {
    "player_name": "Cade Cunningham",
    "team": "Detroit Pistons",
    "status": "Out",
@@ -141,20 +155,6 @@
    "date": "2026-12-09T22:35Z"
   },
   {
-   "player_name": "Javonte Green",
-   "team": "Detroit Pistons",
-   "status": "Out",
-   "detail": "Green (groin) has been ruled out for Thursday's game against the 76ers.",
-   "date": "2026-12-09T22:19Z"
-  },
-  {
-   "player_name": "Paul Reed",
-   "team": "Detroit Pistons",
-   "status": "Out",
-   "detail": "Reed (ankle) has been ruled out for Thursday's game against the 76ers.",
-   "date": "2026-12-09T22:14Z"
-  },
-  {
    "player_name": "Taurean Prince",
    "team": "Detroit Pistons",
    "status": "Out",
@@ -162,11 +162,32 @@
    "date": "2026-11-24T18:33Z"
   },
   {
-   "player_name": "Gary Payton II",
+   "player_name": "De'Anthony Melton",
    "team": "Golden State Warriors",
-   "status": "Day-To-Day",
-   "detail": "Payton (knee) is questionable for Thursday's game against the Nuggets.",
-   "date": "2026-12-09T21:32Z"
+   "status": "Out",
+   "detail": "Melton isn't available for Thursday's game against Denver due to back spasms, Luca Evans of the San Francisco Chronicle reports.",
+   "date": "2026-12-11T04:34Z"
+  },
+  {
+   "player_name": "Draymond Green",
+   "team": "Golden State Warriors",
+   "status": "Out",
+   "detail": "Green has been ruled out for Thursday's game against the Nuggets due to a neck injury.",
+   "date": "2026-12-11T03:19Z"
+  },
+  {
+   "player_name": "Moses Moody",
+   "team": "Golden State Warriors",
+   "status": "Out",
+   "detail": "Moody (knee) participated in parts of Wednesday's practice and will continue to increase his on-court workload during practice in the coming weeks.",
+   "date": "2026-12-11T01:09Z"
+  },
+  {
+   "player_name": "Jimmy Butler III",
+   "team": "Golden State Warriors",
+   "status": "Out",
+   "detail": "Butler (knee) has been gradually increasing the intensity of his on-court workouts and could be cleared for certain periods of team practice within the next few weeks.",
+   "date": "2026-12-11T01:02Z"
   },
   {
    "player_name": "Kristaps Porzingis",
@@ -174,27 +195,6 @@
    "status": "Out",
    "detail": "Porzingis announced on his social media that he's stepping away from basketball.",
    "date": "2026-11-06T21:26Z"
-  },
-  {
-   "player_name": "Moses Moody",
-   "team": "Golden State Warriors",
-   "status": "Out",
-   "detail": "Moody (knee) is progressing toward a potential return between December and January after rupturing his left patellar tendon in March, Anthony Slater of ESPN reports.",
-   "date": "2026-10-16T16:14Z"
-  },
-  {
-   "player_name": "Jimmy Butler III",
-   "team": "Golden State Warriors",
-   "status": "Out",
-   "detail": "Butler (knee) could return sometime between January and February as he continues recovering from a torn right ACL, Anthony Slater of ESPN reports.",
-   "date": "2026-10-16T16:11Z"
-  },
-  {
-   "player_name": "Johnny Furphy",
-   "team": "Indiana Pacers",
-   "status": "Out",
-   "detail": "Furphy (reconditioning) is out for Thursday's game against the Wizards.",
-   "date": "2026-12-10T16:43Z"
   },
   {
    "player_name": "Quenton Jackson",
@@ -214,8 +214,8 @@
    "player_name": "Yanic Konan Niederhauser",
    "team": "LA Clippers",
    "status": "Out",
-   "detail": "Niederhauser (toe) is questionable for Thursday's game against the Rockets.",
-   "date": "2026-12-10T01:26Z"
+   "detail": "Niederhauser (toe) has been ruled out for Thursday's game against the Rockets, Tomer Azarly of ClutchPoints.com reports.",
+   "date": "2026-12-11T01:50Z"
   },
   {
    "player_name": "Bradley Beal",
@@ -274,18 +274,11 @@
    "date": "2026-11-07T17:24Z"
   },
   {
-   "player_name": "Giannis Antetokounmpo",
-   "team": "Miami Heat",
-   "status": "Day-To-Day",
-   "detail": "Antetokounmpo (toe) was spotted participating in pregame warmups ahead of Thursday's game against Cleveland, Zachary Weinberger of ClutchPoints.com reports.",
-   "date": "2026-12-10T23:05Z"
-  },
-  {
    "player_name": "Gary Trent Jr.",
    "team": "Milwaukee Bucks",
-   "status": "Out",
+   "status": "Day-To-Day",
    "detail": "Trent (adductor) is out for Thursday's game against Toronto.",
-   "date": "2026-12-10T20:48Z"
+   "date": "2026-12-11T04:19Z"
   },
   {
    "player_name": "Myles Turner",
@@ -330,25 +323,18 @@
    "date": "2026-10-29T18:33Z"
   },
   {
-   "player_name": "DeAndre Jordan",
-   "team": "New Orleans Pelicans",
-   "status": "Day-To-Day",
-   "detail": "Jordan (illness) has been downgraded to questionable for Thursday's game against the Nets.",
-   "date": "2026-12-10T15:43Z"
-  },
-  {
    "player_name": "Karlo Matkovic",
    "team": "New Orleans Pelicans",
-   "status": "Day-To-Day",
-   "detail": "Matkovic (Achilles) has been downgraded to questionable for Thursday's game against the Nets.",
-   "date": "2026-12-10T15:39Z"
+   "status": "Out",
+   "detail": "Matkovic (Achilles) has been ruled out for Thursday's game against the Nets.",
+   "date": "2026-12-10T23:35Z"
   },
   {
    "player_name": "Bennedict Mathurin",
    "team": "New Orleans Pelicans",
-   "status": "Day-To-Day",
-   "detail": "Mathurin (foot) is questionable for Thursday's game against the Nets.",
-   "date": "2026-12-09T22:00Z"
+   "status": "Out",
+   "detail": "Mathurin (foot) is out for Thursday's game against the Nets.",
+   "date": "2026-12-10T23:34Z"
   },
   {
    "player_name": "Julian Reese",
@@ -417,8 +403,8 @@
    "player_name": "Izaiyah Nelson",
    "team": "Orlando Magic",
    "status": "Out",
-   "detail": "Nelson (ankle) has been ruled out for Sunday's game against Cleveland.",
-   "date": "2026-12-05T17:16Z"
+   "detail": "Nelson recently underwent a second surgery on his left ankle and is without a timetable for a return, Jason Beede of the Orlando Sentinel reports.",
+   "date": "2026-12-11T04:48Z"
   },
   {
    "player_name": "Noah Penda",
@@ -465,9 +451,9 @@
   {
    "player_name": "Luke Kennard",
    "team": "Phoenix Suns",
-   "status": "Day-To-Day",
-   "detail": "Kennard (back) is questionable for Thursday's game against the Thunder, according to Hayden Cilley of ClutchPoints.com.",
-   "date": "2026-12-10T23:23Z"
+   "status": "Out",
+   "detail": "Kennard (back) is out for Thursday's game against the Thunder, Hayden Cilley of ClutchPoints.com reports.",
+   "date": "2026-12-11T05:01Z"
   },
   {
    "player_name": "Mark Williams",
@@ -479,9 +465,9 @@
   {
    "player_name": "Jrue Holiday",
    "team": "Portland Trail Blazers",
-   "status": "Out",
+   "status": "Day-To-Day",
    "detail": "Holiday (shoulder) is out for Thursday's game in Dallas.",
-   "date": "2026-12-09T22:59Z"
+   "date": "2026-12-11T04:17Z"
   },
   {
    "player_name": "Damian Lillard",
@@ -561,18 +547,11 @@
    "date": "2026-12-03T23:20Z"
   },
   {
-   "player_name": "RJ Barrett",
-   "team": "Toronto Raptors",
-   "status": "Out",
-   "detail": "Barrett (hamstring) is questionable for Thursday's game in Milwaukee, Esfandiar Baraheni of The Athletic reports.",
-   "date": "2026-12-09T22:32Z"
-  },
-  {
    "player_name": "Kawhi Leonard",
    "team": "Toronto Raptors",
    "status": "Out",
-   "detail": "Leonard (knee) was assigned to G League's Raptors 905 on Wednesday, Josh Lewenberg of TSN.ca reports.",
-   "date": "2026-12-09T19:14Z"
+   "detail": "Leonard (knee) was recalled from the G League's Raptors 905 on Thursday, Vivek Jacob of the Raptors' official site reports.",
+   "date": "2026-12-11T04:28Z"
   },
   {
    "player_name": "Trayce Jackson-Davis",
@@ -580,13 +559,6 @@
    "status": "Out",
    "detail": "Jackson-Davis (ankle) will miss at least two weeks, Blake Murphy of Sportsnet.ca reports.",
    "date": "2026-12-07T15:38Z"
-  },
-  {
-   "player_name": "Lauri Markkanen",
-   "team": "Utah Jazz",
-   "status": "Out",
-   "detail": "Markkanen (hand) is listed as questionable for Thursday's game against the Lakers.",
-   "date": "2026-12-10T01:57Z"
   },
   {
    "player_name": "Svi Mykhailiuk",
@@ -638,6 +610,6 @@
    "date": "2026-07-30T20:11Z"
   }
  ],
- "_generated_utc": "2026-12-10T23:28:44Z",
+ "_generated_utc": "2026-12-11T05:54:23Z",
  "source": "espn"
 }

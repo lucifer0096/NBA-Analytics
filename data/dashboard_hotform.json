@@ -20,81 +20,71 @@
    "player_id": 3032977,
    "player_name": "Giannis Antetokounmpo",
    "team_abbrev": "MIA",
-   "gp": 20,
+   "gp": 21,
    "window": 10,
-   "window_gmsc": 29.04,
-   "season_gmsc": 27.51,
-   "delta": 1.53
+   "window_gmsc": 28.78,
+   "season_gmsc": 27.34,
+   "delta": 1.44
   },
   {
    "player_id": 4433134,
    "player_name": "Scottie Barnes",
    "team_abbrev": "TOR",
-   "gp": 16,
+   "gp": 17,
    "window": 10,
-   "window_gmsc": 26.25,
-   "season_gmsc": 23.29,
-   "delta": 2.96
-  },
-  {
-   "player_id": 4278073,
-   "player_name": "Shai Gilgeous-Alexander",
-   "team_abbrev": "OKC",
-   "gp": 22,
-   "window": 10,
-   "window_gmsc": 25.97,
-   "season_gmsc": 23.66,
-   "delta": 2.31
+   "window_gmsc": 26.14,
+   "season_gmsc": 23.47,
+   "delta": 2.67
   },
   {
    "player_id": 3975,
    "player_name": "Stephen Curry",
    "team_abbrev": "GS",
-   "gp": 11,
+   "gp": 12,
    "window": 10,
-   "window_gmsc": 24.83,
-   "season_gmsc": 24.05,
-   "delta": 0.78
+   "window_gmsc": 24.81,
+   "season_gmsc": 23.47,
+   "delta": 1.34
   },
   {
-   "player_id": 6583,
-   "player_name": "Anthony Davis",
-   "team_abbrev": "WSH",
-   "gp": 20,
+   "player_id": 4278073,
+   "player_name": "Shai Gilgeous-Alexander",
+   "team_abbrev": "OKC",
+   "gp": 23,
    "window": 10,
-   "window_gmsc": 24.1,
-   "season_gmsc": 22.47,
-   "delta": 1.63
-  },
-  {
-   "player_id": 3112335,
-   "player_name": "Nikola Jokic",
-   "team_abbrev": "DEN",
-   "gp": 21,
-   "window": 10,
-   "window_gmsc": 23.98,
-   "season_gmsc": 24.0,
-   "delta": -0.02
-  },
-  {
-   "player_id": 4566434,
-   "player_name": "Franz Wagner",
-   "team_abbrev": "ORL",
-   "gp": 21,
-   "window": 10,
-   "window_gmsc": 23.24,
-   "season_gmsc": 20.48,
-   "delta": 2.76
+   "window_gmsc": 24.26,
+   "season_gmsc": 23.27,
+   "delta": 0.99
   },
   {
    "player_id": 5041939,
    "player_name": "Cooper Flagg",
    "team_abbrev": "DAL",
+   "gp": 22,
+   "window": 10,
+   "window_gmsc": 24.07,
+   "season_gmsc": 22.53,
+   "delta": 1.54
+  },
+  {
+   "player_id": 6583,
+   "player_name": "Anthony Davis",
+   "team_abbrev": "WSH",
    "gp": 21,
    "window": 10,
-   "window_gmsc": 22.89,
-   "season_gmsc": 22.37,
-   "delta": 0.52
+   "window_gmsc": 23.34,
+   "season_gmsc": 22.24,
+   "delta": 1.1
+  },
+  {
+   "player_id": 3112335,
+   "player_name": "Nikola Jokic",
+   "team_abbrev": "DEN",
+   "gp": 22,
+   "window": 10,
+   "window_gmsc": 23.03,
+   "season_gmsc": 23.49,
+   "delta": -0.46
   },
   {
    "player_id": 3945274,
@@ -107,6 +97,16 @@
    "delta": -4.35
   },
   {
+   "player_id": 4395628,
+   "player_name": "Zion Williamson",
+   "team_abbrev": "NO",
+   "gp": 22,
+   "window": 10,
+   "window_gmsc": 22.48,
+   "season_gmsc": 21.17,
+   "delta": 1.31
+  },
+  {
    "player_id": 4871144,
    "player_name": "Alperen Sengun",
    "team_abbrev": "HOU",
@@ -117,34 +117,14 @@
    "delta": -0.46
   },
   {
-   "player_id": 4683021,
-   "player_name": "Deni Avdija",
-   "team_abbrev": "POR",
-   "gp": 21,
+   "player_id": 3136195,
+   "player_name": "Karl-Anthony Towns",
+   "team_abbrev": "NY",
+   "gp": 22,
    "window": 10,
-   "window_gmsc": 21.77,
-   "season_gmsc": 20.83,
-   "delta": 0.94
-  },
-  {
-   "player_id": 4396993,
-   "player_name": "Tyrese Haliburton",
-   "team_abbrev": "IND",
-   "gp": 6,
-   "window": 6,
-   "window_gmsc": 21.72,
-   "season_gmsc": 21.72,
-   "delta": 0.0
-  },
-  {
-   "player_id": 4395628,
-   "player_name": "Zion Williamson",
-   "team_abbrev": "NO",
-   "gp": 21,
-   "window": 10,
-   "window_gmsc": 21.55,
-   "season_gmsc": 20.81,
-   "delta": 0.74
+   "window_gmsc": 22.04,
+   "season_gmsc": 20.78,
+   "delta": 1.26
   },
   {
    "player_id": 4432166,
@@ -160,31 +140,31 @@
    "player_id": 3908809,
    "player_name": "Donovan Mitchell",
    "team_abbrev": "CLE",
-   "gp": 22,
+   "gp": 23,
    "window": 10,
-   "window_gmsc": 21.09,
-   "season_gmsc": 19.44,
-   "delta": 1.65
+   "window_gmsc": 21.03,
+   "season_gmsc": 19.26,
+   "delta": 1.77
   },
   {
-   "player_id": 3136195,
-   "player_name": "Karl-Anthony Towns",
-   "team_abbrev": "NY",
-   "gp": 21,
+   "player_id": 4566434,
+   "player_name": "Franz Wagner",
+   "team_abbrev": "ORL",
+   "gp": 22,
    "window": 10,
-   "window_gmsc": 20.87,
-   "season_gmsc": 20.07,
+   "window_gmsc": 20.79,
+   "season_gmsc": 19.99,
    "delta": 0.8
   },
   {
    "player_id": 3936299,
    "player_name": "Jamal Murray",
    "team_abbrev": "DEN",
-   "gp": 20,
+   "gp": 21,
    "window": 10,
-   "window_gmsc": 20.7,
-   "season_gmsc": 21.63,
-   "delta": -0.93
+   "window_gmsc": 20.3,
+   "season_gmsc": 21.4,
+   "delta": -1.1
   },
   {
    "player_id": 4065648,
@@ -197,66 +177,86 @@
    "delta": -0.91
   },
   {
-   "player_id": 1966,
-   "player_name": "LeBron James",
-   "team_abbrev": "PHI",
-   "gp": 18,
+   "player_id": 4683021,
+   "player_name": "Deni Avdija",
+   "team_abbrev": "POR",
+   "gp": 22,
    "window": 10,
-   "window_gmsc": 19.72,
-   "season_gmsc": 17.21,
-   "delta": 2.51
+   "window_gmsc": 20.12,
+   "season_gmsc": 20.5,
+   "delta": -0.38
+  },
+  {
+   "player_id": 4396993,
+   "player_name": "Tyrese Haliburton",
+   "team_abbrev": "IND",
+   "gp": 7,
+   "window": 7,
+   "window_gmsc": 19.9,
+   "season_gmsc": 19.9,
+   "delta": 0.0
   },
   {
    "player_id": 4066261,
    "player_name": "Bam Adebayo",
    "team_abbrev": "MIA",
-   "gp": 22,
+   "gp": 23,
    "window": 10,
-   "window_gmsc": 19.46,
-   "season_gmsc": 19.55,
-   "delta": -0.09
+   "window_gmsc": 19.53,
+   "season_gmsc": 19.82,
+   "delta": -0.29
+  },
+  {
+   "player_id": 3059318,
+   "player_name": "Joel Embiid",
+   "team_abbrev": "PHI",
+   "gp": 18,
+   "window": 10,
+   "window_gmsc": 19.29,
+   "season_gmsc": 16.75,
+   "delta": 2.54
+  },
+  {
+   "player_id": 4395725,
+   "player_name": "Tyler Herro",
+   "team_abbrev": "MIL",
+   "gp": 23,
+   "window": 10,
+   "window_gmsc": 18.84,
+   "season_gmsc": 16.61,
+   "delta": 2.23
+  },
+  {
+   "player_id": 4066457,
+   "player_name": "Austin Reaves",
+   "team_abbrev": "LAL",
+   "gp": 18,
+   "window": 10,
+   "window_gmsc": 18.78,
+   "season_gmsc": 18.07,
+   "delta": 0.71
+  },
+  {
+   "player_id": 1966,
+   "player_name": "LeBron James",
+   "team_abbrev": "PHI",
+   "gp": 19,
+   "window": 10,
+   "window_gmsc": 18.71,
+   "season_gmsc": 16.66,
+   "delta": 2.05
   },
   {
    "player_id": 3064514,
    "player_name": "Julius Randle",
    "team_abbrev": "BKN",
-   "gp": 22,
+   "gp": 23,
    "window": 10,
-   "window_gmsc": 18.95,
-   "season_gmsc": 16.82,
-   "delta": 2.13
-  },
-  {
-   "player_id": 3992,
-   "player_name": "James Harden",
-   "team_abbrev": "CLE",
-   "gp": 21,
-   "window": 10,
-   "window_gmsc": 18.74,
-   "season_gmsc": 15.08,
-   "delta": 3.66
-  },
-  {
-   "player_id": 3917376,
-   "player_name": "Jaylen Brown",
-   "team_abbrev": "PHI",
-   "gp": 16,
-   "window": 10,
-   "window_gmsc": 18.35,
-   "season_gmsc": 16.91,
-   "delta": 1.44
-  },
-  {
-   "player_id": 4684740,
-   "player_name": "Amen Thompson",
-   "team_abbrev": "HOU",
-   "gp": 22,
-   "window": 10,
-   "window_gmsc": 18.17,
-   "season_gmsc": 16.16,
-   "delta": 2.01
+   "window_gmsc": 18.45,
+   "season_gmsc": 17.06,
+   "delta": 1.39
   }
  ],
- "_generated_utc": "2026-12-09T13:38:25Z",
+ "_generated_utc": "2026-12-11T05:54:42Z",
  "source": "local"
 }
