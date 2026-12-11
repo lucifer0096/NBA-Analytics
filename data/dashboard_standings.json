@@ -245,14 +245,14 @@
    "team_id": 12,
    "team": "LA Clippers",
    "conference": "Western Conference",
-   "avg_points_against": 114.9,
-   "avg_points_for": 109.3,
-   "differential": -5.6,
-   "games_behind": "13.5",
-   "losses": 17,
+   "avg_points_against": 115.4,
+   "avg_points_for": 109.5,
+   "differential": -5.9,
+   "games_behind": "14",
+   "losses": 18,
    "playoff_seed": 14,
-   "streak": "L2",
-   "win_percent": ".227",
+   "streak": "L3",
+   "win_percent": ".217",
    "wins": 5,
    "last_ten": "1-9"
   },
@@ -425,15 +425,15 @@
    "team_id": 10,
    "team": "Houston Rockets",
    "conference": "Western Conference",
-   "avg_points_against": 109.1,
-   "avg_points_for": 118.4,
-   "differential": 9.3,
-   "games_behind": "1",
+   "avg_points_against": 109.3,
+   "avg_points_for": 118.8,
+   "differential": 9.5,
+   "games_behind": "0.5",
    "losses": 5,
    "playoff_seed": 2,
-   "streak": "W6",
-   "win_percent": ".783",
-   "wins": 18,
+   "streak": "W7",
+   "win_percent": ".792",
+   "wins": 19,
    "last_ten": "8-2"
   },
   {
@@ -452,6 +452,6 @@
    "last_ten": "8-2"
   }
  ],
- "_generated_utc": "2026-12-11T05:54:22Z",
+ "_generated_utc": "2026-12-11T17:09:02Z",
  "source": "espn"
 }

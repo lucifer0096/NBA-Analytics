@@ -164,16 +164,16 @@
   {
    "player_name": "De'Anthony Melton",
    "team": "Golden State Warriors",
-   "status": "Out",
+   "status": "Day-To-Day",
    "detail": "Melton isn't available for Thursday's game against Denver due to back spasms, Luca Evans of the San Francisco Chronicle reports.",
-   "date": "2026-12-11T04:34Z"
+   "date": "2026-12-11T05:54Z"
   },
   {
    "player_name": "Draymond Green",
    "team": "Golden State Warriors",
-   "status": "Out",
+   "status": "Day-To-Day",
    "detail": "Green has been ruled out for Thursday's game against the Nuggets due to a neck injury.",
-   "date": "2026-12-11T03:19Z"
+   "date": "2026-12-11T05:54Z"
   },
   {
    "player_name": "Moses Moody",
@@ -234,9 +234,9 @@
   {
    "player_name": "Luka Doncic",
    "team": "Los Angeles Lakers",
-   "status": "Out",
+   "status": "Day-To-Day",
    "detail": "Doncic (calf) has been ruled out for Thursday's game against the Jazz.",
-   "date": "2026-12-10T01:16Z"
+   "date": "2026-12-11T05:55Z"
   },
   {
    "player_name": "Ty Jerome",
@@ -290,9 +290,9 @@
   {
    "player_name": "Joan Beringer",
    "team": "Minnesota Timberwolves",
-   "status": "Out",
+   "status": "Day-To-Day",
    "detail": "Beringer (knee) is listed as out for Thursday's game against the Kings.",
-   "date": "2026-12-10T19:51Z"
+   "date": "2026-12-11T05:53Z"
   },
   {
    "player_name": "Jaylen Clark",
@@ -346,9 +346,9 @@
   {
    "player_name": "OG Anunoby",
    "team": "New York Knicks",
-   "status": "Out",
+   "status": "Day-To-Day",
    "detail": "Anunoby (hamstring) is out for Thursday's game against Charlotte.",
-   "date": "2026-12-10T21:45Z"
+   "date": "2026-12-11T07:03Z"
   },
   {
    "player_name": "Jordan Clarkson",
@@ -451,9 +451,9 @@
   {
    "player_name": "Luke Kennard",
    "team": "Phoenix Suns",
-   "status": "Out",
+   "status": "Day-To-Day",
    "detail": "Kennard (back) is out for Thursday's game against the Thunder, Hayden Cilley of ClutchPoints.com reports.",
-   "date": "2026-12-11T05:01Z"
+   "date": "2026-12-11T16:27Z"
   },
   {
    "player_name": "Mark Williams",
@@ -610,6 +610,6 @@
    "date": "2026-07-30T20:11Z"
   }
  ],
- "_generated_utc": "2026-12-11T05:54:23Z",
+ "_generated_utc": "2026-12-11T17:09:02Z",
  "source": "espn"
 }

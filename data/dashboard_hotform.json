@@ -107,16 +107,6 @@
    "delta": 1.31
   },
   {
-   "player_id": 4871144,
-   "player_name": "Alperen Sengun",
-   "team_abbrev": "HOU",
-   "gp": 21,
-   "window": 10,
-   "window_gmsc": 22.25,
-   "season_gmsc": 22.71,
-   "delta": -0.46
-  },
-  {
    "player_id": 3136195,
    "player_name": "Karl-Anthony Towns",
    "team_abbrev": "NY",
@@ -125,6 +115,16 @@
    "window_gmsc": 22.04,
    "season_gmsc": 20.78,
    "delta": 1.26
+  },
+  {
+   "player_id": 4871144,
+   "player_name": "Alperen Sengun",
+   "team_abbrev": "HOU",
+   "gp": 22,
+   "window": 10,
+   "window_gmsc": 21.87,
+   "season_gmsc": 22.6,
+   "delta": -0.73
   },
   {
    "player_id": 4432166,
@@ -192,8 +192,8 @@
    "team_abbrev": "IND",
    "gp": 7,
    "window": 7,
-   "window_gmsc": 19.9,
-   "season_gmsc": 19.9,
+   "window_gmsc": 19.8,
+   "season_gmsc": 19.8,
    "delta": 0.0
   },
   {
@@ -232,9 +232,9 @@
    "team_abbrev": "LAL",
    "gp": 18,
    "window": 10,
-   "window_gmsc": 18.78,
-   "season_gmsc": 18.07,
-   "delta": 0.71
+   "window_gmsc": 18.75,
+   "season_gmsc": 18.05,
+   "delta": 0.7
   },
   {
    "player_id": 1966,
@@ -257,6 +257,6 @@
    "delta": 1.39
   }
  ],
- "_generated_utc": "2026-12-11T05:54:42Z",
+ "_generated_utc": "2026-12-11T17:09:14Z",
  "source": "local"
 }

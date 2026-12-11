@@ -9180,7 +9180,7 @@
       "player_id": 4871144,
       "player_name": "Alperen Sengun",
       "rank": 4,
-      "score": 20.74
+      "score": 20.72
      },
      {
       "player_id": 3975,
@@ -9357,16 +9357,16 @@
       "score": 7.24
      },
      {
-      "player_id": 3448,
-      "player_name": "Brook Lopez",
-      "rank": 3,
-      "score": 6.06
-     },
-     {
       "player_id": 4592492,
       "player_name": "Bones Hyland",
-      "rank": 4,
+      "rank": 3,
       "score": 5.87
+     },
+     {
+      "player_id": 3448,
+      "player_name": "Brook Lopez",
+      "rank": 4,
+      "score": 5.85
      },
      {
       "player_id": 4433134,
@@ -9396,7 +9396,7 @@
       "player_id": 4871144,
       "player_name": "Alperen Sengun",
       "rank": 9,
-      "score": 4.01
+      "score": 3.9
      },
      {
       "player_id": 4432847,
@@ -9464,7 +9464,7 @@
       "player_id": 5254165,
       "player_name": "Keaton Wagler",
       "rank": 10,
-      "score": 7.99
+      "score": 7.93
      }
     ]
    }

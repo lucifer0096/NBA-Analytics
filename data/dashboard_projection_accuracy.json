@@ -18,26 +18,33 @@
   "2026-27": {
    "buckets": [
     {
+     "bucket": "Same day",
+     "n": 27,
+     "mae": 4.99,
+     "bias": 1.24,
+     "rmse": 7.3
+    },
+    {
      "bucket": "1-2 days out",
-     "n": 360,
-     "mae": 6.95,
-     "bias": -0.52,
-     "rmse": 9.26
+     "n": 387,
+     "mae": 6.81,
+     "bias": -0.4,
+     "rmse": 9.14
     },
     {
      "bucket": "3-7 days out",
-     "n": 310,
-     "mae": 7.17,
-     "bias": -0.46,
-     "rmse": 9.5
+     "n": 337,
+     "mae": 7.0,
+     "bias": -0.32,
+     "rmse": 9.34
     }
    ],
-   "scored": 670,
-   "no_player_row": 253,
-   "dnp_zero": 106,
-   "pending": 7393
+   "scored": 751,
+   "no_player_row": 280,
+   "dnp_zero": 112,
+   "pending": 7285
   }
  },
- "_generated_utc": "2026-12-11T05:58:09Z",
+ "_generated_utc": "2026-12-11T17:11:47Z",
  "source": "local"
 }
