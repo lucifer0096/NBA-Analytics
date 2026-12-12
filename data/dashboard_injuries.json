@@ -302,6 +302,13 @@
    "date": "2026-11-30T19:18Z"
   },
   {
+   "player_name": "Joan Beringer",
+   "team": "Minnesota Timberwolves",
+   "status": "Day-To-Day",
+   "detail": "Beringer (knee) is listed as questionable for Saturday's game against the Suns.",
+   "date": "2026-12-12T00:11Z"
+  },
+  {
    "player_name": "Jaylen Clark",
    "team": "Minnesota Timberwolves",
    "status": "Out",
@@ -314,13 +321,6 @@
    "status": "Out",
    "detail": "Ball (ankle) has been cleared for full-contact, 5-on-5 work, but he will remain sidelined for Saturday's game in Phoenix, Dane Moore of 'The Dane Moore NBA Podcast' reports.",
    "date": "2026-12-11T23:40Z"
-  },
-  {
-   "player_name": "Joan Beringer",
-   "team": "Minnesota Timberwolves",
-   "status": "Day-To-Day",
-   "detail": "Beringer (knee) is listed as out for Thursday's game against the Kings.",
-   "date": "2026-12-11T05:53Z"
   },
   {
    "player_name": "Donte DiVincenzo",
@@ -473,8 +473,8 @@
    "player_name": "Luke Kennard",
    "team": "Phoenix Suns",
    "status": "Day-To-Day",
-   "detail": "Kennard (back) is out for Thursday's game against the Thunder, Hayden Cilley of ClutchPoints.com reports.",
-   "date": "2026-12-11T23:41Z"
+   "detail": "Kennard (back) is listed as doubtful for Saturday's game against Minnesota.",
+   "date": "2026-12-12T05:01Z"
   },
   {
    "player_name": "Mark Williams",
@@ -486,16 +486,16 @@
   {
    "player_name": "Jrue Holiday",
    "team": "Portland Trail Blazers",
-   "status": "Day-To-Day",
-   "detail": "Holiday (shoulder) is out for Thursday's game in Dallas.",
-   "date": "2026-12-11T04:17Z"
+   "status": "Out",
+   "detail": "Holiday (shoulder) won't play in Saturday's game against the Hawks.",
+   "date": "2026-12-12T01:18Z"
   },
   {
    "player_name": "Damian Lillard",
    "team": "Portland Trail Blazers",
    "status": "Out",
-   "detail": "Lillard (calf) is out for Thursday's game against Dallas.",
-   "date": "2026-12-09T22:58Z"
+   "detail": "Lillard (calf) is doubtful for Saturday's game against the Hawks.",
+   "date": "2026-12-12T01:16Z"
   },
   {
    "player_name": "Vit Krejci",
@@ -526,18 +526,11 @@
    "date": "2026-10-21T04:22Z"
   },
   {
-   "player_name": "Dylan Harper",
+   "player_name": "De'Aaron Fox",
    "team": "San Antonio Spurs",
-   "status": "Day-To-Day",
-   "detail": "ESPN's Shams Charania reports Friday that Harper (ankle) is expected to play in the NBA Cup Final against the Celtics.",
-   "date": "2026-12-11T19:09Z"
-  },
-  {
-   "player_name": "Victor Wembanyama",
-   "team": "San Antonio Spurs",
-   "status": "Day-To-Day",
-   "detail": "ESPN's Shams Charania reports Friday that Wembanyama (knee) is expected to play in the NBA Cup Final versus Boston.",
-   "date": "2026-12-11T19:05Z"
+   "status": "Out",
+   "detail": "Fox won't return to Friday's NBA Cup game against the Celtics due to a right hamstring injury, NBA reporter Matthew Tynan reports.",
+   "date": "2026-12-12T02:48Z"
   },
   {
    "player_name": "Luke Kornet",
@@ -585,8 +578,15 @@
    "player_name": "Svi Mykhailiuk",
    "team": "Utah Jazz",
    "status": "Out",
-   "detail": "Mykhailiuk (calf) has been ruled out for Thursday's game against the Lakers.",
-   "date": "2026-12-10T01:34Z"
+   "detail": "Mykhailiuk (calf) is listed as questionable for Saturday's game against the Nuggets.",
+   "date": "2026-12-12T00:14Z"
+  },
+  {
+   "player_name": "Jusuf Nurkic",
+   "team": "Utah Jazz",
+   "status": "Day-To-Day",
+   "detail": "Nurkic is questionable for Saturday's game against the Nuggets due to an illness.",
+   "date": "2026-12-12T00:10Z"
   },
   {
    "player_name": "Jaren Jackson Jr.",
@@ -631,6 +631,6 @@
    "date": "2026-07-30T20:11Z"
   }
  ],
- "_generated_utc": "2026-12-11T23:54:40Z",
+ "_generated_utc": "2026-12-12T05:54:25Z",
  "source": "espn"
 }

@@ -10,11 +10,11 @@
    "player_id": 5104157,
    "player_name": "Victor Wembanyama",
    "team_abbrev": "SA",
-   "gp": 23,
+   "gp": 24,
    "window": 10,
-   "window_gmsc": 31.57,
-   "season_gmsc": 29.62,
-   "delta": 1.95
+   "window_gmsc": 31.5,
+   "season_gmsc": 29.41,
+   "delta": 2.09
   },
   {
    "player_id": 3032977,
@@ -167,16 +167,6 @@
    "delta": -1.1
   },
   {
-   "player_id": 4065648,
-   "player_name": "Jayson Tatum",
-   "team_abbrev": "BOS",
-   "gp": 22,
-   "window": 10,
-   "window_gmsc": 20.13,
-   "season_gmsc": 21.04,
-   "delta": -0.91
-  },
-  {
    "player_id": 4683021,
    "player_name": "Deni Avdija",
    "team_abbrev": "POR",
@@ -195,6 +185,16 @@
    "window_gmsc": 19.8,
    "season_gmsc": 19.8,
    "delta": 0.0
+  },
+  {
+   "player_id": 4065648,
+   "player_name": "Jayson Tatum",
+   "team_abbrev": "BOS",
+   "gp": 23,
+   "window": 10,
+   "window_gmsc": 19.67,
+   "season_gmsc": 20.62,
+   "delta": -0.95
   },
   {
    "player_id": 4066261,
@@ -247,16 +247,16 @@
    "delta": 2.05
   },
   {
-   "player_id": 3064514,
-   "player_name": "Julius Randle",
-   "team_abbrev": "BKN",
-   "gp": 23,
+   "player_id": 4845367,
+   "player_name": "Stephon Castle",
+   "team_abbrev": "SA",
+   "gp": 25,
    "window": 10,
-   "window_gmsc": 18.45,
-   "season_gmsc": 17.06,
-   "delta": 1.39
+   "window_gmsc": 18.61,
+   "season_gmsc": 14.87,
+   "delta": 3.74
   }
  ],
- "_generated_utc": "2026-12-11T17:09:14Z",
+ "_generated_utc": "2026-12-12T05:54:32Z",
  "source": "local"
 }
