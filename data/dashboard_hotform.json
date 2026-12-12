@@ -72,9 +72,9 @@
    "team_abbrev": "WSH",
    "gp": 21,
    "window": 10,
-   "window_gmsc": 23.34,
-   "season_gmsc": 22.24,
-   "delta": 1.1
+   "window_gmsc": 23.27,
+   "season_gmsc": 22.2,
+   "delta": 1.07
   },
   {
    "player_id": 3112335,
@@ -257,6 +257,6 @@
    "delta": 3.74
   }
  ],
- "_generated_utc": "2026-12-12T05:54:32Z",
+ "_generated_utc": "2026-12-12T21:04:17Z",
  "source": "local"
 }

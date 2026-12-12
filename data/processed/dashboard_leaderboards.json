@@ -371,12 +371,12 @@
    "team_abbrev": "WSH",
    "games": 21,
    "minutes": 729,
-   "fantasy_points": 988.0,
+   "fantasy_points": 986.0,
    "pts": 526,
    "reb": 226,
    "oreb": 57,
    "dreb": 169,
-   "ast": 56,
+   "ast": 55,
    "stl": 24,
    "blk": 31,
    "to": 41,
@@ -847,12 +847,12 @@
    "team_abbrev": "WSH",
    "games": 24,
    "minutes": 815,
-   "fantasy_points": 847.0,
+   "fantasy_points": 849.0,
    "pts": 434,
    "reb": 113,
    "oreb": 16,
    "dreb": 97,
-   "ast": 106,
+   "ast": 107,
    "stl": 20,
    "blk": 31,
    "to": 65,
@@ -13778,6 +13778,6 @@
    "ts": null
   }
  ],
- "_generated_utc": "2026-12-12T05:54:25Z",
+ "_generated_utc": "2026-12-12T21:04:02Z",
  "source": "local"
 }

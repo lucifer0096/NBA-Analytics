@@ -64,6 +64,20 @@
    "date": "2026-12-10T22:44Z"
   },
   {
+   "player_name": "Leonard Miller",
+   "team": "Chicago Bulls",
+   "status": "Day-To-Day",
+   "detail": "Miller is questionable for Sunday's game against the Rockets due to illness.",
+   "date": "2026-12-12T20:40Z"
+  },
+  {
+   "player_name": "Norman Powell",
+   "team": "Chicago Bulls",
+   "status": "Out",
+   "detail": "Powell (hamstring management) is out for Sunday's game against the Rockets.",
+   "date": "2026-12-12T20:37Z"
+  },
+  {
    "player_name": "Caleb Wilson",
    "team": "Chicago Bulls",
    "status": "Out",
@@ -481,7 +495,7 @@
    "team": "Phoenix Suns",
    "status": "Day-To-Day",
    "detail": "Kennard (back) is listed as doubtful for Saturday's game against Minnesota.",
-   "date": "2026-12-12T19:01Z"
+   "date": "2026-12-12T20:39Z"
   },
   {
    "player_name": "Mark Williams",
@@ -638,6 +652,6 @@
    "date": "2026-07-30T20:11Z"
   }
  ],
- "_generated_utc": "2026-12-12T20:05:15Z",
+ "_generated_utc": "2026-12-12T21:04:02Z",
  "source": "espn"
 }
