@@ -99,6 +99,13 @@
    "date": "2026-11-30T18:16Z"
   },
   {
+   "player_name": "Kyrie Irving",
+   "team": "Dallas Mavericks",
+   "status": "Day-To-Day",
+   "detail": "Mavericks head coach Dusty May stated Irving suffered a fractured left thumb in Thursday's 129-95 win over Phoenix, Mike Curtis of The Dallas Morning News reports.",
+   "date": "2026-12-12T18:25Z"
+  },
+  {
    "player_name": "Dereck Lively II",
    "team": "Dallas Mavericks",
    "status": "Out",
@@ -165,8 +172,15 @@
    "player_name": "De'Anthony Melton",
    "team": "Golden State Warriors",
    "status": "Day-To-Day",
-   "detail": "Melton is questionable for Saturday's game Cleveland Denver due to right lower-back tightness.",
-   "date": "2026-12-11T18:39Z"
+   "detail": "Melton (back) is listed as probable for Saturday's game versus the Cavaliers.",
+   "date": "2026-12-12T17:50Z"
+  },
+  {
+   "player_name": "Draymond Green",
+   "team": "Golden State Warriors",
+   "status": "Out",
+   "detail": "Green (shoulder) is listed as out for Saturday's game in Cleveland.",
+   "date": "2026-12-12T17:43Z"
   },
   {
    "player_name": "Charles Bassey",
@@ -174,13 +188,6 @@
    "status": "Day-To-Day",
    "detail": "Bassey is questionable for Saturday's game against the Cavaliers due to left quadriceps soreness.",
    "date": "2026-12-11T18:36Z"
-  },
-  {
-   "player_name": "Draymond Green",
-   "team": "Golden State Warriors",
-   "status": "Day-To-Day",
-   "detail": "Green is questionable for Saturday's game against the Cavaliers due to a stiff neck.",
-   "date": "2026-12-11T18:33Z"
   },
   {
    "player_name": "Moses Moody",
@@ -276,9 +283,9 @@
   {
    "player_name": "Pelle Larsson",
    "team": "Miami Heat",
-   "status": "Day-To-Day",
-   "detail": "Larsson (ankle) is doubtful for Saturday's game against the Knicks.",
-   "date": "2026-12-11T21:52Z"
+   "status": "Out",
+   "detail": "Larsson (ankle) is listed as out for Saturday's game versus the Knicks.",
+   "date": "2026-12-12T17:58Z"
   },
   {
    "player_name": "Gary Trent Jr.",
@@ -300,6 +307,13 @@
    "status": "Out",
    "detail": "The Bucks announced Monday that Turner sustained a sprained right MCL sprain according to Marc J. Spears of ESPN.com during Saturday's 119-111 win over Oklahoma City. An MRI confirmed the injury, and Turner will undergo treatment before being re-evaluated in six weeks.",
    "date": "2026-11-30T19:18Z"
+  },
+  {
+   "player_name": "Terrence Shannon Jr.",
+   "team": "Minnesota Timberwolves",
+   "status": "Day-To-Day",
+   "detail": "Shannon (wrist) is listed as questionable for Saturday's game versus Phoenix.",
+   "date": "2026-12-12T18:10Z"
   },
   {
    "player_name": "Joan Beringer",
@@ -349,13 +363,6 @@
    "status": "Out",
    "detail": "Mathurin (foot) is out for Thursday's game against the Nets.",
    "date": "2026-12-10T23:34Z"
-  },
-  {
-   "player_name": "Julian Reese",
-   "team": "New Orleans Pelicans",
-   "status": "Day-To-Day",
-   "detail": "The Pelicans transferred Reese from the G League's Laketown Squadron, and he will be available for New Orleans' game against the Warriors on Monday.",
-   "date": "2026-11-25T16:11Z"
   },
   {
    "player_name": "Miles McBride",
@@ -474,7 +481,7 @@
    "team": "Phoenix Suns",
    "status": "Day-To-Day",
    "detail": "Kennard (back) is listed as doubtful for Saturday's game against Minnesota.",
-   "date": "2026-12-12T17:01Z"
+   "date": "2026-12-12T18:33Z"
   },
   {
    "player_name": "Mark Williams",
@@ -564,8 +571,8 @@
    "player_name": "Kawhi Leonard",
    "team": "Toronto Raptors",
    "status": "Out",
-   "detail": "Leonard (knee) was recalled from the G League's Raptors 905 on Thursday, Vivek Jacob of the Raptors' official site reports.",
-   "date": "2026-12-11T04:28Z"
+   "detail": "Leonard (knee) did not practice Saturday, though he participated in individual workouts, Josh Lewenberg of TSN.ca reports.",
+   "date": "2026-12-12T17:10Z"
   },
   {
    "player_name": "Trayce Jackson-Davis",
@@ -603,6 +610,13 @@
    "date": "2026-12-05T21:34Z"
   },
   {
+   "player_name": "Deandre Ayton",
+   "team": "Washington Wizards",
+   "status": "Day-To-Day",
+   "detail": "Ayton (illness) is listed as questionable for Saturday's game versus the Hornets.",
+   "date": "2026-12-12T17:33Z"
+  },
+  {
    "player_name": "Tristan Vukcevic",
    "team": "Washington Wizards",
    "status": "Out",
@@ -631,6 +645,6 @@
    "date": "2026-07-30T20:11Z"
   }
  ],
- "_generated_utc": "2026-12-12T17:18:18Z",
+ "_generated_utc": "2026-12-12T18:56:47Z",
  "source": "espn"
 }
