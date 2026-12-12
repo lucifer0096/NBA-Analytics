@@ -481,7 +481,7 @@
    "team": "Phoenix Suns",
    "status": "Day-To-Day",
    "detail": "Kennard (back) is listed as doubtful for Saturday's game against Minnesota.",
-   "date": "2026-12-12T18:33Z"
+   "date": "2026-12-12T19:01Z"
   },
   {
    "player_name": "Mark Williams",
@@ -624,13 +624,6 @@
    "date": "2026-12-02T20:48Z"
   },
   {
-   "player_name": "Felix Okpara",
-   "team": "Washington Wizards",
-   "status": "Suspension",
-   "detail": "Okpara (illness) is available for Friday's game against Toronto.",
-   "date": "2026-11-29T22:24Z"
-  },
-  {
    "player_name": "Justin Champagnie",
    "team": "Washington Wizards",
    "status": "Out",
@@ -645,6 +638,6 @@
    "date": "2026-07-30T20:11Z"
   }
  ],
- "_generated_utc": "2026-12-12T18:56:47Z",
+ "_generated_utc": "2026-12-12T20:05:15Z",
  "source": "espn"
 }
