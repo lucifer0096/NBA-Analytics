@@ -36,11 +36,39 @@
    "date": "2026-09-21T19:50Z"
   },
   {
-   "player_name": "Grant Nelson",
+   "player_name": "Paul George",
+   "team": "Boston Celtics",
+   "status": "Day-To-Day",
+   "detail": "George (rest) is listed as questionable for Sunday's game against the Nets, Jack Simone of BostonSportsJournal.com reports.",
+   "date": "2026-12-12T21:20Z"
+  },
+  {
+   "player_name": "Neemias Queta",
+   "team": "Boston Celtics",
+   "status": "Day-To-Day",
+   "detail": "Queta (rest) is questionable for Sunday's game in Brooklyn, Jack Simone of BostonSportsJournal.com reports.",
+   "date": "2026-12-12T21:16Z"
+  },
+  {
+   "player_name": "Jordan Poole",
    "team": "Brooklyn Nets",
    "status": "Day-To-Day",
-   "detail": "Nelson won't return to Thursday's game against New Orleans due to a right ankle sprain. He'll finish with two points (1-2 FG, three rebounds, five assists and one block in 16 minutes.",
-   "date": "2026-12-11T02:40Z"
+   "detail": "Poole (trade pending) is considered questionable for Sunday's game against the Celtics, C.J. Holmes of the New York Daily News reports.",
+   "date": "2026-12-12T21:59Z"
+  },
+  {
+   "player_name": "Trey Murphy III",
+   "team": "Brooklyn Nets",
+   "status": "Day-To-Day",
+   "detail": "Murphy (trade pending) is being listed as questionable for Sunday's tilt with the Celtics, C.J. Holmes of the New York Daily News reports.",
+   "date": "2026-12-12T21:53Z"
+  },
+  {
+   "player_name": "Grant Nelson",
+   "team": "Brooklyn Nets",
+   "status": "Out",
+   "detail": "Nelson (ankle) has been ruled out for Sunday's game against Boston, C.J. Holmes of the New York Daily News reports.",
+   "date": "2026-12-12T21:49Z"
   },
   {
    "player_name": "Moritz Wagner",
@@ -148,25 +176,25 @@
    "date": "2026-12-02T22:45Z"
   },
   {
-   "player_name": "Jalen Duren",
-   "team": "Detroit Pistons",
-   "status": "Out",
-   "detail": "Duren (ankle) has been cleared to resume on-court activity and is considered day-to-day, Hunter Patterson of The Athletic reports.",
-   "date": "2026-12-11T20:19Z"
-  },
-  {
    "player_name": "Paul Reed",
    "team": "Detroit Pistons",
-   "status": "Day-To-Day",
-   "detail": "Reed (ankle) has been ruled out for Thursday's game against the 76ers.",
-   "date": "2026-12-11T03:25Z"
+   "status": "Out",
+   "detail": "Reed (ankle) has been ruled out for Sunday's game against the Pacers.",
+   "date": "2026-12-12T21:43Z"
   },
   {
    "player_name": "Javonte Green",
    "team": "Detroit Pistons",
-   "status": "Day-To-Day",
-   "detail": "Green (groin) has been ruled out for Thursday's game against the 76ers.",
-   "date": "2026-12-11T03:25Z"
+   "status": "Out",
+   "detail": "Green (groin) is out for Sunday's game in Indiana.",
+   "date": "2026-12-12T21:42Z"
+  },
+  {
+   "player_name": "Jalen Duren",
+   "team": "Detroit Pistons",
+   "status": "Out",
+   "detail": "Duren (ankle) won't play Sunday against the Pacers.",
+   "date": "2026-12-12T21:40Z"
   },
   {
    "player_name": "Cade Cunningham",
@@ -223,6 +251,13 @@
    "status": "Out",
    "detail": "Porzingis announced on his social media that he's stepping away from basketball.",
    "date": "2026-11-06T21:26Z"
+  },
+  {
+   "player_name": "Tyrese Haliburton",
+   "team": "Indiana Pacers",
+   "status": "Day-To-Day",
+   "detail": "Haliburton is questionable for Sunday's meeting with the Pistons due to tightness in his right calf.",
+   "date": "2026-12-12T22:11Z"
   },
   {
    "player_name": "Quenton Jackson",
@@ -304,9 +339,9 @@
   {
    "player_name": "Gary Trent Jr.",
    "team": "Milwaukee Bucks",
-   "status": "Day-To-Day",
-   "detail": "Trent (adductor) is listed as questionable for Saturday's game at Memphis.",
-   "date": "2026-12-11T21:38Z"
+   "status": "Out",
+   "detail": "Trent (groin) won't play Saturday against the Grizzlies.",
+   "date": "2026-12-12T21:18Z"
   },
   {
    "player_name": "Kyle Kuzma",
@@ -495,7 +530,7 @@
    "team": "Phoenix Suns",
    "status": "Day-To-Day",
    "detail": "Kennard (back) is listed as doubtful for Saturday's game against Minnesota.",
-   "date": "2026-12-12T20:39Z"
+   "date": "2026-12-12T22:15Z"
   },
   {
    "player_name": "Mark Williams",
@@ -582,6 +617,13 @@
    "date": "2026-12-03T23:20Z"
   },
   {
+   "player_name": "Collin Murray-Boyles",
+   "team": "Toronto Raptors",
+   "status": "Day-To-Day",
+   "detail": "Murray-Boyles is questionable for Sunday's game against the Thunder due to a shin contusion, Josh Lewenberg of TSN.ca reports.",
+   "date": "2026-12-12T22:18Z"
+  },
+  {
    "player_name": "Kawhi Leonard",
    "team": "Toronto Raptors",
    "status": "Out",
@@ -652,6 +694,6 @@
    "date": "2026-07-30T20:11Z"
   }
  ],
- "_generated_utc": "2026-12-12T21:04:02Z",
+ "_generated_utc": "2026-12-12T22:42:08Z",
  "source": "espn"
 }
