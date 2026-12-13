@@ -232,18 +232,18 @@
    "date": "2026-11-06T21:26Z"
   },
   {
+   "player_name": "Tyrese Haliburton",
+   "team": "Indiana Pacers",
+   "status": "Out",
+   "detail": "Haliburton (calf) has been ruled out for Sunday's game against the Pistons, Tony East of Forbes.com reports.",
+   "date": "2026-12-13T20:27Z"
+  },
+  {
    "player_name": "Johnny Furphy",
    "team": "Indiana Pacers",
    "status": "Out",
    "detail": "Furphy (knee) is out for Sunday's game against the Pistons.",
    "date": "2026-12-13T16:16Z"
-  },
-  {
-   "player_name": "Tyrese Haliburton",
-   "team": "Indiana Pacers",
-   "status": "Day-To-Day",
-   "detail": "Haliburton is questionable for Sunday's meeting with the Pistons due to tightness in his right calf.",
-   "date": "2026-12-12T22:11Z"
   },
   {
    "player_name": "Quenton Jackson",
@@ -389,8 +389,8 @@
    "player_name": "Karlo Matkovic",
    "team": "New Orleans Pelicans",
    "status": "Out",
-   "detail": "Matkovic (Achilles) is listed as questionable for Sunday's game against the Kings.",
-   "date": "2026-12-13T00:37Z"
+   "detail": "Matkovic (Achilles) is listed as probable for Sunday's game against Sacramento.",
+   "date": "2026-12-13T20:22Z"
   },
   {
    "player_name": "Bennedict Mathurin",
@@ -451,16 +451,9 @@
   {
    "player_name": "Franz Wagner",
    "team": "Orlando Magic",
-   "status": "Day-To-Day",
-   "detail": "Wagner won't return to Saturday's game against the 76ers due to a left ankle sprain. He will be re-evaluated when the team returns to Orlando.",
-   "date": "2026-12-13T15:52Z"
-  },
-  {
-   "player_name": "Alex Morales",
-   "team": "Orlando Magic",
    "status": "Out",
-   "detail": "Morales (thumb) is out for Saturday's game against the 76ers.",
-   "date": "2026-12-12T23:04Z"
+   "detail": "Wagner (ankle) will be re-evaluated in seven to 10 days after an MRI revealed no major injury, Shams Charania of ESPN reports.",
+   "date": "2026-12-13T21:38Z"
   },
   {
    "player_name": "Izaiyah Nelson",
@@ -516,7 +509,7 @@
    "team": "Phoenix Suns",
    "status": "Out",
    "detail": "Kennard (back) won't play in Saturday's game against Minnesota.",
-   "date": "2026-12-13T20:00Z"
+   "date": "2026-12-13T22:01Z"
   },
   {
    "player_name": "Mark Williams",
@@ -556,9 +549,9 @@
   {
    "player_name": "Keegan Murray",
    "team": "Sacramento Kings",
-   "status": "Day-To-Day",
-   "detail": "Murray (ankle) is listed as questionable for Sunday's game against the Pelicans.",
-   "date": "2026-12-13T01:11Z"
+   "status": "Out",
+   "detail": "Murray (ankle) is listed as out for Sunday's game versus New Orleans.",
+   "date": "2026-12-13T21:29Z"
   },
   {
    "player_name": "Ben Simmons",
@@ -645,6 +638,13 @@
    "date": "2026-12-05T21:34Z"
   },
   {
+   "player_name": "Kyshawn George",
+   "team": "Washington Wizards",
+   "status": "Day-To-Day",
+   "detail": "George (wrist) is listed as questionable for Monday's game against the Celtics.",
+   "date": "2026-12-13T21:58Z"
+  },
+  {
    "player_name": "Tristan Vukcevic",
    "team": "Washington Wizards",
    "status": "Out",
@@ -666,6 +666,6 @@
    "date": "2026-07-30T20:11Z"
   }
  ],
- "_generated_utc": "2026-12-13T20:23:20Z",
+ "_generated_utc": "2026-12-13T22:11:51Z",
  "source": "espn"
 }
