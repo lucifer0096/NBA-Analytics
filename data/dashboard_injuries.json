@@ -94,9 +94,9 @@
   {
    "player_name": "Leonard Miller",
    "team": "Chicago Bulls",
-   "status": "Day-To-Day",
-   "detail": "Miller is questionable for Sunday's game against the Rockets due to illness.",
-   "date": "2026-12-12T20:40Z"
+   "status": "Out",
+   "detail": "Miller (illness) is listed as out for Sunday's game versus Houston.",
+   "date": "2026-12-13T18:07Z"
   },
   {
    "player_name": "Norman Powell",
@@ -509,7 +509,7 @@
    "team": "Phoenix Suns",
    "status": "Out",
    "detail": "Kennard (back) won't play in Saturday's game against Minnesota.",
-   "date": "2026-12-13T16:22Z"
+   "date": "2026-12-13T18:04Z"
   },
   {
    "player_name": "Mark Williams",
@@ -659,6 +659,6 @@
    "date": "2026-07-30T20:11Z"
   }
  ],
- "_generated_utc": "2026-12-13T16:37:45Z",
+ "_generated_utc": "2026-12-13T18:28:21Z",
  "source": "espn"
 }
