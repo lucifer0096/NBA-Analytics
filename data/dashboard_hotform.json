@@ -182,9 +182,9 @@
    "team_abbrev": "MIA",
    "gp": 24,
    "window": 10,
-   "window_gmsc": 20.05,
-   "season_gmsc": 19.43,
-   "delta": 0.62
+   "window_gmsc": 19.98,
+   "season_gmsc": 19.4,
+   "delta": 0.58
   },
   {
    "player_id": 4396993,
@@ -257,6 +257,6 @@
    "delta": 3.74
   }
  ],
- "_generated_utc": "2026-12-13T15:02:13Z",
+ "_generated_utc": "2026-12-13T16:37:52Z",
  "source": "local"
 }

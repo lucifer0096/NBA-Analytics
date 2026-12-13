@@ -3,9 +3,9 @@
   {
    "player_name": "Jalen Johnson",
    "team": "Atlanta Hawks",
-   "status": "Out",
+   "status": "Day-To-Day",
    "detail": "Johnson (ankle) will not return to Saturday's game against the Trail Blazers.",
-   "date": "2026-12-13T04:08Z"
+   "date": "2026-12-13T15:52Z"
   },
   {
    "player_name": "Mouhamed Gueye",
@@ -41,6 +41,13 @@
    "status": "Out",
    "detail": "Veesaar was diagnosed with a torn right ACL and is expected to miss the 2026-27 season, the Hawks announced Monday.",
    "date": "2026-09-21T19:50Z"
+  },
+  {
+   "player_name": "Payton Pritchard",
+   "team": "Boston Celtics",
+   "status": "Out",
+   "detail": "Pritchard (personal) is listed as out for Sunday's game versus Brooklyn.",
+   "date": "2026-12-13T15:25Z"
   },
   {
    "player_name": "Paul George",
@@ -118,6 +125,13 @@
    "status": "Out",
    "detail": "Tomlin was recently re-evaluated, with imaging revealing no significant improvement in the back injury.",
    "date": "2026-11-30T18:16Z"
+  },
+  {
+   "player_name": "Jett Howard",
+   "team": "Dallas Mavericks",
+   "status": "Day-To-Day",
+   "detail": "Howard (calf) is available for Saturday's game against the Spurs.",
+   "date": "2026-12-13T16:32Z"
   },
   {
    "player_name": "Kyrie Irving",
@@ -216,6 +230,13 @@
    "status": "Out",
    "detail": "Porzingis announced on his social media that he's stepping away from basketball.",
    "date": "2026-11-06T21:26Z"
+  },
+  {
+   "player_name": "Johnny Furphy",
+   "team": "Indiana Pacers",
+   "status": "Out",
+   "detail": "Furphy (knee) is out for Sunday's game against the Pistons.",
+   "date": "2026-12-13T16:16Z"
   },
   {
    "player_name": "Tyrese Haliburton",
@@ -423,9 +444,9 @@
   {
    "player_name": "Franz Wagner",
    "team": "Orlando Magic",
-   "status": "Out",
+   "status": "Day-To-Day",
    "detail": "Wagner won't return to Saturday's game against the 76ers due to a left ankle sprain. He will be re-evaluated when the team returns to Orlando.",
-   "date": "2026-12-13T02:33Z"
+   "date": "2026-12-13T15:52Z"
   },
   {
    "player_name": "Alex Morales",
@@ -488,7 +509,7 @@
    "team": "Phoenix Suns",
    "status": "Out",
    "detail": "Kennard (back) won't play in Saturday's game against Minnesota.",
-   "date": "2026-12-13T14:17Z"
+   "date": "2026-12-13T16:22Z"
   },
   {
    "player_name": "Mark Williams",
@@ -638,6 +659,6 @@
    "date": "2026-07-30T20:11Z"
   }
  ],
- "_generated_utc": "2026-12-13T15:01:54Z",
+ "_generated_utc": "2026-12-13T16:37:45Z",
  "source": "espn"
 }
