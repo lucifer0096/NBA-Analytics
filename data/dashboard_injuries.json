@@ -43,25 +43,25 @@
    "date": "2026-09-21T19:50Z"
   },
   {
+   "player_name": "Neemias Queta",
+   "team": "Boston Celtics",
+   "status": "Out",
+   "detail": "Queta (rest) is listed as out for Sunday's game versus the Nets.",
+   "date": "2026-12-13T18:58Z"
+  },
+  {
+   "player_name": "Paul George",
+   "team": "Boston Celtics",
+   "status": "Out",
+   "detail": "George (rest) is listed as out for Sunday's game versus the Nets.",
+   "date": "2026-12-13T18:54Z"
+  },
+  {
    "player_name": "Payton Pritchard",
    "team": "Boston Celtics",
    "status": "Out",
    "detail": "Pritchard (personal) is listed as out for Sunday's game versus Brooklyn.",
    "date": "2026-12-13T15:25Z"
-  },
-  {
-   "player_name": "Paul George",
-   "team": "Boston Celtics",
-   "status": "Day-To-Day",
-   "detail": "George (rest) is listed as questionable for Sunday's game against the Nets, Jack Simone of BostonSportsJournal.com reports.",
-   "date": "2026-12-12T21:20Z"
-  },
-  {
-   "player_name": "Neemias Queta",
-   "team": "Boston Celtics",
-   "status": "Day-To-Day",
-   "detail": "Queta (rest) is questionable for Sunday's game in Brooklyn, Jack Simone of BostonSportsJournal.com reports.",
-   "date": "2026-12-12T21:16Z"
   },
   {
    "player_name": "Grant Nelson",
@@ -509,7 +509,7 @@
    "team": "Phoenix Suns",
    "status": "Out",
    "detail": "Kennard (back) won't play in Saturday's game against Minnesota.",
-   "date": "2026-12-13T18:04Z"
+   "date": "2026-12-13T19:23Z"
   },
   {
    "player_name": "Mark Williams",
@@ -605,9 +605,9 @@
   {
    "player_name": "Collin Murray-Boyles",
    "team": "Toronto Raptors",
-   "status": "Day-To-Day",
-   "detail": "Murray-Boyles is questionable for Sunday's game against the Thunder due to a shin contusion, Josh Lewenberg of TSN.ca reports.",
-   "date": "2026-12-12T22:18Z"
+   "status": "Out",
+   "detail": "Murray-Boyles (leg) won't play in Sunday's game against Oklahoma City, Clemente Almanza of USA Today reports.",
+   "date": "2026-12-13T19:13Z"
   },
   {
    "player_name": "Kawhi Leonard",
@@ -659,6 +659,6 @@
    "date": "2026-07-30T20:11Z"
   }
  ],
- "_generated_utc": "2026-12-13T18:28:21Z",
+ "_generated_utc": "2026-12-13T19:30:20Z",
  "source": "espn"
 }
