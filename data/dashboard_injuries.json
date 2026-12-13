@@ -488,7 +488,7 @@
    "team": "Phoenix Suns",
    "status": "Out",
    "detail": "Kennard (back) won't play in Saturday's game against Minnesota.",
-   "date": "2026-12-13T04:05Z"
+   "date": "2026-12-13T14:17Z"
   },
   {
    "player_name": "Mark Williams",
@@ -638,6 +638,6 @@
    "date": "2026-07-30T20:11Z"
   }
  ],
- "_generated_utc": "2026-12-13T04:28:05Z",
+ "_generated_utc": "2026-12-13T15:01:54Z",
  "source": "espn"
 }

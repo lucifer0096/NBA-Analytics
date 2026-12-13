@@ -9816,7 +9816,7 @@
       "player_id": 3112335,
       "player_name": "Nikola Jokic",
       "rank": 5,
-      "score": 19.21
+      "score": 19.24
      },
      {
       "player_id": 3975,
@@ -9843,8 +9843,8 @@
       "score": 18.17
      },
      {
-      "player_id": 4065648,
-      "player_name": "Jayson Tatum",
+      "player_id": 3936299,
+      "player_name": "Jamal Murray",
       "rank": 10,
       "score": 17.98
      }
@@ -9860,7 +9860,7 @@
       "player_id": 4869342,
       "player_name": "Dyson Daniels",
       "rank": 2,
-      "score": 2.63
+      "score": 2.69
      },
      {
       "player_id": 4684742,
@@ -9893,22 +9893,22 @@
       "score": 2.38
      },
      {
-      "player_id": 5105565,
-      "player_name": "Donovan Clingan",
-      "rank": 8,
-      "score": 2.38
-     },
-     {
       "player_id": 3934719,
       "player_name": "OG Anunoby",
-      "rank": 9,
+      "rank": 8,
       "score": 2.31
+     },
+     {
+      "player_id": 5105565,
+      "player_name": "Donovan Clingan",
+      "rank": 9,
+      "score": 2.29
      },
      {
       "player_id": 4431671,
       "player_name": "Jaden McDaniels",
       "rank": 10,
-      "score": 2.29
+      "score": 2.2
      }
     ],
     "sixth_man": [
@@ -9946,7 +9946,7 @@
       "player_id": 4397183,
       "player_name": "Aaron Wiggins",
       "rank": 6,
-      "score": 16.08
+      "score": 16.0
      },
      {
       "player_id": 4702382,
@@ -9961,16 +9961,16 @@
       "score": 15.9
      },
      {
-      "player_id": 4869780,
-      "player_name": "Derik Queen",
+      "player_id": 4592492,
+      "player_name": "Bones Hyland",
       "rank": 9,
       "score": 14.82
      },
      {
-      "player_id": 4395626,
-      "player_name": "Tre Jones",
+      "player_id": 4869780,
+      "player_name": "Derik Queen",
       "rank": 10,
-      "score": 14.7
+      "score": 14.82
      }
     ],
     "mip": [
@@ -9990,7 +9990,7 @@
       "player_id": 4592492,
       "player_name": "Bones Hyland",
       "rank": 3,
-      "score": 5.87
+      "score": 6.1
      },
      {
       "player_id": 3448,
@@ -10020,7 +10020,7 @@
       "player_id": 4280151,
       "player_name": "Corey Kispert",
       "rank": 8,
-      "score": 4.46
+      "score": 4.21
      },
      {
       "player_id": 4871144,
@@ -10064,7 +10064,7 @@
       "player_id": 5041955,
       "player_name": "Darryn Peterson",
       "rank": 5,
-      "score": 12.68
+      "score": 12.32
      },
      {
       "player_id": 5174983,

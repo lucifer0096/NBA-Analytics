@@ -155,15 +155,15 @@
    "team_id": 1,
    "team": "Atlanta Hawks",
    "conference": "Eastern Conference",
-   "avg_points_against": 111.6,
-   "avg_points_for": 114.2,
-   "differential": 2.6,
-   "games_behind": "2.5",
+   "avg_points_against": 111.7,
+   "avg_points_for": 114.5,
+   "differential": 2.8,
+   "games_behind": "2",
    "losses": 9,
    "playoff_seed": 5,
-   "streak": "L1",
-   "win_percent": ".609",
-   "wins": 14,
+   "streak": "W1",
+   "win_percent": ".625",
+   "wins": 15,
    "last_ten": "7-3"
   },
   {
@@ -257,6 +257,21 @@
    "last_ten": "1-9"
   },
   {
+   "team_id": 26,
+   "team": "Utah Jazz",
+   "conference": "Western Conference",
+   "avg_points_against": 115.8,
+   "avg_points_for": 110.4,
+   "differential": -5.4,
+   "games_behind": "13.5",
+   "losses": 19,
+   "playoff_seed": 13,
+   "streak": "L1",
+   "win_percent": ".269",
+   "wins": 7,
+   "last_ten": "4-6"
+  },
+  {
    "team_id": 3,
    "team": "New Orleans Pelicans",
    "conference": "Western Conference",
@@ -272,34 +287,19 @@
    "last_ten": "2-8"
   },
   {
-   "team_id": 26,
-   "team": "Utah Jazz",
-   "conference": "Western Conference",
-   "avg_points_against": 114.9,
-   "avg_points_for": 109.9,
-   "differential": -5.0,
-   "games_behind": "13",
-   "losses": 18,
-   "playoff_seed": 13,
-   "streak": "W2",
-   "win_percent": ".280",
-   "wins": 7,
-   "last_ten": "5-5"
-  },
-  {
    "team_id": 21,
    "team": "Phoenix Suns",
    "conference": "Western Conference",
-   "avg_points_against": 114.3,
-   "avg_points_for": 111.9,
-   "differential": -2.4,
-   "games_behind": "9",
-   "losses": 13,
+   "avg_points_against": 115.0,
+   "avg_points_for": 112.2,
+   "differential": -2.8,
+   "games_behind": "9.5",
+   "losses": 14,
    "playoff_seed": 11,
-   "streak": "L2",
-   "win_percent": ".435",
+   "streak": "L3",
+   "win_percent": ".417",
    "wins": 10,
-   "last_ten": "4-6"
+   "last_ten": "3-7"
   },
   {
    "team_id": 25,
@@ -317,21 +317,6 @@
    "last_ten": "3-7"
   },
   {
-   "team_id": 7,
-   "team": "Denver Nuggets",
-   "conference": "Western Conference",
-   "avg_points_against": 115.8,
-   "avg_points_for": 114.3,
-   "differential": -1.5,
-   "games_behind": "6.5",
-   "losses": 10,
-   "playoff_seed": 9,
-   "streak": "L1",
-   "win_percent": ".545",
-   "wins": 12,
-   "last_ten": "5-5"
-  },
-  {
    "team_id": 6,
    "team": "Dallas Mavericks",
    "conference": "Western Conference",
@@ -345,6 +330,21 @@
    "win_percent": ".565",
    "wins": 13,
    "last_ten": "6-4"
+  },
+  {
+   "team_id": 7,
+   "team": "Denver Nuggets",
+   "conference": "Western Conference",
+   "avg_points_against": 116.1,
+   "avg_points_for": 115.3,
+   "differential": -0.8,
+   "games_behind": "6",
+   "losses": 10,
+   "playoff_seed": 9,
+   "streak": "W1",
+   "win_percent": ".565",
+   "wins": 13,
+   "last_ten": "5-5"
   },
   {
    "team_id": 9,
@@ -365,16 +365,16 @@
    "team_id": 22,
    "team": "Portland Trail Blazers",
    "conference": "Western Conference",
-   "avg_points_against": 110.1,
+   "avg_points_against": 110.6,
    "avg_points_for": 114.0,
-   "differential": 3.9,
-   "games_behind": "4.5",
-   "losses": 9,
+   "differential": 3.4,
+   "games_behind": "5",
+   "losses": 10,
    "playoff_seed": 6,
-   "streak": "L2",
-   "win_percent": ".625",
+   "streak": "L3",
+   "win_percent": ".600",
    "wins": 15,
-   "last_ten": "6-4"
+   "last_ten": "5-5"
   },
   {
    "team_id": 29,
@@ -392,21 +392,6 @@
    "last_ten": "5-5"
   },
   {
-   "team_id": 16,
-   "team": "Minnesota Timberwolves",
-   "conference": "Western Conference",
-   "avg_points_against": 106.4,
-   "avg_points_for": 115.2,
-   "differential": 8.8,
-   "games_behind": "2",
-   "losses": 7,
-   "playoff_seed": 4,
-   "streak": "L1",
-   "win_percent": ".720",
-   "wins": 18,
-   "last_ten": "7-3"
-  },
-  {
    "team_id": 13,
    "team": "Los Angeles Lakers",
    "conference": "Western Conference",
@@ -420,6 +405,21 @@
    "win_percent": ".750",
    "wins": 18,
    "last_ten": "6-4"
+  },
+  {
+   "team_id": 16,
+   "team": "Minnesota Timberwolves",
+   "conference": "Western Conference",
+   "avg_points_against": 106.9,
+   "avg_points_for": 115.8,
+   "differential": 8.9,
+   "games_behind": "1.5",
+   "losses": 7,
+   "playoff_seed": 4,
+   "streak": "W1",
+   "win_percent": ".731",
+   "wins": 19,
+   "last_ten": "8-2"
   },
   {
    "team_id": 10,
@@ -452,6 +452,6 @@
    "last_ten": "8-2"
   }
  ],
- "_generated_utc": "2026-12-13T04:28:05Z",
+ "_generated_utc": "2026-12-13T15:01:54Z",
  "source": "espn"
 }

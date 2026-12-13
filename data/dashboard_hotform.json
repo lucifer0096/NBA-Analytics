@@ -77,16 +77,6 @@
    "delta": 1.53
   },
   {
-   "player_id": 3112335,
-   "player_name": "Nikola Jokic",
-   "team_abbrev": "DEN",
-   "gp": 22,
-   "window": 10,
-   "window_gmsc": 23.03,
-   "season_gmsc": 23.49,
-   "delta": -0.46
-  },
-  {
    "player_id": 3945274,
    "player_name": "Luka Doncic",
    "team_abbrev": "LAL",
@@ -95,6 +85,16 @@
    "window_gmsc": 22.83,
    "season_gmsc": 27.18,
    "delta": -4.35
+  },
+  {
+   "player_id": 3112335,
+   "player_name": "Nikola Jokic",
+   "team_abbrev": "DEN",
+   "gp": 23,
+   "window": 10,
+   "window_gmsc": 22.79,
+   "season_gmsc": 23.3,
+   "delta": -0.51
   },
   {
    "player_id": 4395628,
@@ -115,6 +115,16 @@
    "window_gmsc": 21.87,
    "season_gmsc": 22.6,
    "delta": -0.73
+  },
+  {
+   "player_id": 3936299,
+   "player_name": "Jamal Murray",
+   "team_abbrev": "DEN",
+   "gp": 22,
+   "window": 10,
+   "window_gmsc": 21.27,
+   "season_gmsc": 21.77,
+   "delta": -0.5
   },
   {
    "player_id": 3136195,
@@ -147,6 +157,16 @@
    "delta": 1.12
   },
   {
+   "player_id": 4683021,
+   "player_name": "Deni Avdija",
+   "team_abbrev": "POR",
+   "gp": 23,
+   "window": 10,
+   "window_gmsc": 20.89,
+   "season_gmsc": 20.81,
+   "delta": 0.08
+  },
+  {
    "player_id": 3908809,
    "player_name": "Donovan Mitchell",
    "team_abbrev": "CLE",
@@ -155,26 +175,6 @@
    "window_gmsc": 20.67,
    "season_gmsc": 19.63,
    "delta": 1.04
-  },
-  {
-   "player_id": 3936299,
-   "player_name": "Jamal Murray",
-   "team_abbrev": "DEN",
-   "gp": 21,
-   "window": 10,
-   "window_gmsc": 20.3,
-   "season_gmsc": 21.4,
-   "delta": -1.1
-  },
-  {
-   "player_id": 4683021,
-   "player_name": "Deni Avdija",
-   "team_abbrev": "POR",
-   "gp": 22,
-   "window": 10,
-   "window_gmsc": 20.12,
-   "season_gmsc": 20.5,
-   "delta": -0.38
   },
   {
    "player_id": 4066261,
@@ -257,6 +257,6 @@
    "delta": 3.74
   }
  ],
- "_generated_utc": "2026-12-13T04:28:11Z",
+ "_generated_utc": "2026-12-13T15:02:13Z",
  "source": "local"
 }
