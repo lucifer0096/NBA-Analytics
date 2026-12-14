@@ -505,6 +505,12 @@
    "team_id": 4
   },
   {
+   "player_id": 4397689,
+   "player_name": "Drew Peterson",
+   "position": "F",
+   "team_id": 4
+  },
+  {
    "player_id": 2595516,
    "player_name": "Norman Powell",
    "position": "G",
@@ -3193,6 +3199,6 @@
    "team_id": 27
   }
  ],
- "_generated_utc": "2026-12-11T05:54:23Z",
+ "_generated_utc": "2026-12-14T03:48:03Z",
  "source": "local"
 }
