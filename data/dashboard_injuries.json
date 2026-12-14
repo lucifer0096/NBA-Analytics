@@ -43,32 +43,32 @@
    "date": "2026-09-21T19:50Z"
   },
   {
-   "player_name": "Neemias Queta",
+   "player_name": "Mitchell Robinson",
    "team": "Boston Celtics",
-   "status": "Day-To-Day",
-   "detail": "Queta (rest) is listed as out for Sunday's game versus the Nets.",
-   "date": "2026-12-14T15:08Z"
+   "status": "Out",
+   "detail": "Robinson (rest) has been ruled out for Monday's game against the Wizards, per Jack Simone of CelticsBlog reports.",
+   "date": "2026-12-14T17:43Z"
   },
   {
    "player_name": "Payton Pritchard",
    "team": "Boston Celtics",
-   "status": "Day-To-Day",
-   "detail": "Pritchard (personal) is listed as out for Sunday's game versus Brooklyn.",
-   "date": "2026-12-14T15:07Z"
+   "status": "Out",
+   "detail": "Pritchard (personal) has been ruled out for Monday's game against the Wizards, Jack Simone of CelticsBlog reports.",
+   "date": "2026-12-14T17:38Z"
   },
   {
-   "player_name": "Paul George",
+   "player_name": "Jayson Tatum",
    "team": "Boston Celtics",
-   "status": "Day-To-Day",
-   "detail": "George (rest) is listed as out for Sunday's game versus the Nets.",
-   "date": "2026-12-14T15:07Z"
+   "status": "Out",
+   "detail": "Tatum (rest) has been ruled out for Monday's game against the Wizards, Jack Simone of BostonSportsJournal.com reports.",
+   "date": "2026-12-14T17:34Z"
   },
   {
    "player_name": "Grant Nelson",
    "team": "Brooklyn Nets",
-   "status": "Out",
+   "status": "Day-To-Day",
    "detail": "Nelson (ankle) has been ruled out for Sunday's game against Boston, C.J. Holmes of the New York Daily News reports.",
-   "date": "2026-12-14T15:08Z"
+   "date": "2026-12-14T16:26Z"
   },
   {
    "player_name": "Moritz Wagner",
@@ -95,15 +95,8 @@
    "player_name": "Leonard Miller",
    "team": "Chicago Bulls",
    "status": "Day-To-Day",
-   "detail": "Miller (illness) is listed as out for Sunday's game versus Houston.",
-   "date": "2026-12-14T15:14Z"
-  },
-  {
-   "player_name": "Norman Powell",
-   "team": "Chicago Bulls",
-   "status": "Day-To-Day",
-   "detail": "Powell (hamstring management) is out for Sunday's game against the Rockets.",
-   "date": "2026-12-14T15:13Z"
+   "detail": "Miller (illness) is doubtful for Monday's game against the Heat.",
+   "date": "2026-12-14T16:57Z"
   },
   {
    "player_name": "Caleb Wilson",
@@ -323,20 +316,6 @@
    "date": "2026-11-07T17:24Z"
   },
   {
-   "player_name": "Pelle Larsson",
-   "team": "Miami Heat",
-   "status": "Day-To-Day",
-   "detail": "Larsson (ankle) is questionable for Monday's game against the Bulls.",
-   "date": "2026-12-13T22:14Z"
-  },
-  {
-   "player_name": "Kasparas Jakucionis",
-   "team": "Milwaukee Bucks",
-   "status": "Out",
-   "detail": "Jakucionis was assigned to the G League's Wisconsin Herd on Friday.",
-   "date": "2026-12-14T14:59Z"
-  },
-  {
    "player_name": "Gary Trent Jr.",
    "team": "Milwaukee Bucks",
    "status": "Day-To-Day",
@@ -412,6 +391,13 @@
    "status": "Out",
    "detail": "Matkovic (Achilles) has been ruled out for Sunday's game against the Kings.",
    "date": "2026-12-14T01:07Z"
+  },
+  {
+   "player_name": "Andre Drummond",
+   "team": "New York Knicks",
+   "status": "Day-To-Day",
+   "detail": "Drummond (illness) has been downgraded to questionable for Monday's game against the Rockets.",
+   "date": "2026-12-14T16:32Z"
   },
   {
    "player_name": "Jalen Brunson",
@@ -505,6 +491,13 @@
    "date": "2026-12-04T17:10Z"
   },
   {
+   "player_name": "Joel Embiid",
+   "team": "Philadelphia 76ers",
+   "status": "Day-To-Day",
+   "detail": "Embiid (hip) has been downgraded to probable for Monday's game against the Magic, Austin Krell of Vertical 76 reports.",
+   "date": "2026-12-14T17:18Z"
+  },
+  {
    "player_name": "Dominick Barlow",
    "team": "Philadelphia 76ers",
    "status": "Day-To-Day",
@@ -537,7 +530,7 @@
    "team": "Phoenix Suns",
    "status": "Out",
    "detail": "Kennard (back) has been ruled out for Monday's game against the Hawks, Duane Rankin of The Arizona Republic reports.",
-   "date": "2026-12-14T16:08Z"
+   "date": "2026-12-14T17:42Z"
   },
   {
    "player_name": "Khaman Maluach",
@@ -596,17 +589,17 @@
    "date": "2026-10-21T04:22Z"
   },
   {
+   "player_name": "De'Aaron Fox",
+   "team": "San Antonio Spurs",
+   "status": "Out",
+   "detail": "Fox is expected to miss several weeks due to a right hamstring strain, Shams Charania of ESPN reports.",
+   "date": "2026-12-14T17:28Z"
+  },
+  {
    "player_name": "Dylan Harper",
    "team": "San Antonio Spurs",
    "status": "Day-To-Day",
    "detail": "Harper (ankle) has been ruled out for Sunday's game against the Clippers, Ohm Youngmisuk of ESPN.com reports.",
-   "date": "2026-12-14T15:17Z"
-  },
-  {
-   "player_name": "De'Aaron Fox",
-   "team": "San Antonio Spurs",
-   "status": "Day-To-Day",
-   "detail": "Fox (hamstring) is out for Sunday's game against the Clippers, Paul Garcia of ProjectSpurs.com reports.",
    "date": "2026-12-14T15:17Z"
   },
   {
@@ -622,6 +615,13 @@
    "status": "Out",
    "detail": "Quaintance (knee) has been ruled out for Friday's game against the Mavericks.",
    "date": "2026-12-03T23:20Z"
+  },
+  {
+   "player_name": "RJ Barrett",
+   "team": "Toronto Raptors",
+   "status": "Out",
+   "detail": "Barrett (hamstring injury management) has been ruled out for Monday's game against the Hornets, Josh Lewenberg of TSN.ca reports.",
+   "date": "2026-12-14T17:51Z"
   },
   {
    "player_name": "Collin Murray-Boyles",
@@ -680,6 +680,6 @@
    "date": "2026-07-30T20:11Z"
   }
  ],
- "_generated_utc": "2026-12-14T16:22:34Z",
+ "_generated_utc": "2026-12-14T17:58:24Z",
  "source": "espn"
 }

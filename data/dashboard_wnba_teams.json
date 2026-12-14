@@ -33,6 +33,14 @@
    "slug": "golden-state-valkyries"
   },
   {
+   "team_id": 4,
+   "abbrev": "HOU",
+   "display_name": "Houston Comets",
+   "location": "Houston",
+   "name": "Comets",
+   "slug": "houston-comets"
+  },
+  {
    "team_id": 5,
    "abbrev": "IND",
    "display_name": "Indiana Fever",
@@ -113,6 +121,6 @@
    "slug": "washington-mystics"
   }
  ],
- "_generated_utc": "2026-11-10T19:49:26Z",
+ "_generated_utc": "2026-12-14T18:01:37Z",
  "source": "espn"
 }
