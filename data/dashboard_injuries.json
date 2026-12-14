@@ -94,9 +94,9 @@
   {
    "player_name": "Leonard Miller",
    "team": "Chicago Bulls",
-   "status": "Day-To-Day",
-   "detail": "Miller (illness) is doubtful for Monday's game against the Heat.",
-   "date": "2026-12-14T16:57Z"
+   "status": "Out",
+   "detail": "Miller (illness) has been ruled out for Monday's game against the Heat.",
+   "date": "2026-12-14T21:58Z"
   },
   {
    "player_name": "Caleb Wilson",
@@ -109,22 +109,15 @@
    "player_name": "Nae'Qwan Tomlin",
    "team": "Cleveland Cavaliers",
    "status": "Out",
-   "detail": "Tomlin was recently re-evaluated, with imaging revealing no significant improvement in the back injury.",
-   "date": "2026-11-30T18:16Z"
+   "detail": "Tomlin (back) has been ruled out for Tuesday's game against the Spurs.",
+   "date": "2026-12-14T22:05Z"
   },
   {
    "player_name": "Kyrie Irving",
    "team": "Dallas Mavericks",
-   "status": "Day-To-Day",
-   "detail": "Irving (thumb) is doubtful for Monday's game against the Bucks.",
-   "date": "2026-12-13T23:28Z"
-  },
-  {
-   "player_name": "Moussa Cisse",
-   "team": "Dallas Mavericks",
-   "status": "Day-To-Day",
-   "detail": "Cisse (shoulder) is questionable to play in Monday's game against the Bucks.",
-   "date": "2026-12-13T23:25Z"
+   "status": "Out",
+   "detail": "Irving (thumb) has been ruled out for Monday's game against Milwaukee.",
+   "date": "2026-12-14T23:04Z"
   },
   {
    "player_name": "Sergio de Larrea",
@@ -162,6 +155,13 @@
    "date": "2026-12-02T22:45Z"
   },
   {
+   "player_name": "Jalen Duren",
+   "team": "Detroit Pistons",
+   "status": "Out",
+   "detail": "Duren (hamstring/ankle) is listed as out for Monday's game versus Brooklyn.",
+   "date": "2026-12-14T22:39Z"
+  },
+  {
    "player_name": "Javonte Green",
    "team": "Detroit Pistons",
    "status": "Out",
@@ -174,13 +174,6 @@
    "status": "Out",
    "detail": "Reed (ankle) has been ruled out for Monday's game against the Nets.",
    "date": "2026-12-14T18:23Z"
-  },
-  {
-   "player_name": "Jalen Duren",
-   "team": "Detroit Pistons",
-   "status": "Out",
-   "detail": "Duren (hamstring, ankle) is doubtful for Monday's game against the Nets.",
-   "date": "2026-12-14T18:20Z"
   },
   {
    "player_name": "Cade Cunningham",
@@ -544,7 +537,7 @@
    "team": "Phoenix Suns",
    "status": "Out",
    "detail": "Kennard (back) has been ruled out for Monday's game against the Hawks, Duane Rankin of The Arizona Republic reports.",
-   "date": "2026-12-14T21:04Z"
+   "date": "2026-12-14T23:03Z"
   },
   {
    "player_name": "Khaman Maluach",
@@ -603,18 +596,32 @@
    "date": "2026-10-21T04:22Z"
   },
   {
+   "player_name": "Dylan Harper",
+   "team": "San Antonio Spurs",
+   "status": "Day-To-Day",
+   "detail": "Harper (ankle) is questionable for Tuesday's game versus Cleveland, Jared Weiss of The Athletic reports.",
+   "date": "2026-12-14T22:32Z"
+  },
+  {
+   "player_name": "Luke Kornet",
+   "team": "San Antonio Spurs",
+   "status": "Out",
+   "detail": "Kornet (personal) has been ruled out for Tuesday's game against the Cavaliers, Matt Guzman of SI.com reports.",
+   "date": "2026-12-14T22:28Z"
+  },
+  {
+   "player_name": "Jayden Quaintance",
+   "team": "San Antonio Spurs",
+   "status": "Out",
+   "detail": "Quaintance (knee) has been ruled out for Tuesday's game against the Cavaliers, Matt Guzman of SI.com reports.",
+   "date": "2026-12-14T22:27Z"
+  },
+  {
    "player_name": "De'Aaron Fox",
    "team": "San Antonio Spurs",
    "status": "Out",
    "detail": "Fox is expected to miss several weeks due to a right hamstring strain, Shams Charania of ESPN reports.",
    "date": "2026-12-14T17:28Z"
-  },
-  {
-   "player_name": "Dylan Harper",
-   "team": "San Antonio Spurs",
-   "status": "Day-To-Day",
-   "detail": "Harper (ankle) has been ruled out for Sunday's game against the Clippers, Ohm Youngmisuk of ESPN.com reports.",
-   "date": "2026-12-14T15:17Z"
   },
   {
    "player_name": "Keldon Johnson",
@@ -624,18 +631,11 @@
    "date": "2026-12-10T16:22Z"
   },
   {
-   "player_name": "Jayden Quaintance",
-   "team": "San Antonio Spurs",
-   "status": "Out",
-   "detail": "Quaintance (knee) has been ruled out for Friday's game against the Mavericks.",
-   "date": "2026-12-03T23:20Z"
-  },
-  {
    "player_name": "Collin Murray-Boyles",
    "team": "Toronto Raptors",
-   "status": "Day-To-Day",
-   "detail": "Murray-Boyles is questionable for Monday's game against the Hornets, Josh Lewenberg of TSN.ca reports.",
-   "date": "2026-12-14T17:56Z"
+   "status": "Out",
+   "detail": "Murray-Boyles (leg) has been ruled out for Monday's game against the Hornets, Sam Perley of the Hornets' official site reports.",
+   "date": "2026-12-14T22:38Z"
   },
   {
    "player_name": "RJ Barrett",
@@ -666,13 +666,6 @@
    "date": "2026-12-05T21:34Z"
   },
   {
-   "player_name": "Kyshawn George",
-   "team": "Washington Wizards",
-   "status": "Day-To-Day",
-   "detail": "George (wrist) is listed as questionable for Monday's game against the Celtics.",
-   "date": "2026-12-13T21:58Z"
-  },
-  {
    "player_name": "Tristan Vukcevic",
    "team": "Washington Wizards",
    "status": "Out",
@@ -694,6 +687,6 @@
    "date": "2026-07-30T20:11Z"
   }
  ],
- "_generated_utc": "2026-12-14T21:34:22Z",
+ "_generated_utc": "2026-12-14T23:27:45Z",
  "source": "espn"
 }
