@@ -1,5 +1,5 @@
 {
- "season": "2026",
+ "season": "2027",
  "seasons": {
   "2010": {
    "games": 204
@@ -51,8 +51,11 @@
   },
   "2026": {
    "games": 332
+  },
+  "2027": {
+   "games": 375
   }
  },
- "_generated_utc": "2026-10-24T06:29:57Z",
+ "_generated_utc": "2026-12-14T21:37:12Z",
  "source": "local"
 }

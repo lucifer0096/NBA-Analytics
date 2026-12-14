@@ -281,6 +281,13 @@
    "date": "2026-08-26T20:04Z"
   },
   {
+   "player_name": "Bronny James",
+   "team": "Los Angeles Lakers",
+   "status": "Out",
+   "detail": "James (illness) has been ruled out for Monday's game against the Pelicans, Trevor Lane of LakersNation.com reports.",
+   "date": "2026-12-14T21:04Z"
+  },
+  {
    "player_name": "Luka Doncic",
    "team": "Los Angeles Lakers",
    "status": "Out",
@@ -389,15 +396,15 @@
    "player_name": "Bennedict Mathurin",
    "team": "New Orleans Pelicans",
    "status": "Out",
-   "detail": "Mathurin (foot) is out for Sunday's game against the Kings.",
-   "date": "2026-12-14T01:08Z"
+   "detail": "Mathurin (foot) has been ruled out for Monday's game against the Lakers.",
+   "date": "2026-12-14T20:51Z"
   },
   {
    "player_name": "Karlo Matkovic",
    "team": "New Orleans Pelicans",
    "status": "Out",
-   "detail": "Matkovic (Achilles) has been ruled out for Sunday's game against the Kings.",
-   "date": "2026-12-14T01:07Z"
+   "detail": "Matkovic (Achilles) has been ruled out for Monday's game against the Lakers.",
+   "date": "2026-12-14T20:48Z"
   },
   {
    "player_name": "Miles McBride",
@@ -498,6 +505,13 @@
    "date": "2026-12-04T17:10Z"
   },
   {
+   "player_name": "Jaylen Brown",
+   "team": "Philadelphia 76ers",
+   "status": "Out",
+   "detail": "Brown (hamstring) is targeting Thursday's game against Dallas for his return to game action, Shams Charania of ESPN reports.",
+   "date": "2026-12-14T20:35Z"
+  },
+  {
    "player_name": "Joel Embiid",
    "team": "Philadelphia 76ers",
    "status": "Day-To-Day",
@@ -510,13 +524,6 @@
    "status": "Day-To-Day",
    "detail": "Barlow (knee) is listed as probable for Monday's game against the Magic.",
    "date": "2026-12-13T22:16Z"
-  },
-  {
-   "player_name": "Jaylen Brown",
-   "team": "Philadelphia 76ers",
-   "status": "Out",
-   "detail": "Brown (hamstring) is listed as out for Monday's game versus Orlando.",
-   "date": "2026-12-13T22:14Z"
   },
   {
    "player_name": "Dean Wade",
@@ -537,7 +544,7 @@
    "team": "Phoenix Suns",
    "status": "Out",
    "detail": "Kennard (back) has been ruled out for Monday's game against the Hawks, Duane Rankin of The Arizona Republic reports.",
-   "date": "2026-12-14T19:20Z"
+   "date": "2026-12-14T21:04Z"
   },
   {
    "player_name": "Khaman Maluach",
@@ -687,6 +694,6 @@
    "date": "2026-07-30T20:11Z"
   }
  ],
- "_generated_utc": "2026-12-14T20:02:20Z",
+ "_generated_utc": "2026-12-14T21:34:22Z",
  "source": "espn"
 }
