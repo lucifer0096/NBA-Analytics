@@ -100,11 +100,11 @@
    "player_id": 4395628,
    "player_name": "Zion Williamson",
    "team_abbrev": "NO",
-   "gp": 22,
+   "gp": 23,
    "window": 10,
-   "window_gmsc": 22.48,
-   "season_gmsc": 21.17,
-   "delta": 1.31
+   "window_gmsc": 22.02,
+   "season_gmsc": 20.93,
+   "delta": 1.09
   },
   {
    "player_id": 4065648,
@@ -257,6 +257,6 @@
    "delta": 0.7
   }
  ],
- "_generated_utc": "2026-12-14T03:48:10Z",
+ "_generated_utc": "2026-12-14T16:22:43Z",
  "source": "local"
 }

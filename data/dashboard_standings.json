@@ -230,14 +230,14 @@
    "team_id": 23,
    "team": "Sacramento Kings",
    "conference": "Western Conference",
-   "avg_points_against": 118.4,
-   "avg_points_for": 106.1,
+   "avg_points_against": 118.6,
+   "avg_points_for": 106.3,
    "differential": -12.3,
-   "games_behind": "16.5",
-   "losses": 20,
+   "games_behind": "17",
+   "losses": 21,
    "playoff_seed": 15,
-   "streak": "W1",
-   "win_percent": ".130",
+   "streak": "L1",
+   "win_percent": ".125",
    "wins": 3,
    "last_ten": "2-8"
   },
@@ -275,16 +275,16 @@
    "team_id": 3,
    "team": "New Orleans Pelicans",
    "conference": "Western Conference",
-   "avg_points_against": 120.8,
-   "avg_points_for": 114.4,
-   "differential": -6.4,
-   "games_behind": "13.5",
+   "avg_points_against": 120.3,
+   "avg_points_for": 114.7,
+   "differential": -5.6,
+   "games_behind": "13",
    "losses": 18,
    "playoff_seed": 12,
-   "streak": "L3",
-   "win_percent": ".280",
-   "wins": 7,
-   "last_ten": "2-8"
+   "streak": "W1",
+   "win_percent": ".308",
+   "wins": 8,
+   "last_ten": "3-7"
   },
   {
    "team_id": 21,
@@ -452,6 +452,6 @@
    "last_ten": "8-2"
   }
  ],
- "_generated_utc": "2026-12-14T03:48:03Z",
+ "_generated_utc": "2026-12-14T16:22:34Z",
  "source": "espn"
 }

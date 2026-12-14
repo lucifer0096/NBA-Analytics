@@ -45,30 +45,30 @@
   {
    "player_name": "Neemias Queta",
    "team": "Boston Celtics",
-   "status": "Out",
+   "status": "Day-To-Day",
    "detail": "Queta (rest) is listed as out for Sunday's game versus the Nets.",
-   "date": "2026-12-13T18:58Z"
-  },
-  {
-   "player_name": "Paul George",
-   "team": "Boston Celtics",
-   "status": "Out",
-   "detail": "George (rest) is listed as out for Sunday's game versus the Nets.",
-   "date": "2026-12-13T18:54Z"
+   "date": "2026-12-14T15:08Z"
   },
   {
    "player_name": "Payton Pritchard",
    "team": "Boston Celtics",
-   "status": "Out",
+   "status": "Day-To-Day",
    "detail": "Pritchard (personal) is listed as out for Sunday's game versus Brooklyn.",
-   "date": "2026-12-13T15:25Z"
+   "date": "2026-12-14T15:07Z"
+  },
+  {
+   "player_name": "Paul George",
+   "team": "Boston Celtics",
+   "status": "Day-To-Day",
+   "detail": "George (rest) is listed as out for Sunday's game versus the Nets.",
+   "date": "2026-12-14T15:07Z"
   },
   {
    "player_name": "Grant Nelson",
    "team": "Brooklyn Nets",
    "status": "Out",
    "detail": "Nelson (ankle) has been ruled out for Sunday's game against Boston, C.J. Holmes of the New York Daily News reports.",
-   "date": "2026-12-12T21:49Z"
+   "date": "2026-12-14T15:08Z"
   },
   {
    "player_name": "Moritz Wagner",
@@ -94,16 +94,16 @@
   {
    "player_name": "Leonard Miller",
    "team": "Chicago Bulls",
-   "status": "Out",
+   "status": "Day-To-Day",
    "detail": "Miller (illness) is listed as out for Sunday's game versus Houston.",
-   "date": "2026-12-13T18:07Z"
+   "date": "2026-12-14T15:14Z"
   },
   {
    "player_name": "Norman Powell",
    "team": "Chicago Bulls",
-   "status": "Out",
+   "status": "Day-To-Day",
    "detail": "Powell (hamstring management) is out for Sunday's game against the Rockets.",
-   "date": "2026-12-12T20:37Z"
+   "date": "2026-12-14T15:13Z"
   },
   {
    "player_name": "Caleb Wilson",
@@ -178,16 +178,16 @@
   {
    "player_name": "Paul Reed",
    "team": "Detroit Pistons",
-   "status": "Out",
+   "status": "Day-To-Day",
    "detail": "Reed (ankle) has been ruled out for Sunday's game against the Pacers.",
-   "date": "2026-12-12T21:43Z"
+   "date": "2026-12-14T15:09Z"
   },
   {
    "player_name": "Javonte Green",
    "team": "Detroit Pistons",
-   "status": "Out",
+   "status": "Day-To-Day",
    "detail": "Green (groin) is out for Sunday's game in Indiana.",
-   "date": "2026-12-12T21:42Z"
+   "date": "2026-12-14T15:09Z"
   },
   {
    "player_name": "Jalen Duren",
@@ -248,9 +248,9 @@
   {
    "player_name": "Tyrese Haliburton",
    "team": "Indiana Pacers",
-   "status": "Out",
+   "status": "Day-To-Day",
    "detail": "Haliburton (calf) has been ruled out for Sunday's game against the Pistons, Tony East of Forbes.com reports.",
-   "date": "2026-12-13T20:27Z"
+   "date": "2026-12-14T15:13Z"
   },
   {
    "player_name": "Quenton Jackson",
@@ -265,13 +265,6 @@
    "status": "Out",
    "detail": "Head coach Rick Carlise confirmed Sheppard will miss \"months\" after undergoing surgery to repair a torn meniscus in his left knee, Tony East of Forbes.com reports.",
    "date": "2026-10-28T21:41Z"
-  },
-  {
-   "player_name": "Yanic Konan Niederhauser",
-   "team": "LA Clippers",
-   "status": "Out",
-   "detail": "Niederhauser (toe) has been ruled out for Thursday's game against the Rockets, Tomer Azarly of ClutchPoints.com reports.",
-   "date": "2026-12-11T01:50Z"
   },
   {
    "player_name": "Bradley Beal",
@@ -293,6 +286,13 @@
    "status": "Out",
    "detail": "Doncic (calf) is out for Monday's game against the Pelicans.",
    "date": "2026-12-14T01:05Z"
+  },
+  {
+   "player_name": "Karim Lopez",
+   "team": "Memphis Grizzlies",
+   "status": "Out",
+   "detail": "Lopez (hamstring) has been ruled out for Monday's game against the Warriors.",
+   "date": "2026-12-14T16:08Z"
   },
   {
    "player_name": "Ty Jerome",
@@ -330,6 +330,13 @@
    "date": "2026-12-13T22:14Z"
   },
   {
+   "player_name": "Kasparas Jakucionis",
+   "team": "Milwaukee Bucks",
+   "status": "Out",
+   "detail": "Jakucionis was assigned to the G League's Wisconsin Herd on Friday.",
+   "date": "2026-12-14T14:59Z"
+  },
+  {
    "player_name": "Gary Trent Jr.",
    "team": "Milwaukee Bucks",
    "status": "Day-To-Day",
@@ -351,6 +358,13 @@
    "date": "2026-11-30T19:18Z"
   },
   {
+   "player_name": "LaMelo Ball",
+   "team": "Minnesota Timberwolves",
+   "status": "Out",
+   "detail": "Ball (ankle) is trending toward playing in Monday's game against the Jazz, Jace Frederick of St. Paul Pioneer Press reports.",
+   "date": "2026-12-14T15:43Z"
+  },
+  {
    "player_name": "Terrence Shannon Jr.",
    "team": "Minnesota Timberwolves",
    "status": "Day-To-Day",
@@ -363,13 +377,6 @@
    "status": "Day-To-Day",
    "detail": "Beringer (knee) is questionable for Monday's game against the Jazz.",
    "date": "2026-12-13T23:57Z"
-  },
-  {
-   "player_name": "LaMelo Ball",
-   "team": "Minnesota Timberwolves",
-   "status": "Out",
-   "detail": "Ball (ankle) is questionable for Monday's game against the Jazz.",
-   "date": "2026-12-13T23:55Z"
   },
   {
    "player_name": "Jaylen Clark",
@@ -430,9 +437,9 @@
   {
    "player_name": "Isaiah Hartenstein",
    "team": "Oklahoma City Thunder",
-   "status": "Out",
+   "status": "Day-To-Day",
    "detail": "Hartenstein (back) has been ruled out for Sunday's game against the Raptors.",
-   "date": "2026-12-13T19:23Z"
+   "date": "2026-12-14T15:11Z"
   },
   {
    "player_name": "Jalen Williams",
@@ -530,7 +537,7 @@
    "team": "Phoenix Suns",
    "status": "Out",
    "detail": "Kennard (back) has been ruled out for Monday's game against the Hawks, Duane Rankin of The Arizona Republic reports.",
-   "date": "2026-12-14T03:01Z"
+   "date": "2026-12-14T16:08Z"
   },
   {
    "player_name": "Khaman Maluach",
@@ -577,9 +584,9 @@
   {
    "player_name": "Keegan Murray",
    "team": "Sacramento Kings",
-   "status": "Out",
+   "status": "Day-To-Day",
    "detail": "Murray (ankle) is listed as out for Sunday's game versus New Orleans.",
-   "date": "2026-12-13T21:29Z"
+   "date": "2026-12-14T15:18Z"
   },
   {
    "player_name": "Ben Simmons",
@@ -591,16 +598,16 @@
   {
    "player_name": "Dylan Harper",
    "team": "San Antonio Spurs",
-   "status": "Out",
+   "status": "Day-To-Day",
    "detail": "Harper (ankle) has been ruled out for Sunday's game against the Clippers, Ohm Youngmisuk of ESPN.com reports.",
-   "date": "2026-12-13T23:17Z"
+   "date": "2026-12-14T15:17Z"
   },
   {
    "player_name": "De'Aaron Fox",
    "team": "San Antonio Spurs",
-   "status": "Out",
+   "status": "Day-To-Day",
    "detail": "Fox (hamstring) is out for Sunday's game against the Clippers, Paul Garcia of ProjectSpurs.com reports.",
-   "date": "2026-12-12T23:31Z"
+   "date": "2026-12-14T15:17Z"
   },
   {
    "player_name": "Keldon Johnson",
@@ -619,9 +626,9 @@
   {
    "player_name": "Collin Murray-Boyles",
    "team": "Toronto Raptors",
-   "status": "Out",
+   "status": "Day-To-Day",
    "detail": "Murray-Boyles (leg) won't play in Sunday's game against Oklahoma City, Clemente Almanza of USA Today reports.",
-   "date": "2026-12-13T19:13Z"
+   "date": "2026-12-14T15:11Z"
   },
   {
    "player_name": "Trayce Jackson-Davis",
@@ -673,6 +680,6 @@
    "date": "2026-07-30T20:11Z"
   }
  ],
- "_generated_utc": "2026-12-14T03:48:03Z",
+ "_generated_utc": "2026-12-14T16:22:34Z",
  "source": "espn"
 }

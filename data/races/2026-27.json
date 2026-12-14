@@ -10228,22 +10228,22 @@
     ],
     "sixth_man": [
      {
-      "player_id": 4397136,
-      "player_name": "Saddiq Bey",
-      "rank": 1,
-      "score": 17.33
-     },
-     {
       "player_id": 3995,
       "player_name": "Jrue Holiday",
-      "rank": 2,
+      "rank": 1,
       "score": 17.05
      },
      {
       "player_id": 4433083,
       "player_name": "Cam Spencer",
-      "rank": 3,
+      "rank": 2,
       "score": 17.01
+     },
+     {
+      "player_id": 4397136,
+      "player_name": "Saddiq Bey",
+      "rank": 3,
+      "score": 17.0
      },
      {
       "player_id": 4066354,
@@ -10270,14 +10270,14 @@
       "score": 15.9
      },
      {
-      "player_id": 4592492,
-      "player_name": "Bones Hyland",
-      "rank": 8,
-      "score": 14.82
-     },
-     {
       "player_id": 4869780,
       "player_name": "Derik Queen",
+      "rank": 8,
+      "score": 14.98
+     },
+     {
+      "player_id": 4592492,
+      "player_name": "Bones Hyland",
       "rank": 9,
       "score": 14.82
      },
@@ -10332,36 +10332,36 @@
       "score": 4.98
      },
      {
+      "player_id": 4576086,
+      "player_name": "Bryce McGowens",
+      "rank": 8,
+      "score": 4.24
+     },
+     {
       "player_id": 4280151,
       "player_name": "Corey Kispert",
-      "rank": 8,
+      "rank": 9,
       "score": 4.21
      },
      {
       "player_id": 4683750,
       "player_name": "Jordan Hawkins",
-      "rank": 9,
-      "score": 4.18
-     },
-     {
-      "player_id": 4432847,
-      "player_name": "Terrence Shannon Jr.",
       "rank": 10,
-      "score": 3.79
+      "score": 4.18
      }
     ],
     "roy": [
      {
-      "player_id": 5175737,
-      "player_name": "Yaxel Lendeborg",
-      "rank": 1,
-      "score": 16.08
-     },
-     {
       "player_id": 5142620,
       "player_name": "Darius Acuff Jr.",
+      "rank": 1,
+      "score": 16.26
+     },
+     {
+      "player_id": 5175737,
+      "player_name": "Yaxel Lendeborg",
       "rank": 2,
-      "score": 15.74
+      "score": 16.08
      },
      {
       "player_id": 5041935,
