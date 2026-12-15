@@ -30,11 +30,11 @@
    "player_id": 4433134,
    "player_name": "Scottie Barnes",
    "team_abbrev": "TOR",
-   "gp": 18,
+   "gp": 19,
    "window": 10,
-   "window_gmsc": 27.05,
-   "season_gmsc": 23.4,
-   "delta": 3.65
+   "window_gmsc": 27.1,
+   "season_gmsc": 23.51,
+   "delta": 3.59
   },
   {
    "player_id": 3975,
@@ -187,6 +187,16 @@
    "delta": 1.04
   },
   {
+   "player_id": 3059318,
+   "player_name": "Joel Embiid",
+   "team_abbrev": "PHI",
+   "gp": 20,
+   "window": 10,
+   "window_gmsc": 20.09,
+   "season_gmsc": 16.91,
+   "delta": 3.18
+  },
+  {
    "player_id": 4066261,
    "player_name": "Bam Adebayo",
    "team_abbrev": "MIA",
@@ -207,16 +217,6 @@
    "delta": 0.0
   },
   {
-   "player_id": 1966,
-   "player_name": "LeBron James",
-   "team_abbrev": "PHI",
-   "gp": 20,
-   "window": 10,
-   "window_gmsc": 19.22,
-   "season_gmsc": 16.52,
-   "delta": 2.7
-  },
-  {
    "player_id": 3064514,
    "player_name": "Julius Randle",
    "team_abbrev": "BKN",
@@ -225,16 +225,6 @@
    "window_gmsc": 19.15,
    "season_gmsc": 17.16,
    "delta": 1.99
-  },
-  {
-   "player_id": 3059318,
-   "player_name": "Joel Embiid",
-   "team_abbrev": "PHI",
-   "gp": 19,
-   "window": 10,
-   "window_gmsc": 18.97,
-   "season_gmsc": 16.56,
-   "delta": 2.41
   },
   {
    "player_id": 4395725,
@@ -255,8 +245,18 @@
    "window_gmsc": 18.75,
    "season_gmsc": 18.05,
    "delta": 0.7
+  },
+  {
+   "player_id": 3202,
+   "player_name": "Kevin Durant",
+   "team_abbrev": "HOU",
+   "gp": 25,
+   "window": 10,
+   "window_gmsc": 18.47,
+   "season_gmsc": 17.52,
+   "delta": 0.95
   }
  ],
- "_generated_utc": "2026-12-14T16:22:43Z",
+ "_generated_utc": "2026-12-15T02:35:31Z",
  "source": "local"
 }

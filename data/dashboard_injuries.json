@@ -1,18 +1,11 @@
 {
  "injuries": [
   {
-   "player_name": "Luguentz Dort",
-   "team": "Atlanta Hawks",
-   "status": "Out",
-   "detail": "Dort (shoulder) is listed as questionable for Monday's game against the Suns.",
-   "date": "2026-12-14T00:11Z"
-  },
-  {
    "player_name": "Jalen Johnson",
    "team": "Atlanta Hawks",
    "status": "Out",
-   "detail": "Johnson (ankle) won't play in Monday's game against the Suns.",
-   "date": "2026-12-14T00:06Z"
+   "detail": "Johnson will be re-evaluated in approximately 10-14 days due to a sprained left ankle, Kevin Chouinard of the Hawks' official site reports.",
+   "date": "2026-12-14T23:24Z"
   },
   {
    "player_name": "Mouhamed Gueye",
@@ -190,20 +183,6 @@
    "date": "2026-11-24T18:33Z"
   },
   {
-   "player_name": "Gary Payton II",
-   "team": "Golden State Warriors",
-   "status": "Day-To-Day",
-   "detail": "Payton is questionable for Monday's game against the Grizzlies due to left knee swelling.",
-   "date": "2026-12-13T22:35Z"
-  },
-  {
-   "player_name": "Draymond Green",
-   "team": "Golden State Warriors",
-   "status": "Day-To-Day",
-   "detail": "Green (shoulder) is listed as questionable for Monday's game against the Grizzlies.",
-   "date": "2026-12-13T22:26Z"
-  },
-  {
    "player_name": "Moses Moody",
    "team": "Golden State Warriors",
    "status": "Out",
@@ -225,18 +204,18 @@
    "date": "2026-11-06T21:26Z"
   },
   {
+   "player_name": "Alperen Sengun",
+   "team": "Houston Rockets",
+   "status": "Out",
+   "detail": "Sengun (illness) is listed as out for Monday's game against New York.",
+   "date": "2026-12-15T00:36Z"
+  },
+  {
    "player_name": "Fred VanVleet",
    "team": "Houston Rockets",
    "status": "Out",
    "detail": "VanVleet (knee) has been ruled out for Monday's game against the Knicks.",
    "date": "2026-12-14T19:12Z"
-  },
-  {
-   "player_name": "Alperen Sengun",
-   "team": "Houston Rockets",
-   "status": "Day-To-Day",
-   "detail": "Sengun (illness) is listed as questionable for Monday's game against New York.",
-   "date": "2026-12-14T19:09Z"
   },
   {
    "player_name": "Tyrese Haliburton",
@@ -274,18 +253,18 @@
    "date": "2026-08-26T20:04Z"
   },
   {
+   "player_name": "Luka Doncic",
+   "team": "Los Angeles Lakers",
+   "status": "Out",
+   "detail": "Doncic (calf) is expected to practice Tuesday, and the team is hopeful he'll be cleared to return at some point during the upcoming three-game road trip, Broderick Turner of the Los Angeles Times reports.",
+   "date": "2026-12-15T01:24Z"
+  },
+  {
    "player_name": "Bronny James",
    "team": "Los Angeles Lakers",
    "status": "Out",
    "detail": "James (illness) has been ruled out for Monday's game against the Pelicans, Trevor Lane of LakersNation.com reports.",
    "date": "2026-12-14T21:04Z"
-  },
-  {
-   "player_name": "Luka Doncic",
-   "team": "Los Angeles Lakers",
-   "status": "Out",
-   "detail": "Doncic (calf) is out for Monday's game against the Pelicans.",
-   "date": "2026-12-14T01:05Z"
   },
   {
    "player_name": "Karim Lopez",
@@ -358,20 +337,6 @@
    "date": "2026-12-14T18:46Z"
   },
   {
-   "player_name": "LaMelo Ball",
-   "team": "Minnesota Timberwolves",
-   "status": "Out",
-   "detail": "Ball (ankle) is trending toward playing in Monday's game against the Jazz, Jace Frederick of St. Paul Pioneer Press reports.",
-   "date": "2026-12-14T15:43Z"
-  },
-  {
-   "player_name": "Joan Beringer",
-   "team": "Minnesota Timberwolves",
-   "status": "Day-To-Day",
-   "detail": "Beringer (knee) is questionable for Monday's game against the Jazz.",
-   "date": "2026-12-13T23:57Z"
-  },
-  {
    "player_name": "Donte DiVincenzo",
    "team": "Minnesota Timberwolves",
    "status": "Out",
@@ -400,25 +365,18 @@
    "date": "2026-12-14T20:48Z"
   },
   {
+   "player_name": "Jalen Brunson",
+   "team": "New York Knicks",
+   "status": "Day-To-Day",
+   "detail": "Brunson went to the locker room during Monday's game against the Rockets after appearing to hurt his wrist, Stefan Bondy of The New York Post reports.",
+   "date": "2026-12-15T02:13Z"
+  },
+  {
    "player_name": "Miles McBride",
    "team": "New York Knicks",
    "status": "Out",
    "detail": "McBride (groin) has been ruled out for Monday's game against the Rockets.",
    "date": "2026-12-14T18:39Z"
-  },
-  {
-   "player_name": "Andre Drummond",
-   "team": "New York Knicks",
-   "status": "Day-To-Day",
-   "detail": "Drummond (illness) has been downgraded to questionable for Monday's game against the Rockets.",
-   "date": "2026-12-14T16:32Z"
-  },
-  {
-   "player_name": "Jalen Brunson",
-   "team": "New York Knicks",
-   "status": "Day-To-Day",
-   "detail": "Brunson is questionable for Monday's game against the Rockets due to left wrist soreness.",
-   "date": "2026-12-14T02:54Z"
   },
   {
    "player_name": "Jordan Clarkson",
@@ -505,20 +463,6 @@
    "date": "2026-12-14T20:35Z"
   },
   {
-   "player_name": "Joel Embiid",
-   "team": "Philadelphia 76ers",
-   "status": "Day-To-Day",
-   "detail": "Embiid (hip) has been downgraded to probable for Monday's game against the Magic, Austin Krell of Vertical 76 reports.",
-   "date": "2026-12-14T17:18Z"
-  },
-  {
-   "player_name": "Dominick Barlow",
-   "team": "Philadelphia 76ers",
-   "status": "Day-To-Day",
-   "detail": "Barlow (knee) is listed as probable for Monday's game against the Magic.",
-   "date": "2026-12-13T22:16Z"
-  },
-  {
    "player_name": "Dean Wade",
    "team": "Philadelphia 76ers",
    "status": "Out",
@@ -537,14 +481,14 @@
    "team": "Phoenix Suns",
    "status": "Out",
    "detail": "Kennard (back) has been ruled out for Monday's game against the Hawks, Duane Rankin of The Arizona Republic reports.",
-   "date": "2026-12-14T23:03Z"
+   "date": "2026-12-15T02:27Z"
   },
   {
-   "player_name": "Khaman Maluach",
+   "player_name": "Koa Peat",
    "team": "Phoenix Suns",
-   "status": "Day-To-Day",
-   "detail": "Maluach (ankle) is listed as questionable for Monday's game against Atlanta, Duane Rankin of The Arizona Republic reports.",
-   "date": "2026-12-14T00:43Z"
+   "status": "Out",
+   "detail": "Peat (ankle) is out for Monday's game against Atlanta, Kellan Olson of ArizonaSports.com reports.",
+   "date": "2026-12-15T00:24Z"
   },
   {
    "player_name": "Mark Williams",
@@ -554,18 +498,25 @@
    "date": "2026-09-11T16:03Z"
   },
   {
-   "player_name": "Damian Lillard",
-   "team": "Portland Trail Blazers",
-   "status": "Out",
-   "detail": "Lillard (calf) has been ruled out for Saturday's game against the Hawks.",
-   "date": "2026-12-13T01:56Z"
-  },
-  {
    "player_name": "Jrue Holiday",
    "team": "Portland Trail Blazers",
    "status": "Out",
-   "detail": "Holiday (shoulder) won't play in Saturday's game against the Hawks.",
-   "date": "2026-12-12T01:18Z"
+   "detail": "Holiday (shoulder) has been ruled out for Tuesday's game against the Nuggets.",
+   "date": "2026-12-15T01:11Z"
+  },
+  {
+   "player_name": "Damian Lillard",
+   "team": "Portland Trail Blazers",
+   "status": "Out",
+   "detail": "Lillard (calf) is listed as doubtful for Tuesday's game versus Denver.",
+   "date": "2026-12-15T01:06Z"
+  },
+  {
+   "player_name": "Toumani Camara",
+   "team": "Portland Trail Blazers",
+   "status": "Day-To-Day",
+   "detail": "Camara (illness) is listed as questionable for Tuesday's game against the Nuggets.",
+   "date": "2026-12-15T01:06Z"
   },
   {
    "player_name": "Vit Krejci",
@@ -652,13 +603,6 @@
    "date": "2026-12-07T15:38Z"
   },
   {
-   "player_name": "Jaren Jackson Jr.",
-   "team": "Utah Jazz",
-   "status": "Out",
-   "detail": "Jackson (knee) has been upgraded to questionable ahead of Monday's game against the Timberwolves.",
-   "date": "2026-12-14T00:08Z"
-  },
-  {
    "player_name": "Josh Green",
    "team": "Utah Jazz",
    "status": "Out",
@@ -687,6 +631,6 @@
    "date": "2026-07-30T20:11Z"
   }
  ],
- "_generated_utc": "2026-12-14T23:27:45Z",
+ "_generated_utc": "2026-12-15T02:35:24Z",
  "source": "espn"
 }
