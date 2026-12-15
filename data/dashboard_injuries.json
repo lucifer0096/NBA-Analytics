@@ -109,15 +109,15 @@
    "player_name": "P.J. Washington",
    "team": "Dallas Mavericks",
    "status": "Day-To-Day",
-   "detail": "Washington was ejected from Monday's game against Milwaukee after being assessed a double technical foul, Mike Curtis of The Dallas Morning News reports. He'll finish with 14 points (5-9 FG, 2-5 3Pt, 2-2 FT), seven rebounds, one assist, two steals and one block in 27 minutes.",
-   "date": "2026-12-15T04:10Z"
+   "detail": "Washington (finger) is doubtful for Wednesday's game against the Nets.",
+   "date": "2026-12-15T21:38Z"
   },
   {
    "player_name": "Kyrie Irving",
    "team": "Dallas Mavericks",
    "status": "Day-To-Day",
-   "detail": "Irving (thumb) has been ruled out for Monday's game against Milwaukee.",
-   "date": "2026-12-15T04:10Z"
+   "detail": "Irving (thumb) is questionable for Wednesday's game against the Nets.",
+   "date": "2026-12-15T21:36Z"
   },
   {
    "player_name": "Sergio de Larrea",
@@ -225,6 +225,13 @@
    "date": "2026-12-15T04:03Z"
   },
   {
+   "player_name": "Johnny Furphy",
+   "team": "Indiana Pacers",
+   "status": "Out",
+   "detail": "Furphy has been assigned to the Noblesville Boom of the G League on Sunday",
+   "date": "2026-12-15T21:59Z"
+  },
+  {
    "player_name": "Tyrese Haliburton",
    "team": "Indiana Pacers",
    "status": "Day-To-Day",
@@ -244,6 +251,13 @@
    "status": "Out",
    "detail": "Head coach Rick Carlise confirmed Sheppard will miss \"months\" after undergoing surgery to repair a torn meniscus in his left knee, Tony East of Forbes.com reports.",
    "date": "2026-10-28T21:41Z"
+  },
+  {
+   "player_name": "Yanic Konan Niederhauser",
+   "team": "LA Clippers",
+   "status": "Out",
+   "detail": "Niederhauser (toe) has been ruled out for Thursday's game against the Rockets, Tomer Azarly of ClutchPoints.com reports.",
+   "date": "2026-12-15T21:59Z"
   },
   {
    "player_name": "Bradley Beal",
@@ -314,6 +328,13 @@
    "status": "Out",
    "detail": "Saunders signed a two-way contract with the Grizzlies on Saturday, Shams Charania of ESPN reports.",
    "date": "2026-11-07T17:24Z"
+  },
+  {
+   "player_name": "Kasparas Jakucionis",
+   "team": "Milwaukee Bucks",
+   "status": "Day-To-Day",
+   "detail": "Jakucionis was assigned to the G League's Wisconsin Herd on Friday.",
+   "date": "2026-12-15T21:59Z"
   },
   {
    "player_name": "Kyle Kuzma",
@@ -502,7 +523,7 @@
    "team": "Phoenix Suns",
    "status": "Out",
    "detail": "Kennard (back) has been ruled out for Monday's game against the Hawks, Duane Rankin of The Arizona Republic reports.",
-   "date": "2026-12-15T20:05Z"
+   "date": "2026-12-15T22:04Z"
   },
   {
    "player_name": "Collin Gillespie",
@@ -617,25 +638,18 @@
    "date": "2026-12-10T16:22Z"
   },
   {
+   "player_name": "Collin Murray-Boyles",
+   "team": "Toronto Raptors",
+   "status": "Day-To-Day",
+   "detail": "Murray-Boyles (leg) is questionable for Wednesday against the Spurs, per Vivek Jacob of the Raptors' official site.",
+   "date": "2026-12-15T21:20Z"
+  },
+  {
    "player_name": "Kawhi Leonard",
    "team": "Toronto Raptors",
    "status": "Out",
    "detail": "Leonard (knee) was recalled from the G League's Raptors 905 on Monday.",
    "date": "2026-12-15T15:07Z"
-  },
-  {
-   "player_name": "Collin Murray-Boyles",
-   "team": "Toronto Raptors",
-   "status": "Day-To-Day",
-   "detail": "Murray-Boyles (leg) has been ruled out for Monday's game against the Hornets, Sam Perley of the Hornets' official site reports.",
-   "date": "2026-12-15T02:40Z"
-  },
-  {
-   "player_name": "RJ Barrett",
-   "team": "Toronto Raptors",
-   "status": "Day-To-Day",
-   "detail": "Barrett (hamstring injury management) has been ruled out for Monday's game against the Hornets, Josh Lewenberg of TSN.ca reports.",
-   "date": "2026-12-15T02:40Z"
   },
   {
    "player_name": "Trayce Jackson-Davis",
@@ -659,6 +673,13 @@
    "date": "2026-12-05T21:34Z"
   },
   {
+   "player_name": "Alex Sarr",
+   "team": "Washington Wizards",
+   "status": "Day-To-Day",
+   "detail": "Sarr (foot) is questionable for Wednesday's game against the Celtics.",
+   "date": "2026-12-15T21:48Z"
+  },
+  {
    "player_name": "Tristan Vukcevic",
    "team": "Washington Wizards",
    "status": "Out",
@@ -680,6 +701,6 @@
    "date": "2026-07-30T20:11Z"
   }
  ],
- "_generated_utc": "2026-12-15T20:54:27Z",
+ "_generated_utc": "2026-12-15T22:05:57Z",
  "source": "espn"
 }
