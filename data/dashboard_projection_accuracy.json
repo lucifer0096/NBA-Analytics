@@ -19,32 +19,39 @@
    "buckets": [
     {
      "bucket": "Same day",
-     "n": 490,
-     "mae": 7.28,
-     "bias": 0.64,
-     "rmse": 9.89
+     "n": 515,
+     "mae": 7.26,
+     "bias": 0.59,
+     "rmse": 9.8
     },
     {
      "bucket": "1-2 days out",
-     "n": 1061,
-     "mae": 7.11,
-     "bias": -0.07,
-     "rmse": 9.55
+     "n": 1086,
+     "mae": 7.1,
+     "bias": -0.08,
+     "rmse": 9.52
     },
     {
      "bucket": "3-7 days out",
-     "n": 1008,
-     "mae": 7.32,
-     "bias": 0.25,
-     "rmse": 9.87
+     "n": 1033,
+     "mae": 7.3,
+     "bias": 0.26,
+     "rmse": 9.84
+    },
+    {
+     "bucket": "8-14 days out",
+     "n": 25,
+     "mae": 7.74,
+     "bias": 0.68,
+     "rmse": 9.79
     }
    ],
-   "scored": 2559,
-   "no_player_row": 966,
-   "dnp_zero": 384,
-   "pending": 10596
+   "scored": 2659,
+   "no_player_row": 1003,
+   "dnp_zero": 404,
+   "pending": 10459
   }
  },
- "_generated_utc": "2026-12-16T00:49:20Z",
+ "_generated_utc": "2026-12-16T06:03:20Z",
  "source": "local"
 }

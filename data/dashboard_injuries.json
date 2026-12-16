@@ -249,8 +249,8 @@
    "player_name": "Yanic Konan Niederhauser",
    "team": "LA Clippers",
    "status": "Out",
-   "detail": "Niederhauser (toe) has been ruled out for Thursday's game against the Rockets, Tomer Azarly of ClutchPoints.com reports.",
-   "date": "2026-12-15T21:59Z"
+   "detail": "Niederhauser (toe) has been ruled out for Wednesday's game against the Hornets.",
+   "date": "2026-12-15T22:05Z"
   },
   {
    "player_name": "Bradley Beal",
@@ -523,7 +523,7 @@
    "team": "Phoenix Suns",
    "status": "Out",
    "detail": "Kennard (back soreness) is doubtful for Wednesday's game against the Pistons, per Kellan Olson of ArizonaSports.com.",
-   "date": "2026-12-16T01:01Z"
+   "date": "2026-12-16T05:00Z"
   },
   {
    "player_name": "Koa Peat",
@@ -566,13 +566,6 @@
    "status": "Out",
    "detail": "Holiday (shoulder) has been ruled out for Tuesday's game against the Nuggets.",
    "date": "2026-12-15T01:11Z"
-  },
-  {
-   "player_name": "Toumani Camara",
-   "team": "Portland Trail Blazers",
-   "status": "Day-To-Day",
-   "detail": "Camara (illness) is listed as questionable for Tuesday's game against the Nuggets.",
-   "date": "2026-12-15T01:06Z"
   },
   {
    "player_name": "Vit Krejci",
@@ -701,6 +694,6 @@
    "date": "2026-07-30T20:11Z"
   }
  ],
- "_generated_utc": "2026-12-16T01:34:41Z",
+ "_generated_utc": "2026-12-16T05:58:58Z",
  "source": "espn"
 }

@@ -10,11 +10,11 @@
    "player_id": 5104157,
    "player_name": "Victor Wembanyama",
    "team_abbrev": "SA",
-   "gp": 25,
+   "gp": 26,
    "window": 10,
-   "window_gmsc": 33.55,
-   "season_gmsc": 29.93,
-   "delta": 3.62
+   "window_gmsc": 34.26,
+   "season_gmsc": 29.94,
+   "delta": 4.32
   },
   {
    "player_id": 4433134,
@@ -180,11 +180,11 @@
    "player_id": 3908809,
    "player_name": "Donovan Mitchell",
    "team_abbrev": "CLE",
-   "gp": 24,
+   "gp": 25,
    "window": 10,
-   "window_gmsc": 20.67,
-   "season_gmsc": 19.63,
-   "delta": 1.04
+   "window_gmsc": 20.4,
+   "season_gmsc": 19.6,
+   "delta": 0.8
   },
   {
    "player_id": 4066261,
@@ -237,6 +237,16 @@
    "delta": 0.99
   },
   {
+   "player_id": 4845367,
+   "player_name": "Stephon Castle",
+   "team_abbrev": "SA",
+   "gp": 27,
+   "window": 10,
+   "window_gmsc": 18.74,
+   "season_gmsc": 15.2,
+   "delta": 3.54
+  },
+  {
    "player_id": 1966,
    "player_name": "LeBron James",
    "team_abbrev": "PHI",
@@ -245,18 +255,8 @@
    "window_gmsc": 18.41,
    "season_gmsc": 16.26,
    "delta": 2.15
-  },
-  {
-   "player_id": 3917376,
-   "player_name": "Jaylen Brown",
-   "team_abbrev": "PHI",
-   "gp": 16,
-   "window": 10,
-   "window_gmsc": 18.35,
-   "season_gmsc": 16.91,
-   "delta": 1.44
   }
  ],
- "_generated_utc": "2026-12-15T10:06:25Z",
+ "_generated_utc": "2026-12-16T05:59:12Z",
  "source": "local"
 }
