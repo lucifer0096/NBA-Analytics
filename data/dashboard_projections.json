@@ -4423,7 +4423,7 @@
    "opponent_id": 15,
    "is_home": true,
    "position": "F",
-   "projected_points": 26.3464552214
+   "projected_points": 26.4910321905
   },
   {
    "game_id": "401910128",
@@ -9189,6 +9189,17 @@
    "projected_points": 24.5911441973
   },
   {
+   "game_id": "401910140",
+   "date": "2026-12-19T01:00Z",
+   "season": "2026-27",
+   "player_id": 4433192,
+   "team_id": 10,
+   "opponent_id": 29,
+   "is_home": false,
+   "position": "F",
+   "projected_points": 24.1497623839
+  },
+  {
    "game_id": "401910144",
    "date": "2026-12-19T01:00Z",
    "season": "2026-27",
@@ -9198,17 +9209,6 @@
    "is_home": false,
    "position": "F",
    "projected_points": 24.1184891747
-  },
-  {
-   "game_id": "401910140",
-   "date": "2026-12-19T01:00Z",
-   "season": "2026-27",
-   "player_id": 4433192,
-   "team_id": 10,
-   "opponent_id": 29,
-   "is_home": false,
-   "position": "F",
-   "projected_points": 24.0051854148
   },
   {
    "game_id": "401910141",
@@ -13080,7 +13080,7 @@
    "opponent_id": 28,
    "is_home": false,
    "position": "F",
-   "projected_points": 24.7080456178
+   "projected_points": 24.8526225869
   },
   {
    "game_id": "401910150",
@@ -23181,6 +23181,17 @@
    "projected_points": 24.8738912097
   },
   {
+   "game_id": "401910179",
+   "date": "2026-12-24T00:30Z",
+   "season": "2026-27",
+   "player_id": 4433192,
+   "team_id": 10,
+   "opponent_id": 20,
+   "is_home": false,
+   "position": "F",
+   "projected_points": 24.7945433488
+  },
+  {
    "game_id": "401910177",
    "date": "2026-12-24T00:30Z",
    "season": "2026-27",
@@ -23190,17 +23201,6 @@
    "is_home": false,
    "position": "F",
    "projected_points": 24.7263208161
-  },
-  {
-   "game_id": "401910179",
-   "date": "2026-12-24T00:30Z",
-   "season": "2026-27",
-   "player_id": 4433192,
-   "team_id": 10,
-   "opponent_id": 20,
-   "is_home": false,
-   "position": "F",
-   "projected_points": 24.6499663797
   },
   {
    "game_id": "401910175",
@@ -32622,23 +32622,23 @@
    "game_id": "401910195",
    "date": "2026-12-27T20:30Z",
    "season": "2026-27",
+   "player_id": 4433192,
+   "team_id": 10,
+   "opponent_id": 25,
+   "is_home": true,
+   "position": "F",
+   "projected_points": 20.9581758984
+  },
+  {
+   "game_id": "401910195",
+   "date": "2026-12-27T20:30Z",
+   "season": "2026-27",
    "player_id": 4683778,
    "team_id": 25,
    "opponent_id": 10,
    "is_home": false,
    "position": "G",
    "projected_points": 20.7586317807
-  },
-  {
-   "game_id": "401910195",
-   "date": "2026-12-27T20:30Z",
-   "season": "2026-27",
-   "player_id": 4433192,
-   "team_id": 10,
-   "opponent_id": 25,
-   "is_home": true,
-   "position": "F",
-   "projected_points": 20.3824065894
   },
   {
    "game_id": "401910195",
@@ -41999,7 +41999,7 @@
    "opponent_id": 13,
    "is_home": false,
    "position": "F",
-   "projected_points": 18.1817354295
+   "projected_points": 18.7575047384
   },
   {
    "game_id": "401910219",
@@ -44342,7 +44342,7 @@
    "opponent_id": 9,
    "is_home": false,
    "position": "F",
-   "projected_points": 17.8166690762
+   "projected_points": 18.3924383852
   },
   {
    "game_id": "401910225",
@@ -49820,7 +49820,7 @@
    "opponent_id": 6,
    "is_home": true,
    "position": "F",
-   "projected_points": 16.2872886865
+   "projected_points": 16.8630579955
   },
   {
    "game_id": "401910239",
@@ -55994,6 +55994,17 @@
    "projected_points": 17.2402266101
   },
   {
+   "game_id": "401910256",
+   "date": "2027-01-04T00:00Z",
+   "season": "2026-27",
+   "player_id": 4433192,
+   "team_id": 10,
+   "opponent_id": 5,
+   "is_home": true,
+   "position": "F",
+   "projected_points": 17.2207507607
+  },
+  {
    "game_id": "401910254",
    "date": "2027-01-04T00:00Z",
    "season": "2026-27",
@@ -56003,17 +56014,6 @@
    "is_home": false,
    "position": "G",
    "projected_points": 17.0945690271
-  },
-  {
-   "game_id": "401910256",
-   "date": "2027-01-04T00:00Z",
-   "season": "2026-27",
-   "player_id": 4433192,
-   "team_id": 10,
-   "opponent_id": 5,
-   "is_home": true,
-   "position": "F",
-   "projected_points": 16.6449814518
   },
   {
    "game_id": "401910254",
@@ -62140,7 +62140,7 @@
    "opponent_id": 16,
    "is_home": true,
    "position": "F",
-   "projected_points": 16.302967004
+   "projected_points": 16.8787363129
   },
   {
    "game_id": "401910270",
@@ -63397,6 +63397,6 @@
    "projected_points": 1.7726740729
   }
  ],
- "_generated_utc": "2026-12-16T12:57:11Z",
+ "_generated_utc": "2026-12-16T16:22:59Z",
  "source": "local"
 }

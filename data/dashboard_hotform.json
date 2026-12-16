@@ -92,9 +92,9 @@
    "team_abbrev": "DEN",
    "gp": 24,
    "window": 10,
-   "window_gmsc": 22.73,
-   "season_gmsc": 23.35,
-   "delta": -0.62
+   "window_gmsc": 22.69,
+   "season_gmsc": 23.34,
+   "delta": -0.65
   },
   {
    "player_id": 4395628,
@@ -257,6 +257,6 @@
    "delta": 2.15
   }
  ],
- "_generated_utc": "2026-12-16T12:54:35Z",
+ "_generated_utc": "2026-12-16T16:20:37Z",
  "source": "local"
 }

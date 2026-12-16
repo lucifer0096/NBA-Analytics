@@ -1,6 +1,13 @@
 {
  "injuries": [
   {
+   "player_name": "Mouhamed Gueye",
+   "team": "Atlanta Hawks",
+   "status": "Out",
+   "detail": "Atlanta recalled Gueye (foot) from the G League's College Park Skyhawks on Tuesday.",
+   "date": "2026-12-16T15:46Z"
+  },
+  {
    "player_name": "CJ McCollum",
    "team": "Atlanta Hawks",
    "status": "Out",
@@ -13,13 +20,6 @@
    "status": "Out",
    "detail": "Johnson will be re-evaluated in approximately 10-14 days due to a sprained left ankle, Kevin Chouinard of the Hawks' official site reports.",
    "date": "2026-12-14T23:24Z"
-  },
-  {
-   "player_name": "Mouhamed Gueye",
-   "team": "Atlanta Hawks",
-   "status": "Out",
-   "detail": "Gueye (foot) is continuing to progress in his on-court activities and will be re-evaluated in approximately three-to-four weeks, Kevin Chouinard of the Hawks' official site reports.",
-   "date": "2026-12-11T20:12Z"
   },
   {
    "player_name": "Asa Newell",
@@ -256,8 +256,8 @@
    "player_name": "Yanic Konan Niederhauser",
    "team": "LA Clippers",
    "status": "Out",
-   "detail": "Niederhauser (toe) has been ruled out for Wednesday's game against the Hornets.",
-   "date": "2026-12-15T22:05Z"
+   "detail": "The Clippers recalled Niederhauser (toe) from the G League's San Diego Clippers on Tuesday.",
+   "date": "2026-12-16T15:57Z"
   },
   {
    "player_name": "Bradley Beal",
@@ -537,7 +537,7 @@
    "team": "Phoenix Suns",
    "status": "Out",
    "detail": "Kennard (back soreness) is doubtful for Wednesday's game against the Pistons, per Kellan Olson of ArizonaSports.com.",
-   "date": "2026-12-16T15:17Z"
+   "date": "2026-12-16T16:01Z"
   },
   {
    "player_name": "Koa Peat",
@@ -708,6 +708,6 @@
    "date": "2026-07-30T20:11Z"
   }
  ],
- "_generated_utc": "2026-12-16T15:39:13Z",
+ "_generated_utc": "2026-12-16T16:20:34Z",
  "source": "espn"
 }
