@@ -50,6 +50,13 @@
    "date": "2026-12-15T20:03Z"
   },
   {
+   "player_name": "Day'Ron Sharpe",
+   "team": "Brooklyn Nets",
+   "status": "Day-To-Day",
+   "detail": "Sharpe is probable to play Wednesday against the Mavs due to soreness in his left knee, Erik Slater of ClutchPoints.com reports.",
+   "date": "2026-12-15T23:58Z"
+  },
+  {
    "player_name": "Moritz Wagner",
    "team": "Brooklyn Nets",
    "status": "Out",
@@ -523,7 +530,7 @@
    "team": "Phoenix Suns",
    "status": "Out",
    "detail": "Kennard (back soreness) is doubtful for Wednesday's game against the Pistons, per Kellan Olson of ArizonaSports.com.",
-   "date": "2026-12-15T23:35Z"
+   "date": "2026-12-16T00:01Z"
   },
   {
    "player_name": "Koa Peat",
@@ -606,8 +613,8 @@
    "player_name": "Dylan Harper",
    "team": "San Antonio Spurs",
    "status": "Out",
-   "detail": "Harper (ankle) is questionable for Tuesday's game versus Cleveland, Jared Weiss of The Athletic reports.",
-   "date": "2026-12-15T23:35Z"
+   "detail": "Harper (ankle) won't play in Tuesday's game against the Cavaliers, Matt Guzman of SI.com reports.",
+   "date": "2026-12-15T23:38Z"
   },
   {
    "player_name": "Luke Kornet",
@@ -701,6 +708,6 @@
    "date": "2026-07-30T20:11Z"
   }
  ],
- "_generated_utc": "2026-12-15T23:50:11Z",
+ "_generated_utc": "2026-12-16T00:44:56Z",
  "source": "espn"
 }
