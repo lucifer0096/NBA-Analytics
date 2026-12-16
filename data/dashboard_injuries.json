@@ -183,6 +183,13 @@
    "date": "2026-11-24T18:33Z"
   },
   {
+   "player_name": "Stephen Curry",
+   "team": "Golden State Warriors",
+   "status": "Day-To-Day",
+   "detail": "Curry (elbow) has been downgraded to questionable for Wednesday's game against the Pacers.",
+   "date": "2026-12-16T15:07Z"
+  },
+  {
    "player_name": "Draymond Green",
    "team": "Golden State Warriors",
    "status": "Day-To-Day",
@@ -328,6 +335,13 @@
    "status": "Day-To-Day",
    "detail": "Jovic (elbow) is listed as questionable for Wednesday's game against the Grizzlies.",
    "date": "2026-12-15T23:08Z"
+  },
+  {
+   "player_name": "Kasparas Jakucionis",
+   "team": "Milwaukee Bucks",
+   "status": "Out",
+   "detail": "Jakucionis was assigned to the G League's Wisconsin Herd on Friday.",
+   "date": "2026-12-16T15:17Z"
   },
   {
    "player_name": "Nate Ament",
@@ -523,7 +537,7 @@
    "team": "Phoenix Suns",
    "status": "Out",
    "detail": "Kennard (back soreness) is doubtful for Wednesday's game against the Pistons, per Kellan Olson of ArizonaSports.com.",
-   "date": "2026-12-16T14:01Z"
+   "date": "2026-12-16T15:17Z"
   },
   {
    "player_name": "Koa Peat",
@@ -596,18 +610,18 @@
    "date": "2026-10-21T04:22Z"
   },
   {
-   "player_name": "Dylan Harper",
-   "team": "San Antonio Spurs",
-   "status": "Out",
-   "detail": "Harper (ankle) won't play in Tuesday's game against the Cavaliers, Matt Guzman of SI.com reports.",
-   "date": "2026-12-15T23:38Z"
-  },
-  {
    "player_name": "Luke Kornet",
    "team": "San Antonio Spurs",
-   "status": "Out",
+   "status": "Day-To-Day",
    "detail": "Kornet (personal) has been ruled out for Tuesday's game against the Cavaliers, Matt Guzman of SI.com reports.",
-   "date": "2026-12-14T22:28Z"
+   "date": "2026-12-16T15:02Z"
+  },
+  {
+   "player_name": "Dylan Harper",
+   "team": "San Antonio Spurs",
+   "status": "Day-To-Day",
+   "detail": "Harper (ankle) won't play in Tuesday's game against the Cavaliers, Matt Guzman of SI.com reports.",
+   "date": "2026-12-16T15:02Z"
   },
   {
    "player_name": "Jayden Quaintance",
@@ -694,6 +708,6 @@
    "date": "2026-07-30T20:11Z"
   }
  ],
- "_generated_utc": "2026-12-16T14:52:47Z",
+ "_generated_utc": "2026-12-16T15:39:13Z",
  "source": "espn"
 }
