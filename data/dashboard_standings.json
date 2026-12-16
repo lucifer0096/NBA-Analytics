@@ -317,21 +317,6 @@
    "last_ten": "4-6"
   },
   {
-   "team_id": 7,
-   "team": "Denver Nuggets",
-   "conference": "Western Conference",
-   "avg_points_against": 116.1,
-   "avg_points_for": 115.3,
-   "differential": -0.8,
-   "games_behind": "7",
-   "losses": 10,
-   "playoff_seed": 8,
-   "streak": "W1",
-   "win_percent": ".565",
-   "wins": 13,
-   "last_ten": "5-5"
-  },
-  {
    "team_id": 9,
    "team": "Golden State Warriors",
    "conference": "Western Conference",
@@ -355,24 +340,39 @@
    "differential": 1.4,
    "games_behind": "6.5",
    "losses": 10,
-   "playoff_seed": 7,
+   "playoff_seed": 6,
    "streak": "W2",
    "win_percent": ".583",
    "wins": 14,
    "last_ten": "7-3"
   },
   {
+   "team_id": 7,
+   "team": "Denver Nuggets",
+   "conference": "Western Conference",
+   "avg_points_against": 115.9,
+   "avg_points_for": 115.5,
+   "differential": -0.4,
+   "games_behind": "6.5",
+   "losses": 10,
+   "playoff_seed": 7,
+   "streak": "W2",
+   "win_percent": ".583",
+   "wins": 14,
+   "last_ten": "5-5"
+  },
+  {
    "team_id": 22,
    "team": "Portland Trail Blazers",
    "conference": "Western Conference",
-   "avg_points_against": 110.6,
-   "avg_points_for": 114.0,
-   "differential": 3.4,
-   "games_behind": "6",
-   "losses": 10,
-   "playoff_seed": 6,
-   "streak": "L3",
-   "win_percent": ".600",
+   "avg_points_against": 110.9,
+   "avg_points_for": 113.8,
+   "differential": 2.9,
+   "games_behind": "6.5",
+   "losses": 11,
+   "playoff_seed": 8,
+   "streak": "L4",
+   "win_percent": ".577",
    "wins": 15,
    "last_ten": "5-5"
   },
@@ -452,6 +452,6 @@
    "last_ten": "8-2"
   }
  ],
- "_generated_utc": "2026-12-16T05:58:58Z",
+ "_generated_utc": "2026-12-16T12:54:18Z",
  "source": "espn"
 }

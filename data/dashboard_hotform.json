@@ -90,11 +90,11 @@
    "player_id": 3112335,
    "player_name": "Nikola Jokic",
    "team_abbrev": "DEN",
-   "gp": 23,
+   "gp": 24,
    "window": 10,
-   "window_gmsc": 22.79,
-   "season_gmsc": 23.3,
-   "delta": -0.51
+   "window_gmsc": 22.73,
+   "season_gmsc": 23.35,
+   "delta": -0.62
   },
   {
    "player_id": 4395628,
@@ -117,16 +117,6 @@
    "delta": 0.42
   },
   {
-   "player_id": 3936299,
-   "player_name": "Jamal Murray",
-   "team_abbrev": "DEN",
-   "gp": 22,
-   "window": 10,
-   "window_gmsc": 21.27,
-   "season_gmsc": 21.77,
-   "delta": -0.5
-  },
-  {
    "player_id": 4871144,
    "player_name": "Alperen Sengun",
    "team_abbrev": "HOU",
@@ -147,6 +137,16 @@
    "delta": 0.63
   },
   {
+   "player_id": 4683021,
+   "player_name": "Deni Avdija",
+   "team_abbrev": "POR",
+   "gp": 24,
+   "window": 10,
+   "window_gmsc": 21.06,
+   "season_gmsc": 20.89,
+   "delta": 0.17
+  },
+  {
    "player_id": 4566434,
    "player_name": "Franz Wagner",
    "team_abbrev": "ORL",
@@ -157,14 +157,14 @@
    "delta": 1.12
   },
   {
-   "player_id": 4683021,
-   "player_name": "Deni Avdija",
-   "team_abbrev": "POR",
+   "player_id": 3936299,
+   "player_name": "Jamal Murray",
+   "team_abbrev": "DEN",
    "gp": 23,
    "window": 10,
-   "window_gmsc": 20.89,
-   "season_gmsc": 20.81,
-   "delta": 0.08
+   "window_gmsc": 20.77,
+   "season_gmsc": 21.42,
+   "delta": -0.65
   },
   {
    "player_id": 3136195,
@@ -257,6 +257,6 @@
    "delta": 2.15
   }
  ],
- "_generated_utc": "2026-12-16T05:59:12Z",
+ "_generated_utc": "2026-12-16T12:54:35Z",
  "source": "local"
 }
