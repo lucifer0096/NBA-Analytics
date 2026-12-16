@@ -78,13 +78,6 @@
    "date": "2026-12-10T22:44Z"
   },
   {
-   "player_name": "Leonard Miller",
-   "team": "Chicago Bulls",
-   "status": "Out",
-   "detail": "Miller (illness) is questionable for Wednesday's game against the Jazz.",
-   "date": "2026-12-15T20:21Z"
-  },
-  {
    "player_name": "Caleb Wilson",
    "team": "Chicago Bulls",
    "status": "Out",
@@ -228,8 +221,8 @@
    "player_name": "Johnny Furphy",
    "team": "Indiana Pacers",
    "status": "Out",
-   "detail": "Furphy (knee) will remain on the inactive list for Wednesday's game against the Warriors.",
-   "date": "2026-12-15T22:28Z"
+   "detail": "Indiana recalled Furphy (knee) from the G League's Noblesville Boom on Wednesday.",
+   "date": "2026-12-16T16:24Z"
   },
   {
    "player_name": "Tyrese Haliburton",
@@ -330,13 +323,6 @@
    "date": "2026-11-07T17:24Z"
   },
   {
-   "player_name": "Nikola Jovic",
-   "team": "Miami Heat",
-   "status": "Day-To-Day",
-   "detail": "Jovic (elbow) is listed as questionable for Wednesday's game against the Grizzlies.",
-   "date": "2026-12-15T23:08Z"
-  },
-  {
    "player_name": "Kasparas Jakucionis",
    "team": "Milwaukee Bucks",
    "status": "Out",
@@ -405,6 +391,13 @@
    "status": "Out",
    "detail": "Edwards underwent a successful arthroscopic procedure on his right knee Thursday, the Timberwolves announced.",
    "date": "2026-10-29T18:33Z"
+  },
+  {
+   "player_name": "AJ Johnson",
+   "team": "New Orleans Pelicans",
+   "status": "Day-To-Day",
+   "detail": "New Orleans recalled Johnson from the G League's Laketown Squadron on Wednesday.",
+   "date": "2026-12-16T17:28Z"
   },
   {
    "player_name": "Karlo Matkovic",
@@ -537,7 +530,7 @@
    "team": "Phoenix Suns",
    "status": "Out",
    "detail": "Kennard (back soreness) is doubtful for Wednesday's game against the Pistons, per Kellan Olson of ArizonaSports.com.",
-   "date": "2026-12-16T16:01Z"
+   "date": "2026-12-16T17:28Z"
   },
   {
    "player_name": "Koa Peat",
@@ -680,13 +673,6 @@
    "date": "2026-12-05T21:34Z"
   },
   {
-   "player_name": "Alex Sarr",
-   "team": "Washington Wizards",
-   "status": "Day-To-Day",
-   "detail": "Sarr (foot) is questionable for Wednesday's game against the Celtics.",
-   "date": "2026-12-15T21:48Z"
-  },
-  {
    "player_name": "Tristan Vukcevic",
    "team": "Washington Wizards",
    "status": "Out",
@@ -708,6 +694,6 @@
    "date": "2026-07-30T20:11Z"
   }
  ],
- "_generated_utc": "2026-12-16T16:20:34Z",
+ "_generated_utc": "2026-12-16T17:33:37Z",
  "source": "espn"
 }
