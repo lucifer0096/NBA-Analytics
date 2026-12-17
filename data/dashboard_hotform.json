@@ -12,9 +12,9 @@
    "team_abbrev": "SA",
    "gp": 27,
    "window": 10,
-   "window_gmsc": 32.12,
-   "season_gmsc": 29.84,
-   "delta": 2.28
+   "window_gmsc": 32.09,
+   "season_gmsc": 29.83,
+   "delta": 2.26
   },
   {
    "player_id": 5041939,
@@ -152,9 +152,9 @@
    "team_abbrev": "ORL",
    "gp": 23,
    "window": 10,
-   "window_gmsc": 20.95,
-   "season_gmsc": 19.83,
-   "delta": 1.12
+   "window_gmsc": 21.02,
+   "season_gmsc": 19.87,
+   "delta": 1.15
   },
   {
    "player_id": 3936299,
@@ -257,6 +257,6 @@
    "delta": -0.03
   }
  ],
- "_generated_utc": "2026-12-17T07:46:58Z",
+ "_generated_utc": "2026-12-17T17:57:24Z",
  "source": "local"
 }
