@@ -92,6 +92,13 @@
    "date": "2026-12-14T22:05Z"
   },
   {
+   "player_name": "Kyrie Irving",
+   "team": "Dallas Mavericks",
+   "status": "Day-To-Day",
+   "detail": "Irving accumulated five points (2-9 FG, 1-6 3Pt), two rebounds and four assists across 20 minutes during Wednesday's 124-118 win over the Nets, although he exited the game with left knee soreness and didn't return.",
+   "date": "2026-12-17T11:54Z"
+  },
+  {
    "player_name": "P.J. Washington",
    "team": "Dallas Mavericks",
    "status": "Out",
@@ -544,7 +551,7 @@
    "team": "Phoenix Suns",
    "status": "Out",
    "detail": "Kennard (back) has been ruled out for Wednesday's game against the Pistons, Duane Rankin of The Arizona Republic reports.",
-   "date": "2026-12-17T11:01Z"
+   "date": "2026-12-17T13:01Z"
   },
   {
    "player_name": "Koa Peat",
@@ -708,6 +715,6 @@
    "date": "2026-07-30T20:11Z"
   }
  ],
- "_generated_utc": "2026-12-17T11:16:16Z",
+ "_generated_utc": "2026-12-17T13:44:10Z",
  "source": "espn"
 }
