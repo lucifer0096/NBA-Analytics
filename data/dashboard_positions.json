@@ -793,8 +793,14 @@
    "team_id": 7
   },
   {
-   "player_id": 3064290,
-   "player_name": "Aaron Gordon",
+   "player_id": 2991139,
+   "player_name": "Kris Dunn",
+   "position": "G",
+   "team_id": 7
+  },
+  {
+   "player_id": 4066648,
+   "player_name": "Rui Hachimura",
    "position": "F",
    "team_id": 7
   },
@@ -835,6 +841,12 @@
    "team_id": 7
   },
   {
+   "player_id": 3936099,
+   "player_name": "Derrick Jones Jr.",
+   "position": "F",
+   "team_id": 7
+  },
+  {
    "player_id": 3936299,
    "player_name": "Jamal Murray",
    "position": "G",
@@ -844,12 +856,6 @@
    "player_id": 4433629,
    "player_name": "Ryan Nembhard",
    "position": "G",
-   "team_id": 7
-  },
-  {
-   "player_id": 4431690,
-   "player_name": "Zeke Nnaji",
-   "position": "F",
    "team_id": 7
   },
   {
@@ -1303,20 +1309,14 @@
    "team_id": 12
   },
   {
-   "player_id": 2991139,
-   "player_name": "Kris Dunn",
-   "position": "G",
-   "team_id": 12
-  },
-  {
    "player_id": 4396907,
    "player_name": "Darius Garland",
    "position": "G",
    "team_id": 12
   },
   {
-   "player_id": 4066648,
-   "player_name": "Rui Hachimura",
+   "player_id": 3064290,
+   "player_name": "Aaron Gordon",
    "position": "F",
    "team_id": 12
   },
@@ -1329,12 +1329,6 @@
   {
    "player_id": 4432170,
    "player_name": "Isaiah Jackson",
-   "position": "F",
-   "team_id": 12
-  },
-  {
-   "player_id": 3936099,
-   "player_name": "Derrick Jones Jr.",
    "position": "F",
    "team_id": 12
   },
@@ -1366,6 +1360,12 @@
    "player_id": 5108024,
    "player_name": "Yanic Konan Niederhauser",
    "position": "C",
+   "team_id": 12
+  },
+  {
+   "player_id": 4431690,
+   "player_name": "Zeke Nnaji",
+   "position": "F",
    "team_id": 12
   },
   {
@@ -3199,6 +3199,6 @@
    "team_id": 27
   }
  ],
- "_generated_utc": "2026-12-14T03:48:03Z",
+ "_generated_utc": "2026-12-17T07:46:37Z",
  "source": "local"
 }
