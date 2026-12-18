@@ -600,7 +600,7 @@
    "team": "Phoenix Suns",
    "status": "Out",
    "detail": "Kennard (back) won't play in Friday's game against the Bucks.",
-   "date": "2026-12-18T10:01Z"
+   "date": "2026-12-18T11:01Z"
   },
   {
    "player_name": "Koa Peat",
@@ -771,6 +771,6 @@
    "date": "2026-07-30T20:11Z"
   }
  ],
- "_generated_utc": "2026-12-18T10:48:30Z",
+ "_generated_utc": "2026-12-18T11:38:54Z",
  "source": "espn"
 }
