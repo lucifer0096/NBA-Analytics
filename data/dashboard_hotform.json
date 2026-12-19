@@ -62,9 +62,9 @@
    "team_abbrev": "LAL",
    "gp": 23,
    "window": 10,
-   "window_gmsc": 23.41,
-   "season_gmsc": 27.4,
-   "delta": -3.99
+   "window_gmsc": 23.44,
+   "season_gmsc": 27.41,
+   "delta": -3.97
   },
   {
    "player_id": 3975,
@@ -162,9 +162,9 @@
    "team_abbrev": "LAL",
    "gp": 21,
    "window": 10,
-   "window_gmsc": 20.84,
-   "season_gmsc": 19.57,
-   "delta": 1.27
+   "window_gmsc": 20.81,
+   "season_gmsc": 19.55,
+   "delta": 1.26
   },
   {
    "player_id": 3112335,
@@ -257,6 +257,6 @@
    "delta": 3.02
   }
  ],
- "_generated_utc": "2026-12-19T06:59:03Z",
+ "_generated_utc": "2026-12-19T17:07:49Z",
  "source": "local"
 }
