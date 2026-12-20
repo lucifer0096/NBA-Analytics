@@ -66,16 +66,16 @@
   {
    "player_name": "Noa Essengue",
    "team": "Chicago Bulls",
-   "status": "Out",
+   "status": "Day-To-Day",
    "detail": "Essengue (pelvic contusion) won't play in Saturday's game against the Mavericks, K.C. Johnson of Chicago Sports Network reports.",
-   "date": "2026-12-19T23:46Z"
+   "date": "2026-12-20T15:27Z"
   },
   {
    "player_name": "Jalen Smith",
    "team": "Chicago Bulls",
-   "status": "Out",
+   "status": "Day-To-Day",
    "detail": "Smith (calf) has been ruled out for Saturday's game against the Mavericks, K.C. Johnson of Chicago Sports Network reports.",
-   "date": "2026-12-19T23:44Z"
+   "date": "2026-12-20T15:26Z"
   },
   {
    "player_name": "Caleb Wilson",
@@ -90,6 +90,13 @@
    "status": "Out",
    "detail": "Tomlin (back) has been ruled out for Tuesday's game against the Spurs.",
    "date": "2026-12-14T22:05Z"
+  },
+  {
+   "player_name": "Kyrie Irving",
+   "team": "Dallas Mavericks",
+   "status": "Day-To-Day",
+   "detail": "Irving (knee) has been ruled out for Saturday's game against the Bulls.",
+   "date": "2026-12-20T15:28Z"
   },
   {
    "player_name": "Sergio de Larrea",
@@ -113,13 +120,6 @@
    "date": "2026-12-18T23:18Z"
   },
   {
-   "player_name": "Kyrie Irving",
-   "team": "Dallas Mavericks",
-   "status": "Out",
-   "detail": "Irving (knee) has been ruled out for Saturday's game against the Bulls.",
-   "date": "2026-12-18T22:56Z"
-  },
-  {
    "player_name": "P.J. Washington",
    "team": "Dallas Mavericks",
    "status": "Out",
@@ -136,9 +136,9 @@
   {
    "player_name": "Trevon Brazile",
    "team": "Denver Nuggets",
-   "status": "Out",
+   "status": "Day-To-Day",
    "detail": "Brazile has been ruled out for Saturday's game against the Lakers due to a right thumb sprain.",
-   "date": "2026-12-19T00:20Z"
+   "date": "2026-12-20T15:30Z"
   },
   {
    "player_name": "Javonte Green",
@@ -309,18 +309,25 @@
    "date": "2026-08-26T20:04Z"
   },
   {
-   "player_name": "Matisse Thybulle",
-   "team": "Los Angeles Lakers",
-   "status": "Out",
-   "detail": "Thybulle (knee) has been ruled out for Saturday's game against the Nuggets, Ryan Ward of SI.com reports.",
-   "date": "2026-12-20T00:41Z"
-  },
-  {
    "player_name": "Adou Thiero",
    "team": "Los Angeles Lakers",
-   "status": "Out",
+   "status": "Day-To-Day",
    "detail": "Thiero (face) is out for Saturday's game against the Nuggets.",
-   "date": "2026-12-20T00:37Z"
+   "date": "2026-12-20T15:30Z"
+  },
+  {
+   "player_name": "Matisse Thybulle",
+   "team": "Los Angeles Lakers",
+   "status": "Day-To-Day",
+   "detail": "Thybulle (knee) has been ruled out for Saturday's game against the Nuggets, Ryan Ward of SI.com reports.",
+   "date": "2026-12-20T15:29Z"
+  },
+  {
+   "player_name": "Luka Doncic",
+   "team": "Los Angeles Lakers",
+   "status": "Day-To-Day",
+   "detail": "Doncic has been ruled out for Saturday's game against the Nuggets due to a right calf contusion, Dave McMenamin of ESPN.com reports.",
+   "date": "2026-12-20T15:29Z"
   },
   {
    "player_name": "Bronny James",
@@ -330,11 +337,11 @@
    "date": "2026-12-19T20:13Z"
   },
   {
-   "player_name": "Luka Doncic",
-   "team": "Los Angeles Lakers",
+   "player_name": "Cameron Boozer",
+   "team": "Memphis Grizzlies",
    "status": "Out",
-   "detail": "Doncic has been ruled out for Saturday's game against the Nuggets due to a right calf contusion, Dave McMenamin of ESPN.com reports.",
-   "date": "2026-12-19T20:10Z"
+   "detail": "Boozer (ankle) has been ruled out for Sunday's game against the Suns.",
+   "date": "2026-12-20T16:03Z"
   },
   {
    "player_name": "Karim Lopez",
@@ -349,13 +356,6 @@
    "status": "Out",
    "detail": "Post (ankle) has been ruled out for Sunday's game against the Suns.",
    "date": "2026-12-19T23:29Z"
-  },
-  {
-   "player_name": "Cameron Boozer",
-   "team": "Memphis Grizzlies",
-   "status": "Out",
-   "detail": "Boozer (ankle) is listed as doubtful for Sunday's game against the Suns.",
-   "date": "2026-12-19T23:26Z"
   },
   {
    "player_name": "Lawson Lovering",
@@ -570,9 +570,9 @@
   {
    "player_name": "Goga Bitadze",
    "team": "Orlando Magic",
-   "status": "Out",
+   "status": "Day-To-Day",
    "detail": "Bitadze exited Saturday's 99-91 loss to the Hawks with a left shoulder strain and did not return, finishing with four points (2-2 FG), 12 rebounds, one assist and two turnovers in 23 minutes.",
-   "date": "2026-12-20T02:47Z"
+   "date": "2026-12-20T15:25Z"
   },
   {
    "player_name": "Noah Penda",
@@ -610,6 +610,20 @@
    "date": "2026-12-11T04:48Z"
   },
   {
+   "player_name": "Dominick Barlow",
+   "team": "Philadelphia 76ers",
+   "status": "Day-To-Day",
+   "detail": "Barlow will come off the bench in Monday's game against the Magic, Kris Rhim reports.",
+   "date": "2026-12-20T17:15Z"
+  },
+  {
+   "player_name": "Joel Embiid",
+   "team": "Philadelphia 76ers",
+   "status": "Day-To-Day",
+   "detail": "Embiid racked up 30 points (11-19 FG, 1-5 3Pt, 7-8 FT), three rebounds, one assist and three steals over 31 minutes during Thursday's 111-108 win over Dallas.",
+   "date": "2026-12-20T17:11Z"
+  },
+  {
    "player_name": "Jabari Walker",
    "team": "Philadelphia 76ers",
    "status": "Day-To-Day",
@@ -628,7 +642,7 @@
    "team": "Phoenix Suns",
    "status": "Out",
    "detail": "Kennard (back) is questionable to play Sunday against the Grizzlies.",
-   "date": "2026-12-20T12:00Z"
+   "date": "2026-12-20T17:11Z"
   },
   {
    "player_name": "Koa Peat",
@@ -820,6 +834,6 @@
    "date": "2026-07-30T20:11Z"
   }
  ],
- "_generated_utc": "2026-12-20T12:49:51Z",
+ "_generated_utc": "2026-12-20T17:22:24Z",
  "source": "espn"
 }
