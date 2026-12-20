@@ -17,6 +17,16 @@
    "delta": 1.48
   },
   {
+   "player_id": 5041939,
+   "player_name": "Cooper Flagg",
+   "team_abbrev": "DAL",
+   "gp": 26,
+   "window": 10,
+   "window_gmsc": 28.98,
+   "season_gmsc": 24.15,
+   "delta": 4.83
+  },
+  {
    "player_id": 4433134,
    "player_name": "Scottie Barnes",
    "team_abbrev": "TOR",
@@ -35,16 +45,6 @@
    "window_gmsc": 26.59,
    "season_gmsc": 27.33,
    "delta": -0.74
-  },
-  {
-   "player_id": 5041939,
-   "player_name": "Cooper Flagg",
-   "team_abbrev": "DAL",
-   "gp": 25,
-   "window": 10,
-   "window_gmsc": 26.39,
-   "season_gmsc": 23.3,
-   "delta": 3.09
   },
   {
    "player_id": 6583,
@@ -75,16 +75,6 @@
    "window_gmsc": 23.31,
    "season_gmsc": 23.38,
    "delta": -0.07
-  },
-  {
-   "player_id": 3936299,
-   "player_name": "Jamal Murray",
-   "team_abbrev": "DEN",
-   "gp": 24,
-   "window": 10,
-   "window_gmsc": 22.23,
-   "season_gmsc": 21.61,
-   "delta": 0.62
   },
   {
    "player_id": 4871144,
@@ -157,34 +147,34 @@
    "delta": 3.77
   },
   {
-   "player_id": 4066457,
-   "player_name": "Austin Reaves",
-   "team_abbrev": "LAL",
-   "gp": 21,
-   "window": 10,
-   "window_gmsc": 20.81,
-   "season_gmsc": 19.55,
-   "delta": 1.26
-  },
-  {
    "player_id": 3112335,
    "player_name": "Nikola Jokic",
    "team_abbrev": "DEN",
-   "gp": 25,
+   "gp": 26,
    "window": 10,
-   "window_gmsc": 20.76,
-   "season_gmsc": 23.29,
-   "delta": -2.53
+   "window_gmsc": 20.73,
+   "season_gmsc": 22.9,
+   "delta": -2.17
   },
   {
-   "player_id": 4683021,
-   "player_name": "Deni Avdija",
-   "team_abbrev": "POR",
+   "player_id": 4066457,
+   "player_name": "Austin Reaves",
+   "team_abbrev": "LAL",
+   "gp": 22,
+   "window": 10,
+   "window_gmsc": 20.65,
+   "season_gmsc": 19.51,
+   "delta": 1.14
+  },
+  {
+   "player_id": 3936299,
+   "player_name": "Jamal Murray",
+   "team_abbrev": "DEN",
    "gp": 25,
    "window": 10,
-   "window_gmsc": 20.32,
-   "season_gmsc": 20.74,
-   "delta": -0.42
+   "window_gmsc": 20.55,
+   "season_gmsc": 21.8,
+   "delta": -1.25
   },
   {
    "player_id": 3908809,
@@ -247,6 +237,16 @@
    "delta": 0.0
   },
   {
+   "player_id": 4683021,
+   "player_name": "Deni Avdija",
+   "team_abbrev": "POR",
+   "gp": 26,
+   "window": 10,
+   "window_gmsc": 18.52,
+   "season_gmsc": 20.45,
+   "delta": -1.93
+  },
+  {
    "player_id": 4845367,
    "player_name": "Stephon Castle",
    "team_abbrev": "SA",
@@ -257,6 +257,6 @@
    "delta": 3.02
   }
  ],
- "_generated_utc": "2026-12-19T17:07:49Z",
+ "_generated_utc": "2026-12-20T07:06:26Z",
  "source": "local"
 }
