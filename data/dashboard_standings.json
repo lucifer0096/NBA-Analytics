@@ -20,16 +20,16 @@
    "team_id": 27,
    "team": "Washington Wizards",
    "conference": "Eastern Conference",
-   "avg_points_against": 115.2,
+   "avg_points_against": 114.7,
    "avg_points_for": 108.8,
-   "differential": -6.4,
-   "games_behind": "11",
+   "differential": -5.9,
+   "games_behind": "10.5",
    "losses": 19,
-   "playoff_seed": 14,
-   "streak": "L1",
-   "win_percent": ".345",
-   "wins": 10,
-   "last_ten": "3-7"
+   "playoff_seed": 13,
+   "streak": "W1",
+   "win_percent": ".367",
+   "wins": 11,
+   "last_ten": "4-6"
   },
   {
    "team_id": 30,
@@ -40,7 +40,7 @@
    "differential": -4.6,
    "games_behind": "10.5",
    "losses": 18,
-   "playoff_seed": 13,
+   "playoff_seed": 14,
    "streak": "W1",
    "win_percent": ".357",
    "wins": 10,
@@ -60,6 +60,21 @@
    "win_percent": ".379",
    "wins": 11,
    "last_ten": "6-4"
+  },
+  {
+   "team_id": 28,
+   "team": "Toronto Raptors",
+   "conference": "Eastern Conference",
+   "avg_points_against": 111.4,
+   "avg_points_for": 111.6,
+   "differential": 0.2,
+   "games_behind": "9",
+   "losses": 17,
+   "playoff_seed": 9,
+   "streak": "L1",
+   "win_percent": ".414",
+   "wins": 12,
+   "last_ten": "4-6"
   },
   {
    "team_id": 4,
@@ -107,21 +122,6 @@
    "last_ten": "4-6"
   },
   {
-   "team_id": 28,
-   "team": "Toronto Raptors",
-   "conference": "Eastern Conference",
-   "avg_points_against": 111.5,
-   "avg_points_for": 111.9,
-   "differential": 0.4,
-   "games_behind": "8.5",
-   "losses": 16,
-   "playoff_seed": 9,
-   "streak": "W2",
-   "win_percent": ".429",
-   "wins": 12,
-   "last_ten": "5-5"
-  },
-  {
    "team_id": 18,
    "team": "New York Knicks",
    "conference": "Eastern Conference",
@@ -155,16 +155,16 @@
    "team_id": 8,
    "team": "Detroit Pistons",
    "conference": "Eastern Conference",
-   "avg_points_against": 107.3,
-   "avg_points_for": 111.0,
-   "differential": 3.7,
-   "games_behind": "4.5",
+   "avg_points_against": 107.6,
+   "avg_points_for": 111.6,
+   "differential": 4.0,
+   "games_behind": "4",
    "losses": 12,
    "playoff_seed": 5,
-   "streak": "L1",
-   "win_percent": ".571",
-   "wins": 16,
-   "last_ten": "4-6"
+   "streak": "W1",
+   "win_percent": ".586",
+   "wins": 17,
+   "last_ten": "5-5"
   },
   {
    "team_id": 1,
@@ -287,6 +287,36 @@
    "last_ten": "2-8"
   },
   {
+   "team_id": 25,
+   "team": "Oklahoma City Thunder",
+   "conference": "Western Conference",
+   "avg_points_against": 111.3,
+   "avg_points_for": 113.4,
+   "differential": 2.1,
+   "games_behind": "9",
+   "losses": 14,
+   "playoff_seed": 9,
+   "streak": "L1",
+   "win_percent": ".517",
+   "wins": 15,
+   "last_ten": "5-5"
+  },
+  {
+   "team_id": 9,
+   "team": "Golden State Warriors",
+   "conference": "Western Conference",
+   "avg_points_against": 113.7,
+   "avg_points_for": 113.4,
+   "differential": -0.3,
+   "games_behind": "9",
+   "losses": 14,
+   "playoff_seed": 10,
+   "streak": "L1",
+   "win_percent": ".517",
+   "wins": 15,
+   "last_ten": "5-5"
+  },
+  {
    "team_id": 21,
    "team": "Phoenix Suns",
    "conference": "Western Conference",
@@ -300,36 +330,6 @@
    "win_percent": ".517",
    "wins": 15,
    "last_ten": "6-4"
-  },
-  {
-   "team_id": 25,
-   "team": "Oklahoma City Thunder",
-   "conference": "Western Conference",
-   "avg_points_against": 110.7,
-   "avg_points_for": 113.3,
-   "differential": 2.6,
-   "games_behind": "8.5",
-   "losses": 13,
-   "playoff_seed": 9,
-   "streak": "W1",
-   "win_percent": ".536",
-   "wins": 15,
-   "last_ten": "5-5"
-  },
-  {
-   "team_id": 9,
-   "team": "Golden State Warriors",
-   "conference": "Western Conference",
-   "avg_points_against": 113.2,
-   "avg_points_for": 113.2,
-   "differential": 0.0,
-   "games_behind": "8.5",
-   "losses": 13,
-   "playoff_seed": 10,
-   "streak": "W1",
-   "win_percent": ".536",
-   "wins": 15,
-   "last_ten": "5-5"
   },
   {
    "team_id": 7,
@@ -347,21 +347,6 @@
    "last_ten": "4-6"
   },
   {
-   "team_id": 6,
-   "team": "Dallas Mavericks",
-   "conference": "Western Conference",
-   "avg_points_against": 111.7,
-   "avg_points_for": 113.7,
-   "differential": 2.0,
-   "games_behind": "7",
-   "losses": 11,
-   "playoff_seed": 6,
-   "streak": "W1",
-   "win_percent": ".593",
-   "wins": 16,
-   "last_ten": "6-4"
-  },
-  {
    "team_id": 22,
    "team": "Portland Trail Blazers",
    "conference": "Western Conference",
@@ -375,6 +360,21 @@
    "win_percent": ".586",
    "wins": 17,
    "last_ten": "4-6"
+  },
+  {
+   "team_id": 6,
+   "team": "Dallas Mavericks",
+   "conference": "Western Conference",
+   "avg_points_against": 111.9,
+   "avg_points_for": 114.3,
+   "differential": 2.4,
+   "games_behind": "6.5",
+   "losses": 11,
+   "playoff_seed": 6,
+   "streak": "W2",
+   "win_percent": ".607",
+   "wins": 17,
+   "last_ten": "6-4"
   },
   {
    "team_id": 29,
@@ -452,6 +452,6 @@
    "last_ten": "8-2"
   }
  ],
- "_generated_utc": "2026-12-22T07:57:56Z",
+ "_generated_utc": "2026-12-23T07:51:34Z",
  "source": "espn"
 }

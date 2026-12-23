@@ -20,11 +20,11 @@
    "player_id": 5041939,
    "player_name": "Cooper Flagg",
    "team_abbrev": "DAL",
-   "gp": 26,
+   "gp": 27,
    "window": 10,
-   "window_gmsc": 28.98,
-   "season_gmsc": 24.15,
-   "delta": 4.83
+   "window_gmsc": 29.33,
+   "season_gmsc": 24.26,
+   "delta": 5.07
   },
   {
    "player_id": 3032977,
@@ -60,11 +60,11 @@
    "player_id": 6583,
    "player_name": "Anthony Davis",
    "team_abbrev": "WSH",
-   "gp": 25,
+   "gp": 26,
    "window": 10,
-   "window_gmsc": 23.82,
-   "season_gmsc": 22.37,
-   "delta": 1.45
+   "window_gmsc": 23.7,
+   "season_gmsc": 22.22,
+   "delta": 1.48
   },
   {
    "player_id": 3975,
@@ -97,16 +97,6 @@
    "delta": 0.87
   },
   {
-   "player_id": 4278073,
-   "player_name": "Shai Gilgeous-Alexander",
-   "team_abbrev": "OKC",
-   "gp": 27,
-   "window": 10,
-   "window_gmsc": 21.73,
-   "season_gmsc": 23.17,
-   "delta": -1.44
-  },
-  {
    "player_id": 3136193,
    "player_name": "Devin Booker",
    "team_abbrev": "PHX",
@@ -115,6 +105,16 @@
    "window_gmsc": 21.42,
    "season_gmsc": 19.33,
    "delta": 2.09
+  },
+  {
+   "player_id": 4278073,
+   "player_name": "Shai Gilgeous-Alexander",
+   "team_abbrev": "OKC",
+   "gp": 28,
+   "window": 10,
+   "window_gmsc": 21.34,
+   "season_gmsc": 23.04,
+   "delta": -1.7
   },
   {
    "player_id": 4432166,
@@ -257,6 +257,6 @@
    "delta": 1.94
   }
  ],
- "_generated_utc": "2026-12-22T07:58:03Z",
+ "_generated_utc": "2026-12-23T07:52:02Z",
  "source": "local"
 }
