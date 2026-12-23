@@ -7007,11 +7007,11 @@
    "team_abbrev": "SAC",
    "games": 24,
    "minutes": 397,
-   "fantasy_points": 339.0,
+   "fantasy_points": 340.0,
    "pts": 86,
-   "reb": 67,
+   "reb": 68,
    "oreb": 15,
-   "dreb": 52,
+   "dreb": 53,
    "ast": 31,
    "stl": 30,
    "blk": 13,
@@ -10535,11 +10535,11 @@
    "team_abbrev": "SAC",
    "games": 11,
    "minutes": 146,
-   "fantasy_points": 99.0,
+   "fantasy_points": 98.0,
    "pts": 51,
-   "reb": 9,
+   "reb": 8,
    "oreb": 3,
-   "dreb": 6,
+   "dreb": 5,
    "ast": 16,
    "stl": 6,
    "blk": 1,
@@ -14030,6 +14030,6 @@
    "ts": null
   }
  ],
- "_generated_utc": "2026-12-23T07:51:35Z",
+ "_generated_utc": "2026-12-23T19:01:29Z",
  "source": "local"
 }
