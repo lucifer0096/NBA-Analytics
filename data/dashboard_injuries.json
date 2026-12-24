@@ -50,18 +50,25 @@
    "date": "2026-12-23T16:32Z"
   },
   {
-   "player_name": "Neemias Queta",
-   "team": "Boston Celtics",
-   "status": "Day-To-Day",
-   "detail": "Queta (right knee contusion) is listed as probable for Wednesday's game against Portland, per Taylor Snow of the Celtics' official site.",
-   "date": "2026-12-22T21:02Z"
-  },
-  {
    "player_name": "Nolan Traore",
    "team": "Brooklyn Nets",
    "status": "Out",
    "detail": "Traore will be re-evaluated in approximately 8-10 weeks due to a right hamstring strain, Michael Scotto of HoopsHype.com reports.",
    "date": "2026-11-23T15:22Z"
+  },
+  {
+   "player_name": "Coby White",
+   "team": "Charlotte Hornets",
+   "status": "Day-To-Day",
+   "detail": "White won't return to Wednesday's game against the Magic due to a left groin injury.",
+   "date": "2026-12-24T01:36Z"
+  },
+  {
+   "player_name": "Grayson Allen",
+   "team": "Charlotte Hornets",
+   "status": "Day-To-Day",
+   "detail": "Allen won't return to Wednesday's game against the Magic due to a right knee injury. He'll finish with zero points (0-4 FG, 0-1 3Pt), one rebound, one assist and one steal in eight minutes.",
+   "date": "2026-12-24T01:33Z"
   },
   {
    "player_name": "Moussa Diabate",
@@ -80,9 +87,16 @@
   {
    "player_name": "Patrick Williams",
    "team": "Chicago Bulls",
-   "status": "Day-To-Day",
-   "detail": "Williams (hamstring) has been downgraded to questionable for Wednesday's game at Miami.",
-   "date": "2026-12-23T16:27Z"
+   "status": "Out",
+   "detail": "Williams (hamstring) has been ruled out for Wednesday's game at Miami.",
+   "date": "2026-12-23T23:20Z"
+  },
+  {
+   "player_name": "Noa Essengue",
+   "team": "Chicago Bulls",
+   "status": "Out",
+   "detail": "Essengue (hip) has been ruled out for Wednesday's game at Miami.",
+   "date": "2026-12-23T23:19Z"
   },
   {
    "player_name": "Caleb Wilson",
@@ -90,13 +104,6 @@
    "status": "Out",
    "detail": "Wilson (hand) has been ruled out for Wednesday's game against Miami.",
    "date": "2026-12-23T16:27Z"
-  },
-  {
-   "player_name": "Noa Essengue",
-   "team": "Chicago Bulls",
-   "status": "Day-To-Day",
-   "detail": "Essengue (hip) has been downgraded to doubtful for Wednesday's game against the Heat.",
-   "date": "2026-12-23T16:24Z"
   },
   {
    "player_name": "Jalen Smith",
@@ -113,13 +120,6 @@
    "date": "2026-12-23T17:26Z"
   },
   {
-   "player_name": "Peyton Watson",
-   "team": "Cleveland Cavaliers",
-   "status": "Day-To-Day",
-   "detail": "Watson (back) is listed as questionable for Wednesday's game against the Wizards.",
-   "date": "2026-12-22T22:07Z"
-  },
-  {
    "player_name": "Nae'Qwan Tomlin",
    "team": "Cleveland Cavaliers",
    "status": "Out",
@@ -130,15 +130,29 @@
    "player_name": "Tarik Biberovic",
    "team": "Dallas Mavericks",
    "status": "Out",
-   "detail": "Biberovic (heel) is listed as out for Tuesday's game against the Warriors.",
-   "date": "2026-12-22T20:43Z"
+   "detail": "Biberovic (heel) has been ruled out for Wednesday's game against the Kings.",
+   "date": "2026-12-24T02:50Z"
+  },
+  {
+   "player_name": "Naji Marshall",
+   "team": "Dallas Mavericks",
+   "status": "Out",
+   "detail": "Marshall (shoulder) has been ruled out for Wednesday's game against the Kings.",
+   "date": "2026-12-24T02:48Z"
+  },
+  {
+   "player_name": "Tobi Lawal",
+   "team": "Dallas Mavericks",
+   "status": "Out",
+   "detail": "Lawal (ankle) has been ruled out for Wednesday's game against the Kings.",
+   "date": "2026-12-23T23:36Z"
   },
   {
    "player_name": "Jett Howard",
    "team": "Dallas Mavericks",
    "status": "Out",
-   "detail": "Howard (knee) will remain on the inactive list for Tuesday's game against the Warriors.",
-   "date": "2026-12-22T00:36Z"
+   "detail": "Howard (knee) has been ruled out for Wednesday's game against the Kings.",
+   "date": "2026-12-23T21:07Z"
   },
   {
    "player_name": "Kyrie Irving",
@@ -190,32 +204,11 @@
    "date": "2026-11-24T18:33Z"
   },
   {
-   "player_name": "Al Horford",
-   "team": "Golden State Warriors",
-   "status": "Day-To-Day",
-   "detail": "Horford (back) is out for Tuesday's game against the Mavericks.",
-   "date": "2026-12-23T15:01Z"
-  },
-  {
-   "player_name": "Stephen Curry",
-   "team": "Golden State Warriors",
-   "status": "Day-To-Day",
-   "detail": "Curry (elbow) is out for Tuesday's game against the Mavericks, per Brett Siegel of ClutchPoints.com.",
-   "date": "2026-12-23T15:01Z"
-  },
-  {
    "player_name": "De'Anthony Melton",
    "team": "Golden State Warriors",
    "status": "Out",
-   "detail": "Melton (knee) has been ruled out for Tuesday's game against the Mavericks.",
-   "date": "2026-12-23T02:39Z"
-  },
-  {
-   "player_name": "Draymond Green",
-   "team": "Golden State Warriors",
-   "status": "Out",
-   "detail": "Green (left abdominal injury management) is out for Tuesday's game against the Mavericks.",
-   "date": "2026-12-22T20:23Z"
+   "detail": "Melton (left knee injury management) is out for Wednesday's game against the Clippers.",
+   "date": "2026-12-23T20:54Z"
   },
   {
    "player_name": "Moses Moody",
@@ -239,20 +232,6 @@
    "date": "2026-11-06T21:26Z"
   },
   {
-   "player_name": "Marcus Smart",
-   "team": "Houston Rockets",
-   "status": "Day-To-Day",
-   "detail": "Smart (back) is questionable for Wednesday's game against the 76ers.",
-   "date": "2026-12-22T20:51Z"
-  },
-  {
-   "player_name": "Tari Eason",
-   "team": "Houston Rockets",
-   "status": "Day-To-Day",
-   "detail": "Eason (right big toe inflammation) is questionable for Wednesday's game against the 76ers.",
-   "date": "2026-12-22T20:41Z"
-  },
-  {
    "player_name": "Jabari Smith Jr.",
    "team": "Houston Rockets",
    "status": "Out",
@@ -260,32 +239,11 @@
    "date": "2026-12-22T17:27Z"
   },
   {
-   "player_name": "T.J. McConnell",
-   "team": "Indiana Pacers",
-   "status": "Day-To-Day",
-   "detail": "McConnell (hamstring) is listed as questionable for Wednesday's game in Phoenix.",
-   "date": "2026-12-23T00:13Z"
-  },
-  {
-   "player_name": "Johnny Furphy",
-   "team": "Indiana Pacers",
-   "status": "Day-To-Day",
-   "detail": "Furphy (knee) is listed as questionable for Wednesday's game against the Suns.",
-   "date": "2026-12-23T00:10Z"
-  },
-  {
    "player_name": "Braden Smith",
    "team": "Indiana Pacers",
-   "status": "Day-To-Day",
+   "status": "Out",
    "detail": "Smith (illness) is listed as questionable for Wednesday's game against the Suns.",
-   "date": "2026-12-23T00:05Z"
-  },
-  {
-   "player_name": "Ivica Zubac",
-   "team": "Indiana Pacers",
-   "status": "Day-To-Day",
-   "detail": "Zubac is questionable to face the Suns on Wednesday due to left ankle soreness.",
-   "date": "2026-12-23T00:03Z"
+   "date": "2026-12-24T01:04Z"
   },
   {
    "player_name": "Tyrese Haliburton",
@@ -309,18 +267,18 @@
    "date": "2026-10-28T21:41Z"
   },
   {
+   "player_name": "Keaton Wagler",
+   "team": "LA Clippers",
+   "status": "Out",
+   "detail": "Head coach Tyronn Lue said that Wagler is day-to-day due to groin soreness, Tomer Azarly of ClutchPoints.com reports.",
+   "date": "2026-12-24T01:47Z"
+  },
+  {
    "player_name": "Isaiah Jackson",
    "team": "LA Clippers",
    "status": "Out",
    "detail": "Jackson (illness) has been ruled out for Wednesday's game against the Warriors, NBA writer Justin Russo reports.",
    "date": "2026-12-23T01:07Z"
-  },
-  {
-   "player_name": "Keaton Wagler",
-   "team": "LA Clippers",
-   "status": "Out",
-   "detail": "Wagler (groin) has been ruled out for Wednesday's game against the Warriors, NBA writer Justin Russo reports.",
-   "date": "2026-12-23T01:04Z"
   },
   {
    "player_name": "Bradley Beal",
@@ -337,31 +295,17 @@
    "date": "2026-08-26T20:04Z"
   },
   {
-   "player_name": "Adou Thiero",
+   "player_name": "Luka Doncic",
    "team": "Los Angeles Lakers",
    "status": "Day-To-Day",
-   "detail": "Thiero (face) is questionable for Wednesday's game versus the Nuggets.",
-   "date": "2026-12-23T01:06Z"
-  },
-  {
-   "player_name": "Jaylen Wells",
-   "team": "Memphis Grizzlies",
-   "status": "Day-To-Day",
-   "detail": "Wells (neck) is doubtful for Wednesday's game against the Raptors.",
-   "date": "2026-12-22T23:11Z"
+   "detail": "Dave McMenamin of ESPN.com reports that no medical imaging is expected to be necessary for Doncic after he left Wednesday's game with a right quad contusion, per a source familiar with the injury.",
+   "date": "2026-12-24T05:47Z"
   },
   {
    "player_name": "Quinten Post",
    "team": "Memphis Grizzlies",
    "status": "Out",
    "detail": "Post (ankle) has been ruled out for Wednesday's game against the Raptors.",
-   "date": "2026-12-22T23:08Z"
-  },
-  {
-   "player_name": "Cedric Coward",
-   "team": "Memphis Grizzlies",
-   "status": "Day-To-Day",
-   "detail": "Coward (neck) is questionable for Wednesday's game against the Raptors.",
    "date": "2026-12-22T23:08Z"
   },
   {
@@ -400,11 +344,18 @@
    "date": "2026-11-07T17:24Z"
   },
   {
+   "player_name": "Nate Ament",
+   "team": "Milwaukee Bucks",
+   "status": "Out",
+   "detail": "Ament (back) has been ruled out for Wednesday's meeting with Minnesota, Cameron Ezeir of CBS 58 News reports.",
+   "date": "2026-12-24T00:00Z"
+  },
+  {
    "player_name": "Tyler Herro",
    "team": "Milwaukee Bucks",
    "status": "Out",
-   "detail": "Herro (back) is listed as questionable for Wednesday's game against the Timberwolves.",
-   "date": "2026-12-22T22:55Z"
+   "detail": "Herro (lumbar spine spasm) is out for Wednesday's game against the Timberwolves.",
+   "date": "2026-12-23T19:07Z"
   },
   {
    "player_name": "Caris LeVert",
@@ -421,13 +372,6 @@
    "date": "2026-12-22T22:51Z"
   },
   {
-   "player_name": "Nate Ament",
-   "team": "Milwaukee Bucks",
-   "status": "Day-To-Day",
-   "detail": "Ament is questionable for Wednesday's game against the Timberwolves due to a lumbar spine spasm.",
-   "date": "2026-12-22T22:48Z"
-  },
-  {
    "player_name": "Myles Turner",
    "team": "Milwaukee Bucks",
    "status": "Out",
@@ -440,13 +384,6 @@
    "status": "Out",
    "detail": "Shannon (wrist) has been ruled out for Wednesday's game against Milwaukee, according to the Timberwolves' official injury report.",
    "date": "2026-12-23T17:14Z"
-  },
-  {
-   "player_name": "Bones Hyland",
-   "team": "Minnesota Timberwolves",
-   "status": "Day-To-Day",
-   "detail": "Hyland (ankle) is questionable for Wednesday's game in Milwaukee.",
-   "date": "2026-12-22T22:59Z"
   },
   {
    "player_name": "Anthony Edwards",
@@ -505,13 +442,6 @@
    "date": "2026-12-22T22:18Z"
   },
   {
-   "player_name": "Jalen Brunson",
-   "team": "New York Knicks",
-   "status": "Day-To-Day",
-   "detail": "Brunson (wrist) is Ian Begley of SportsNet New York for Wednesday's game against the Jazz.",
-   "date": "2026-12-22T22:11Z"
-  },
-  {
    "player_name": "Mohamed Diawara",
    "team": "New York Knicks",
    "status": "Out",
@@ -528,16 +458,16 @@
   {
    "player_name": "Jaylin Williams",
    "team": "Oklahoma City Thunder",
-   "status": "Day-To-Day",
-   "detail": "Williams (back) is out for Tuesday's game against the Pistons.",
-   "date": "2026-12-23T15:01Z"
+   "status": "Out",
+   "detail": "Williams (illness) is out for Wednesday's game against the Pelicans, per Rylan Stiles of SI.com.",
+   "date": "2026-12-23T19:35Z"
   },
   {
    "player_name": "Alex Caruso",
    "team": "Oklahoma City Thunder",
    "status": "Out",
-   "detail": "Caruso (ankle) has been ruled out for Tuesday's game against Detroit.",
-   "date": "2026-12-21T23:08Z"
+   "detail": "Caruso (ankle) is out for Wednesday's game against the Pelicans, per Clemente Almanza of USA Today.",
+   "date": "2026-12-23T19:33Z"
   },
   {
    "player_name": "Ajay Mitchell",
@@ -624,13 +554,6 @@
    "date": "2026-12-11T04:48Z"
   },
   {
-   "player_name": "Rayan Rupert",
-   "team": "Philadelphia 76ers",
-   "status": "Day-To-Day",
-   "detail": "Rupert (personal) has been upgraded to probable for Wednesday's game against Houston.",
-   "date": "2026-12-23T17:06Z"
-  },
-  {
    "player_name": "LeBron James",
    "team": "Philadelphia 76ers",
    "status": "Out",
@@ -652,32 +575,25 @@
    "date": "2026-10-06T19:17Z"
   },
   {
-   "player_name": "Miles Bridges",
-   "team": "Phoenix Suns",
-   "status": "Day-To-Day",
-   "detail": "Bridges (foot/ankle) is listed as questionable for Wednesday's game versus Indiana.",
-   "date": "2026-12-23T17:16Z"
-  },
-  {
    "player_name": "Dillon Brooks",
    "team": "Phoenix Suns",
    "status": "Out",
-   "detail": "Brooks (knee) has been ruled out for Wednesday's game against the Pacers.",
-   "date": "2026-12-23T00:20Z"
+   "detail": "Brooks remains week-to-week in his recovery from a left knee strain, Hayden Cilley of ClutchPoints.com reports.",
+   "date": "2026-12-24T00:34Z"
   },
   {
    "player_name": "Koa Peat",
    "team": "Phoenix Suns",
    "status": "Out",
-   "detail": "Peat (ankle) has been ruled out for Wednesday's game against Pacers.",
-   "date": "2026-12-23T00:20Z"
+   "detail": "Peat (ankle) remains week-to-week in his recover from a left ankle boney edema, Hayden Cilley of ClutchPoints.com reports.",
+   "date": "2026-12-24T00:29Z"
   },
   {
    "player_name": "Collin Gillespie",
    "team": "Phoenix Suns",
    "status": "Out",
-   "detail": "Gillespie (ankle) is questionable for Wednesday's game against the Pacers.",
-   "date": "2026-12-23T00:19Z"
+   "detail": "Gillespie (ankle) won't suit up for Wednesday's game versus the Pacers, Dustin Dopirak of The Indianapolis Star reports.",
+   "date": "2026-12-24T00:23Z"
   },
   {
    "player_name": "Mark Williams",
@@ -692,13 +608,6 @@
    "status": "Out",
    "detail": "Morant (nose) is out for Wednesday's game against the Celtics.",
    "date": "2026-12-23T18:19Z"
-  },
-  {
-   "player_name": "Robert Williams III",
-   "team": "Portland Trail Blazers",
-   "status": "Day-To-Day",
-   "detail": "Williams (knee) is questionable for Wednesday's game in Boston.",
-   "date": "2026-12-22T22:10Z"
   },
   {
    "player_name": "Damian Lillard",
@@ -722,32 +631,18 @@
    "date": "2026-08-24T20:23Z"
   },
   {
-   "player_name": "Leaky Black",
-   "team": "Sacramento Kings",
-   "status": "Day-To-Day",
-   "detail": "Black (ankle) is listed as doubtful for Wednesday's game against Dallas.",
-   "date": "2026-12-23T01:25Z"
-  },
-  {
-   "player_name": "Domantas Sabonis",
-   "team": "Sacramento Kings",
-   "status": "Day-To-Day",
-   "detail": "Sabonis (thigh) is listed as questionable for Wednesday's game against Dallas.",
-   "date": "2026-12-23T01:21Z"
-  },
-  {
    "player_name": "Keegan Murray",
    "team": "Sacramento Kings",
    "status": "Out",
-   "detail": "Murray (ankle) has been ruled out for Wednesday's game against the Mavericks.",
-   "date": "2026-12-23T01:21Z"
+   "detail": "Murray will miss at least one more week as he continues to recover from a left ankle injury, Sean Cunningham of Fox 40 Sacramento reports.",
+   "date": "2026-12-24T01:01Z"
   },
   {
-   "player_name": "Daeqwon Plowden",
+   "player_name": "Leaky Black",
    "team": "Sacramento Kings",
-   "status": "Day-To-Day",
-   "detail": "Plowden is questionable to play Wednesday against the Mavs due to left shoulder soreness.",
-   "date": "2026-12-23T01:20Z"
+   "status": "Out",
+   "detail": "Black (ankle) is listed as out for Wednesday's game against Dallas.",
+   "date": "2026-12-23T21:22Z"
   },
   {
    "player_name": "Ben Simmons",
@@ -785,11 +680,18 @@
    "date": "2026-12-10T16:22Z"
   },
   {
+   "player_name": "Jamison Battle",
+   "team": "Toronto Raptors",
+   "status": "Out",
+   "detail": "Battle (ankle) is out for Wednesday's game in Memphis, Vivek Jacob of the Raptors' official site reports.",
+   "date": "2026-12-23T23:40Z"
+  },
+  {
    "player_name": "Jakob Poeltl",
    "team": "Toronto Raptors",
-   "status": "Day-To-Day",
-   "detail": "Poeltl (oblique) has been ruled out for Tuesday's game against the Wizards, Blake Murphy of Sportsnet.ca reports.",
-   "date": "2026-12-23T15:00Z"
+   "status": "Out",
+   "detail": "Poeltl (oblique) has been ruled out for Wednesday's game at Memphis, Vivek Jacob of the Raptors' official site reports.",
+   "date": "2026-12-23T23:39Z"
   },
   {
    "player_name": "Trayce Jackson-Davis",
@@ -829,9 +731,9 @@
   {
    "player_name": "Anthony Davis",
    "team": "Washington Wizards",
-   "status": "Day-To-Day",
-   "detail": "Davis (back) is listed as questionable for Wednesday's game against Cleveland.",
-   "date": "2026-12-23T17:34Z"
+   "status": "Out",
+   "detail": "Davis (back) has been ruled out for Wednesday's game against Cleveland.",
+   "date": "2026-12-23T23:01Z"
   },
   {
    "player_name": "Tristan Vukcevic",
@@ -855,6 +757,6 @@
    "date": "2026-07-30T20:11Z"
   }
  ],
- "_generated_utc": "2026-12-23T19:01:29Z",
+ "_generated_utc": "2026-12-24T07:53:22Z",
  "source": "espn"
 }
