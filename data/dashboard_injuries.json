@@ -267,6 +267,13 @@
    "date": "2026-10-28T21:41Z"
   },
   {
+   "player_name": "Darius Garland",
+   "team": "LA Clippers",
+   "status": "Day-To-Day",
+   "detail": "Garland (ankle) appeared to tweak his ankle during Wednesday's 114-109 win over the Warriors, Farbod Esnaashari of SI.com reports.",
+   "date": "2026-12-24T15:59Z"
+  },
+  {
    "player_name": "Keaton Wagler",
    "team": "LA Clippers",
    "status": "Out",
@@ -391,13 +398,6 @@
    "status": "Out",
    "detail": "Edwards (knee) has been ruled out for Monday's game against the Suns.",
    "date": "2026-12-20T22:56Z"
-  },
-  {
-   "player_name": "Donte DiVincenzo",
-   "team": "Minnesota Timberwolves",
-   "status": "Out",
-   "detail": "Head coach Chris Finch said DiVincenzo (Achilles) was a full participant in Sunday's practice, Jack Azoulay-Haron of ClutchPoints.com reports.",
-   "date": "2026-12-20T18:24Z"
   },
   {
    "player_name": "Joan Beringer",
@@ -757,6 +757,6 @@
    "date": "2026-07-30T20:11Z"
   }
  ],
- "_generated_utc": "2026-12-24T07:53:22Z",
+ "_generated_utc": "2026-12-24T18:46:35Z",
  "source": "espn"
 }
