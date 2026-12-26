@@ -1813,12 +1813,6 @@
    "team_id": 15
   },
   {
-   "player_id": 4277843,
-   "player_name": "Gary Trent Jr.",
-   "position": "G",
-   "team_id": 15
-  },
-  {
    "player_id": 3133628,
    "player_name": "Myles Turner",
    "position": "C",
@@ -3199,6 +3193,6 @@
    "team_id": 27
   }
  ],
- "_generated_utc": "2026-12-21T07:53:38Z",
+ "_generated_utc": "2026-12-26T07:50:08Z",
  "source": "local"
 }

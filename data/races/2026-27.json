@@ -13563,6 +13563,321 @@
      }
     ]
    }
+  },
+  {
+   "date": "2026-12-26",
+   "races": {
+    "mvp": [
+     {
+      "player_id": 5104157,
+      "player_name": "Victor Wembanyama",
+      "rank": 1,
+      "score": 26.96
+     },
+     {
+      "player_id": 3945274,
+      "player_name": "Luka Doncic",
+      "rank": 2,
+      "score": 24.25
+     },
+     {
+      "player_id": 3032977,
+      "player_name": "Giannis Antetokounmpo",
+      "rank": 3,
+      "score": 23.05
+     },
+     {
+      "player_id": 5041939,
+      "player_name": "Cooper Flagg",
+      "rank": 4,
+      "score": 21.09
+     },
+     {
+      "player_id": 4871144,
+      "player_name": "Alperen Sengun",
+      "rank": 5,
+      "score": 20.05
+     },
+     {
+      "player_id": 4065648,
+      "player_name": "Jayson Tatum",
+      "rank": 6,
+      "score": 19.48
+     },
+     {
+      "player_id": 3112335,
+      "player_name": "Nikola Jokic",
+      "rank": 7,
+      "score": 19.09
+     },
+     {
+      "player_id": 4278073,
+      "player_name": "Shai Gilgeous-Alexander",
+      "rank": 8,
+      "score": 18.9
+     },
+     {
+      "player_id": 3975,
+      "player_name": "Stephen Curry",
+      "rank": 9,
+      "score": 18.33
+     },
+     {
+      "player_id": 3936299,
+      "player_name": "Jamal Murray",
+      "rank": 10,
+      "score": 18.24
+     }
+    ],
+    "dpoy": [
+     {
+      "player_id": 5104157,
+      "player_name": "Victor Wembanyama",
+      "rank": 1,
+      "score": 4.81
+     },
+     {
+      "player_id": 4869342,
+      "player_name": "Dyson Daniels",
+      "rank": 2,
+      "score": 2.8
+     },
+     {
+      "player_id": 5041939,
+      "player_name": "Cooper Flagg",
+      "rank": 3,
+      "score": 2.64
+     },
+     {
+      "player_id": 4684742,
+      "player_name": "Ausar Thompson",
+      "rank": 4,
+      "score": 2.55
+     },
+     {
+      "player_id": 4433136,
+      "player_name": "Walker Kessler",
+      "rank": 5,
+      "score": 2.54
+     },
+     {
+      "player_id": 5093267,
+      "player_name": "Collin Murray-Boyles",
+      "rank": 6,
+      "score": 2.51
+     },
+     {
+      "player_id": 3907498,
+      "player_name": "Matisse Thybulle",
+      "rank": 7,
+      "score": 2.39
+     },
+     {
+      "player_id": 5105565,
+      "player_name": "Donovan Clingan",
+      "rank": 8,
+      "score": 2.32
+     },
+     {
+      "player_id": 4433134,
+      "player_name": "Scottie Barnes",
+      "rank": 9,
+      "score": 2.2
+     },
+     {
+      "player_id": 4431671,
+      "player_name": "Jaden McDaniels",
+      "rank": 10,
+      "score": 2.14
+     }
+    ],
+    "sixth_man": [
+     {
+      "player_id": 3995,
+      "player_name": "Jrue Holiday",
+      "rank": 1,
+      "score": 17.0
+     },
+     {
+      "player_id": 4397136,
+      "player_name": "Saddiq Bey",
+      "rank": 2,
+      "score": 16.38
+     },
+     {
+      "player_id": 4066354,
+      "player_name": "Payton Pritchard",
+      "rank": 3,
+      "score": 16.36
+     },
+     {
+      "player_id": 4432847,
+      "player_name": "Terrence Shannon Jr.",
+      "rank": 4,
+      "score": 15.96
+     },
+     {
+      "player_id": 4702382,
+      "player_name": "Tristan da Silva",
+      "rank": 5,
+      "score": 15.71
+     },
+     {
+      "player_id": 4397183,
+      "player_name": "Aaron Wiggins",
+      "rank": 6,
+      "score": 15.61
+     },
+     {
+      "player_id": 4395626,
+      "player_name": "Tre Jones",
+      "rank": 7,
+      "score": 15.43
+     },
+     {
+      "player_id": 4592492,
+      "player_name": "Bones Hyland",
+      "rank": 8,
+      "score": 15.12
+     },
+     {
+      "player_id": 4397014,
+      "player_name": "Quentin Grimes",
+      "rank": 9,
+      "score": 14.86
+     },
+     {
+      "player_id": 5174983,
+      "player_name": "Aday Mara",
+      "rank": 10,
+      "score": 14.81
+     }
+    ],
+    "mip": [
+     {
+      "player_id": 5041939,
+      "player_name": "Cooper Flagg",
+      "rank": 1,
+      "score": 7.24
+     },
+     {
+      "player_id": 3975,
+      "player_name": "Stephen Curry",
+      "rank": 2,
+      "score": 6.41
+     },
+     {
+      "player_id": 4592492,
+      "player_name": "Bones Hyland",
+      "rank": 3,
+      "score": 6.04
+     },
+     {
+      "player_id": 3448,
+      "player_name": "Brook Lopez",
+      "rank": 4,
+      "score": 5.42
+     },
+     {
+      "player_id": 4433134,
+      "player_name": "Scottie Barnes",
+      "rank": 5,
+      "score": 5.08
+     },
+     {
+      "player_id": 4683750,
+      "player_name": "Jordan Hawkins",
+      "rank": 6,
+      "score": 4.55
+     },
+     {
+      "player_id": 5104157,
+      "player_name": "Victor Wembanyama",
+      "rank": 7,
+      "score": 4.23
+     },
+     {
+      "player_id": 4871144,
+      "player_name": "Alperen Sengun",
+      "rank": 8,
+      "score": 3.9
+     },
+     {
+      "player_id": 4432847,
+      "player_name": "Terrence Shannon Jr.",
+      "rank": 9,
+      "score": 3.85
+     },
+     {
+      "player_id": 2990984,
+      "player_name": "Buddy Hield",
+      "rank": 10,
+      "score": 3.59
+     }
+    ],
+    "roy": [
+     {
+      "player_id": 5142620,
+      "player_name": "Darius Acuff Jr.",
+      "rank": 1,
+      "score": 15.62
+     },
+     {
+      "player_id": 5175737,
+      "player_name": "Yaxel Lendeborg",
+      "rank": 2,
+      "score": 14.95
+     },
+     {
+      "player_id": 5041935,
+      "player_name": "Cameron Boozer",
+      "rank": 3,
+      "score": 13.63
+     },
+     {
+      "player_id": 5174983,
+      "player_name": "Aday Mara",
+      "rank": 4,
+      "score": 12.94
+     },
+     {
+      "player_id": 5142718,
+      "player_name": "AJ Dybantsa",
+      "rank": 5,
+      "score": 12.88
+     },
+     {
+      "player_id": 5041955,
+      "player_name": "Darryn Peterson",
+      "rank": 6,
+      "score": 11.91
+     },
+     {
+      "player_id": 5082206,
+      "player_name": "Brayden Burries",
+      "rank": 7,
+      "score": 10.69
+     },
+     {
+      "player_id": 5101761,
+      "player_name": "Mikel Brown Jr.",
+      "rank": 8,
+      "score": 9.65
+     },
+     {
+      "player_id": 5254165,
+      "player_name": "Keaton Wagler",
+      "rank": 9,
+      "score": 7.72
+     },
+     {
+      "player_id": 5041951,
+      "player_name": "Meleek Thomas",
+      "rank": 10,
+      "score": 7.72
+     }
+    ]
+   }
   }
  ]
 }
