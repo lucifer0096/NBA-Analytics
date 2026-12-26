@@ -167,3 +167,16 @@ The investigation log (ESPN WAF blocking User-Agents, the standings link-stub, t
 - Injury/outcome signal: same lesson as FPL-Analytics: the gap to naive baselines concentrates in did-not-play rows, where historical stats can't see a coach's game-time decision. A real availability feed is the lever, not more box-score history.
 - Retrain once 2026-27 box scores accumulate (validation window deliberately fixed at 2024-25 so early-season re-runs stay comparable).
 - Wire `predict.project_upcoming()` into a dashboard surface again (the Projections tab was replaced by the Awards Ladder; the daily refresh still calls `refresh_projections()`, which writes the rolling 21-day window once the schedule has games inside it), or surface it as another Home tab once 2026-27 games give it something current to project.
+
+## Credits / Inspiration
+
+Some roadmap items were inspired by projects shared on
+[AI Lounge](https://ai.lounge.ai) (reviewed Dec 2026). Inspiration for
+planned features only — no code was copied.
+
+- Sports Probabilities MCP by Elio Govea — ELO win probabilities, backtest
+  engine, Kelly sizing and Brier calibration, distributed via MCP/API. The
+  calibration, Kelly calculator, API/MCP exposure and optimizer-backtest
+  roadmap items came from that example.
+- deepshot by Francesco — a well-starred open-source NBA prediction project;
+  a reminder that distribution and a public track record matter.
