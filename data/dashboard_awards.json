@@ -26455,7 +26455,7 @@
      "fg3a": 129,
      "ftm": 50,
      "fta": 60,
-     "plus_minus": 183,
+     "plus_minus": 182,
      "pf": 113
     },
     {
@@ -26479,7 +26479,7 @@
      "fg3a": 126,
      "ftm": 73,
      "fta": 116,
-     "plus_minus": 119,
+     "plus_minus": 114,
      "pf": 89
     },
     {
@@ -26503,7 +26503,7 @@
      "fg3a": 4,
      "ftm": 74,
      "fta": 167,
-     "plus_minus": 74,
+     "plus_minus": 77,
      "pf": 69
     },
     {
@@ -26512,7 +26512,7 @@
      "team_abbrev": "MIN",
      "gp": 25,
      "starts": 25,
-     "minutes": 744,
+     "minutes": 740,
      "pts": 479,
      "reb": 110,
      "oreb": 19,
@@ -26527,7 +26527,7 @@
      "fg3a": 234,
      "ftm": 42,
      "fta": 52,
-     "plus_minus": 161,
+     "plus_minus": 162,
      "pf": 88
     },
     {
@@ -26671,7 +26671,7 @@
      "fg3a": 159,
      "ftm": 56,
      "fta": 66,
-     "plus_minus": 148,
+     "plus_minus": 142,
      "pf": 92
     },
     {
@@ -26680,7 +26680,7 @@
      "team_abbrev": "MIN",
      "gp": 17,
      "starts": 1,
-     "minutes": 238,
+     "minutes": 242,
      "pts": 71,
      "reb": 36,
      "oreb": 14,
@@ -26695,7 +26695,7 @@
      "fg3a": 39,
      "ftm": 12,
      "fta": 20,
-     "plus_minus": 24,
+     "plus_minus": 19,
      "pf": 22
     },
     {
@@ -29754,9 +29754,9 @@
      "starts": 31,
      "minutes": 868,
      "pts": 484,
-     "reb": 149,
+     "reb": 150,
      "oreb": 24,
-     "dreb": 125,
+     "dreb": 126,
      "ast": 65,
      "stl": 14,
      "blk": 33,
@@ -29826,9 +29826,9 @@
      "starts": 29,
      "minutes": 832,
      "pts": 301,
-     "reb": 194,
+     "reb": 193,
      "oreb": 34,
-     "dreb": 160,
+     "dreb": 159,
      "ast": 257,
      "stl": 14,
      "blk": 14,
@@ -33199,7 +33199,7 @@
      "fg3a": 132,
      "ftm": 40,
      "fta": 75,
-     "plus_minus": -153,
+     "plus_minus": -150,
      "pf": 49
     },
     {
@@ -33295,7 +33295,7 @@
      "fg3a": 124,
      "ftm": 77,
      "fta": 101,
-     "plus_minus": -181,
+     "plus_minus": -182,
      "pf": 78
     },
     {
@@ -33415,7 +33415,7 @@
      "fg3a": 154,
      "ftm": 34,
      "fta": 43,
-     "plus_minus": -144,
+     "plus_minus": -139,
      "pf": 79
     },
     {
@@ -34708,7 +34708,7 @@
      "fgm": 33,
      "fga": 93,
      "fg3m": 24,
-     "fg3a": 71,
+     "fg3a": 72,
      "ftm": 4,
      "fta": 7,
      "plus_minus": -41,
@@ -77064,7 +77064,7 @@
       "gp": 25,
       "total": 87,
       "per_game": 3.5,
-      "mpg": 29.8,
+      "mpg": 29.6,
       "ppg": 19.2,
       "rpg": 4.4,
       "apg": 6.4,
@@ -77466,6 +77466,6 @@
   "2011-12": 990,
   "2010-11": 1230
  },
- "_generated_utc": "2026-12-27T07:48:05Z",
+ "_generated_utc": "2026-12-27T18:06:43Z",
  "source": "local"
 }

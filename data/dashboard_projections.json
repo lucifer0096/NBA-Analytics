@@ -4185,7 +4185,7 @@
    "opponent_id": 9,
    "is_home": false,
    "position": "G",
-   "projected_points": 41.2527626725,
+   "projected_points": 41.2641358375,
    "naive_points": 46.2
   },
   {
@@ -4471,7 +4471,7 @@
    "opponent_id": 9,
    "is_home": false,
    "position": "G",
-   "projected_points": 10.9277284244,
+   "projected_points": 10.9129644476,
    "naive_points": 10.0
   },
   {
@@ -6967,7 +6967,7 @@
    "opponent_id": 7,
    "is_home": false,
    "position": "G",
-   "projected_points": 40.6173377722,
+   "projected_points": 40.6287109371,
    "naive_points": 46.2
   },
   {
@@ -7227,7 +7227,7 @@
    "opponent_id": 7,
    "is_home": false,
    "position": "G",
-   "projected_points": 10.3438840774,
+   "projected_points": 10.3291201006,
    "naive_points": 10.0
   },
   {
@@ -7526,8 +7526,8 @@
    "opponent_id": 1,
    "is_home": false,
    "position": "G",
-   "projected_points": 32.4173611671,
-   "naive_points": 34.6
+   "projected_points": 32.2672211883,
+   "naive_points": 34.4
   },
   {
    "game_id": "401910213",
@@ -7686,6 +7686,19 @@
    "naive_points": 19.6
   },
   {
+   "game_id": "401910211",
+   "date": "2026-12-30T00:00Z",
+   "season": "2026-27",
+   "player_id": 4711294,
+   "player_name": "Matas Buzelis",
+   "team_id": 4,
+   "opponent_id": 1,
+   "is_home": false,
+   "position": "F",
+   "projected_points": 24.8952325572,
+   "naive_points": 27.6
+  },
+  {
    "game_id": "401910213",
    "date": "2026-12-30T00:00Z",
    "season": "2026-27",
@@ -7697,19 +7710,6 @@
    "position": "G",
    "projected_points": 24.8599270847,
    "naive_points": 22.6
-  },
-  {
-   "game_id": "401910211",
-   "date": "2026-12-30T00:00Z",
-   "season": "2026-27",
-   "player_id": 4711294,
-   "player_name": "Matas Buzelis",
-   "team_id": 4,
-   "opponent_id": 1,
-   "is_home": false,
-   "position": "F",
-   "projected_points": 24.8322595835,
-   "naive_points": 27.4
   },
   {
    "game_id": "401910211",
@@ -12544,8 +12544,8 @@
    "opponent_id": 2,
    "is_home": true,
    "position": "G",
-   "projected_points": 33.9014748311,
-   "naive_points": 34.6
+   "projected_points": 33.7265893097,
+   "naive_points": 34.4
   },
   {
    "game_id": "401910222",
@@ -12622,8 +12622,8 @@
    "opponent_id": 2,
    "is_home": true,
    "position": "F",
-   "projected_points": 25.4590249404,
-   "naive_points": 27.4
+   "projected_points": 25.5219979141,
+   "naive_points": 27.6
   },
   {
    "game_id": "401910222",
@@ -16444,7 +16444,7 @@
    "opponent_id": 7,
    "is_home": true,
    "position": "G",
-   "projected_points": 9.481118978,
+   "projected_points": 9.5384054111,
    "naive_points": 10.0
   },
   {
@@ -22138,7 +22138,7 @@
    "opponent_id": 11,
    "is_home": false,
    "position": "G",
-   "projected_points": 39.4903750152,
+   "projected_points": 39.5017481801,
    "naive_points": 46.2
   },
   {
@@ -22658,7 +22658,7 @@
    "opponent_id": 11,
    "is_home": false,
    "position": "G",
-   "projected_points": 8.9806278705,
+   "projected_points": 8.9658638937,
    "naive_points": 10.0
   },
   {
@@ -23568,8 +23568,8 @@
    "opponent_id": 13,
    "is_home": true,
    "position": "G",
-   "projected_points": 34.0661477295,
-   "naive_points": 34.6
+   "projected_points": 33.8912622081,
+   "naive_points": 34.4
   },
   {
    "game_id": "401910246",
@@ -23711,8 +23711,8 @@
    "opponent_id": 13,
    "is_home": true,
    "position": "F",
-   "projected_points": 25.6146625247,
-   "naive_points": 27.4
+   "projected_points": 25.6776354983,
+   "naive_points": 27.6
   },
   {
    "game_id": "401910247",
@@ -28313,7 +28313,7 @@
    "opponent_id": 24,
    "is_home": true,
    "position": "G",
-   "projected_points": 8.7385369724,
+   "projected_points": 8.8018187196,
    "naive_points": 10.0
   },
   {
@@ -29626,8 +29626,8 @@
    "opponent_id": 11,
    "is_home": false,
    "position": "G",
-   "projected_points": 31.3298539376,
-   "naive_points": 34.6
+   "projected_points": 31.1797139588,
+   "naive_points": 34.4
   },
   {
    "game_id": "401910259",
@@ -29808,8 +29808,8 @@
    "opponent_id": 11,
    "is_home": false,
    "position": "F",
-   "projected_points": 24.0420859047,
-   "naive_points": 27.4
+   "projected_points": 24.1050588783,
+   "naive_points": 27.6
   },
   {
    "game_id": "401910259",
@@ -34683,7 +34683,7 @@
    "opponent_id": 10,
    "is_home": false,
    "position": "G",
-   "projected_points": 35.8180824632,
+   "projected_points": 35.8294556281,
    "naive_points": 46.2
   },
   {
@@ -34709,8 +34709,8 @@
    "opponent_id": 15,
    "is_home": true,
    "position": "G",
-   "projected_points": 31.2227252102,
-   "naive_points": 34.6
+   "projected_points": 31.0478396888,
+   "naive_points": 34.4
   },
   {
    "game_id": "401910270",
@@ -34839,8 +34839,8 @@
    "opponent_id": 15,
    "is_home": true,
    "position": "F",
-   "projected_points": 25.3097368427,
-   "naive_points": 27.4
+   "projected_points": 25.3727098164,
+   "naive_points": 27.6
   },
   {
    "game_id": "401910271",
@@ -35203,7 +35203,7 @@
    "opponent_id": 10,
    "is_home": false,
    "position": "G",
-   "projected_points": 8.4490295045,
+   "projected_points": 8.4402608417,
    "naive_points": 10.0
   },
   {
@@ -40702,7 +40702,7 @@
    "opponent_id": 28,
    "is_home": false,
    "position": "G",
-   "projected_points": 35.8641574708,
+   "projected_points": 35.8755306357,
    "naive_points": 46.2
   },
   {
@@ -41222,7 +41222,7 @@
    "opponent_id": 28,
    "is_home": false,
    "position": "G",
-   "projected_points": 8.5655881733,
+   "projected_points": 8.5508241965,
    "naive_points": 10.0
   },
   {
@@ -43081,8 +43081,8 @@
    "opponent_id": 23,
    "is_home": false,
    "position": "G",
-   "projected_points": 29.0343536846,
-   "naive_points": 34.6
+   "projected_points": 29.0616745344,
+   "naive_points": 34.4
   },
   {
    "game_id": "401910290",
@@ -43185,8 +43185,8 @@
    "opponent_id": 23,
    "is_home": false,
    "position": "F",
-   "projected_points": 23.9119776676,
-   "naive_points": 27.4
+   "projected_points": 23.9749506412,
+   "naive_points": 27.6
   },
   {
    "game_id": "401910289",
@@ -44407,7 +44407,7 @@
    "opponent_id": 27,
    "is_home": false,
    "position": "G",
-   "projected_points": 35.6219082556,
+   "projected_points": 35.6332814205,
    "naive_points": 46.2
   },
   {
@@ -44875,7 +44875,7 @@
    "opponent_id": 27,
    "is_home": false,
    "position": "G",
-   "projected_points": 8.2730696507,
+   "projected_points": 8.2583056739,
    "naive_points": 10.0
   },
   {
@@ -49451,8 +49451,8 @@
    "opponent_id": 9,
    "is_home": false,
    "position": "G",
-   "projected_points": 26.738917834,
-   "naive_points": 34.6
+   "projected_points": 26.7662386838,
+   "naive_points": 34.4
   },
   {
    "game_id": "401910302",
@@ -49516,8 +49516,8 @@
    "opponent_id": 9,
    "is_home": false,
    "position": "F",
-   "projected_points": 21.9401140793,
-   "naive_points": 27.4
+   "projected_points": 22.0030870529,
+   "naive_points": 27.6
   },
   {
    "game_id": "401910302",
@@ -53611,8 +53611,8 @@
    "opponent_id": 21,
    "is_home": false,
    "position": "G",
-   "projected_points": 26.4189107898,
-   "naive_points": 34.6
+   "projected_points": 26.4462316395,
+   "naive_points": 34.4
   },
   {
    "game_id": "401910311",
@@ -53689,8 +53689,8 @@
    "opponent_id": 21,
    "is_home": false,
    "position": "F",
-   "projected_points": 21.5982155965,
-   "naive_points": 27.4
+   "projected_points": 21.6611885701,
+   "naive_points": 27.6
   },
   {
    "game_id": "401910311",
@@ -56393,7 +56393,7 @@
    "opponent_id": 5,
    "is_home": true,
    "position": "G",
-   "projected_points": 33.5060010681,
+   "projected_points": 33.8569592142,
    "naive_points": 46.2
   },
   {
@@ -56653,7 +56653,7 @@
    "opponent_id": 5,
    "is_home": true,
    "position": "G",
-   "projected_points": 7.2812882068,
+   "projected_points": 7.3385746399,
    "naive_points": 10.0
   },
   {
@@ -59643,8 +59643,8 @@
    "opponent_id": 26,
    "is_home": false,
    "position": "G",
-   "projected_points": 26.8618306996,
-   "naive_points": 34.6
+   "projected_points": 26.8891515494,
+   "naive_points": 34.4
   },
   {
    "game_id": "401910324",
@@ -59721,8 +59721,8 @@
    "opponent_id": 26,
    "is_home": false,
    "position": "F",
-   "projected_points": 21.2658854441,
-   "naive_points": 27.4
+   "projected_points": 21.3288584177,
+   "naive_points": 27.6
   },
   {
    "game_id": "401910324",
@@ -66091,7 +66091,7 @@
    "opponent_id": 4,
    "is_home": false,
    "position": "G",
-   "projected_points": 32.5253445033,
+   "projected_points": 32.8876758143,
    "naive_points": 46.2
   },
   {
@@ -66104,8 +66104,8 @@
    "opponent_id": 16,
    "is_home": true,
    "position": "G",
-   "projected_points": 27.1998020567,
-   "naive_points": 34.6
+   "projected_points": 27.2023773638,
+   "naive_points": 34.4
   },
   {
    "game_id": "401910338",
@@ -66189,6 +66189,19 @@
    "game_id": "401910338",
    "date": "2027-01-15T01:00Z",
    "season": "2026-27",
+   "player_id": 4711294,
+   "player_name": "Matas Buzelis",
+   "team_id": 4,
+   "opponent_id": 16,
+   "is_home": true,
+   "position": "F",
+   "projected_points": 21.1439156458,
+   "naive_points": 27.6
+  },
+  {
+   "game_id": "401910338",
+   "date": "2027-01-15T01:00Z",
+   "season": "2026-27",
    "player_id": 4592492,
    "player_name": "Bones Hyland",
    "team_id": 16,
@@ -66196,19 +66209,6 @@
    "is_home": false,
    "position": "G",
    "projected_points": 21.1249605123,
-   "naive_points": 27.4
-  },
-  {
-   "game_id": "401910338",
-   "date": "2027-01-15T01:00Z",
-   "season": "2026-27",
-   "player_id": 4711294,
-   "player_name": "Matas Buzelis",
-   "team_id": 4,
-   "opponent_id": 16,
-   "is_home": true,
-   "position": "F",
-   "projected_points": 21.0809426722,
    "naive_points": 27.4
   },
   {
@@ -66403,7 +66403,7 @@
    "opponent_id": 4,
    "is_home": false,
    "position": "G",
-   "projected_points": 7.7402909024,
+   "projected_points": 7.7255269256,
    "naive_points": 10.0
   },
   {
@@ -72110,7 +72110,7 @@
    "opponent_id": 20,
    "is_home": false,
    "position": "G",
-   "projected_points": 32.2732366636,
+   "projected_points": 32.6355679745,
    "naive_points": 46.2
   },
   {
@@ -72370,7 +72370,7 @@
    "opponent_id": 20,
    "is_home": false,
    "position": "G",
-   "projected_points": 7.6921424995,
+   "projected_points": 7.6773785227,
    "naive_points": 10.0
   },
   {
@@ -75867,8 +75867,8 @@
    "opponent_id": 28,
    "is_home": true,
    "position": "G",
-   "projected_points": 27.059503888,
-   "naive_points": 34.6
+   "projected_points": 27.0620791951,
+   "naive_points": 34.4
   },
   {
    "game_id": "401910360",
@@ -76023,8 +76023,8 @@
    "opponent_id": 28,
    "is_home": true,
    "position": "F",
-   "projected_points": 21.006918983,
-   "naive_points": 27.4
+   "projected_points": 21.0698919566,
+   "naive_points": 27.6
   },
   {
    "game_id": "401910359",
@@ -77626,7 +77626,7 @@
    "naive_points": 0.0
   }
  ],
- "_generated_utc": "2026-12-27T14:00:53Z",
+ "_generated_utc": "2026-12-27T18:09:52Z",
  "source": "local",
- "generated_utc": "2026-12-27T14:00:53Z"
+ "generated_utc": "2026-12-27T18:09:52Z"
 }
