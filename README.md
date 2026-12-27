@@ -94,6 +94,14 @@ Dependency layout mirrors FPL-Analytics: `requirements.txt` = exact pins everyth
 
 **Stage 5 (in progress): live season.** The 2026-27 schedule (1,200 games) is captured; the daily workflow will collect its box scores as games finalize from late October. The historical backfill (2010-11 → 2025-26: 19,121 box scores collected) runs newest-first so training-ready seasons land first. The WNBA side is already live: 2010 → 2026 collected (3,682 regular-season games, same `seasontype=2` policy as the NBA) and refreshed by the same daily workflow. Postseason *schedules* are collected alongside both leagues' regular frames -- NBA 2010-11 → 2025-26 (1,384 games, every play-in since 2021 included even though ESPN files those under no seasontype at all) and WNBA 2010 → 2026 (307, the in-progress bracket included) -- into `data/postseason*/`, read only by the Schedule tab's labeled section. The Schedule tab also surfaces a rest & back-to-back edge section computed from the full schedule history (back-to-back = 0 days off).
 
+## Projection snapshots, track record, and backtest
+
+- **Daily snapshots (machine-readable):** `python src/collector/refresh_dashboard_fallbacks.py --league nba wnba` refreshes dashboard fallbacks and writes projection snapshots to `data/projections/{league}/YYYY-MM-DD.json` and `.csv` (UTC date, write-once per day; existing snapshot is not overwritten). Each JSON includes `schema_version`, `league`, `season`, `snapshot_date`, `generated_utc`, `freshness`, `model`, `weights`, and `projections` rows (`game_id`, `date`, `game_date`, `player_id`, `player_name`, `team_id`, `opponent_id`, `is_home`, `position`, `projected_points`, `naive_points`).
+- **Track record:** the Projection Accuracy page shows settled ledger accuracy by horizon/band plus the backtest artifact. Backtest numbers are labelled as backtest (out-of-sample seasons, leak-free pre-game features) and are separate from live settled snapshot rows.
+- **Backtest (reproducible):** `python src/model/backtest.py` (or `python src/model/backtest.py --league wnba`) writes `data/dashboard_backtest.json` with MAE/bias/RMSE vs naive, Brier/reliability for the P(plays) availability classifier, and optimizer-vs-greedy-vs-random lineup results.
+- **MCP (read-only, stdio, no new deps):** `python src/model/projection_mcp_server.py` exposes `list_projection_snapshots` and `get_projection_snapshot` over JSON-RPC stdio.
+- **Honesty notes:** no win-probability/moneyline model exists (Brier is for P(plays) availability only). CLV is unavailable because no legitimate closing-line source is integrated.
+
 ## Deploying to Streamlit Community Cloud
 
 The app is designed to deploy as-is from a fresh clone. It runs entirely
