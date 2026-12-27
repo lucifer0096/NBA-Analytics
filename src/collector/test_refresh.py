@@ -1071,15 +1071,120 @@ def test_projection_accuracy_deletes_an_empty_ledger(isolated):
                 / "2026-27.csv").exists()
 
 
-def test_projection_accuracy_is_nba_only(isolated, monkeypatch):
-    """The projection model is NBA-trained, so the WNBA pass must skip the
-    ledger entirely -- no file, no aggregate, an honest no-op."""
+def test_projection_accuracy_runs_for_wnba_with_wnba_paths(isolated,
+                                                           monkeypatch):
+    """Both leagues carry their own model, so the WNBA pass runs the same
+    ledger against WNBA raw box scores and keeps its own suffixed files
+    (`projection_ledger_wnba/`, `projection_accuracy_wnba/`,
+    `dashboard_wnba_projection_accuracy.json`) -- labels like '2026' never
+    mix with the NBA's '2026-27'."""
     monkeypatch.setattr(refresh, "LEAGUE", "wnba")
-    out = refresh.refresh_projection_accuracy(
-        "2026-27", _proj_payload([_proj_row("4019", 1, days_out=1,
-                                           projected=12.0)]))
-    assert out == {}
-    assert not (Path(isolated['data']) / "projection_ledger").exists()
+    games_dir = Path(isolated["raw"]) / "2026" / "games"
+    games_dir.mkdir(parents=True)
+    row = _proj_row("5019", 11, days_out=1, projected=12.0)
+    row["season"] = "2026"
+    row["naive_points"] = 10.0
+    payload = {"season": "2026", "projections": [row]}
+    refresh.refresh_projection_accuracy("2026", payload)
+
+    (games_dir / "5019.json").write_text(json.dumps({"players": [
+        {"game_id": "5019", "player_id": 11, "player_name": "W One",
+         "did_not_play": False, "min": 25, "pts": 10, "reb": 3, "ast": 2,
+         "stl": 1, "blk": 0, "to": 1},
+    ]}), encoding="utf-8")
+    out = refresh.refresh_projection_accuracy("2026")
+    entry = out["seasons"]["2026"]
+    assert out["league"] == "wnba"
+    assert entry["scored"] == 1 and entry["pending"] == 0
+    # Actual under the default weights: 10 + 3 + 2*2 + 3*1 - 1 = 19;
+    # model MAE 7, naive MAE (19 - 10) = 9 -> model delta -2 (better here).
+    assert entry["overall"]["mae"] == 7.0
+    assert entry["naive"]["mae"] == 9.0
+    assert entry["naive"]["model_mae"] == 7.0
+    assert entry["bands"][0]["band"] == "10-20"
+    assert entry["bands"][0]["n"] == 1
+
+    assert (Path(isolated["data"]) / "projection_accuracy_wnba"
+            / "2026.csv").exists()
+    assert (Path(isolated["data"])
+            / "dashboard_wnba_projection_accuracy.json").exists()
+    assert not (Path(isolated["data"]) / "projection_accuracy").exists()
+
+
+def test_projection_accuracy_exposes_bands_series_and_naive(isolated):
+    """The aggregate carries the #8 calibration views: projection-band
+    calibration, a date-ordered residual series and naive-baseline MAE."""
+    games_dir = Path(isolated["raw"]) / "2026-27" / "games"
+    games_dir.mkdir(parents=True)
+    rows = []
+    for idx, (days, projected, naive) in enumerate(
+            [(1, 12.0, 10.0), (3, 24.0, 20.0)], start=1):
+        r = _proj_row(f"60{idx}", idx, days_out=days, projected=projected)
+        r["naive_points"] = naive
+        rows.append(r)
+    refresh.refresh_projection_accuracy(
+        "2026-27", _proj_payload(rows))
+    for idx, pts in ((1, 10), (2, 20)):
+        (games_dir / f"60{idx}.json").write_text(json.dumps({"players": [
+            {"game_id": f"60{idx}", "player_id": idx,
+             "player_name": f"P {idx}", "did_not_play": False,
+             "min": 25, "pts": pts, "reb": 0, "ast": 0, "stl": 0,
+             "blk": 0, "to": 0},
+        ]}), encoding="utf-8")
+    out = refresh.refresh_projection_accuracy("2026-27")
+    entry = out["seasons"]["2026-27"]
+    assert len(entry["bands"]) == 2
+    assert {b["band"] for b in entry["bands"]} == {"10-20", "20-30"}
+    assert len(entry["series"]) == 2
+    assert [s["date"] for s in entry["series"]] == sorted(
+        s["date"] for s in entry["series"])
+    assert entry["naive"]["n"] == 2
+    assert "generated_utc" in out
+
+
+def test_projection_snapshot_is_immutable_json_and_csv(isolated):
+    """The daily snapshot is written once per UTC day as JSON + CSV with
+    the documented schema and freshness stamp; a later same-day run never
+    rewrites it (no retro-fitting projections after games)."""
+    payload = {
+        "_generated_utc": "2026-12-27T01:00:00Z",
+        "source": "local",
+        "season": "2026-27",
+        "window_days": 21,
+        "model": "proj_model.txt",
+        "model_version": "sha256:abc123",
+        "weights": {"pts": 1.0, "ast": 2.0},
+        "projections": [{
+            "game_id": 4019, "date": "2026-12-28T01:00Z",
+            "season": "2026-27", "player_id": 11,
+            "player_name": "P One", "team_id": 4, "opponent_id": 2,
+            "is_home": True, "position": "G",
+            "projected_points": 32.5, "naive_points": 30.0,
+        }],
+    }
+    first = refresh.write_projection_snapshot(payload, "nba")
+    assert first["schema_version"] == refresh.PROJECTIONS_SCHEMA_VERSION
+    assert first["freshness"]["generated_utc"] == "2026-12-27T01:00:00Z"
+    assert first["freshness"]["projection_count"] == 1
+    assert first["projections"][0]["game_date"] == "2026-12-28"
+
+    out_dir = Path(isolated["data"]) / "projections" / "nba"
+    json_path = out_dir / "2026-12-27.json"
+    csv_path = out_dir / "2026-12-27.csv"
+    assert json_path.exists() and csv_path.exists()
+
+    # Second write same day with different numbers: immutable, ignored.
+    changed = json.loads(json.dumps(payload))
+    changed["projections"][0]["projected_points"] = 999.0
+    assert refresh.write_projection_snapshot(changed, "nba") == {}
+    saved = json.loads(json_path.read_text(encoding="utf-8"))
+    assert saved["projections"][0]["projected_points"] == 32.5
+    with open(csv_path, newline="", encoding="utf-8") as f:
+        csv_rows = list(csv.DictReader(f))
+    assert len(csv_rows) == 1
+    assert csv_rows[0]["league"] == "nba"
+    assert csv_rows[0]["generated_utc"] == "2026-12-27T01:00:00Z"
+    assert csv_rows[0]["model_version"] == "sha256:abc123"
 
 
 def test_projection_buckets_cover_the_whole_window():

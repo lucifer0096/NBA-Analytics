@@ -1,9 +1,11 @@
-"""NBA Analytics dashboard -- Home page.
+"""NBA + WNBA Analytics dashboard -- Home page.
 
 Run: streamlit run app/app.py
 
-Two league tabs (NBA | WNBA); inside each league tab the five sections nest
-as sub-tabs. Standings, Schedule and Injuries are live-first from ESPN's
+Dual-league NBA | WNBA analytics (WNBA 2010 -> present, NBA 2010-11 ->
+present) sharing one collector, model pipeline and dashboard. Two league
+tabs (NBA | WNBA); inside each league tab the five sections nest as
+sub-tabs. Standings, Schedule and Injuries are live-first from ESPN's
 free APIs with committed offline fallbacks (see shared.py for the
 contract), while the
 Awards Ladder and Court View are computed locally from the collected box
@@ -49,6 +51,8 @@ WNBA tab runs no projections). Left-nav pages carry the rest:
 - pages/2_All-Time_Stats.py    -- career boards across the collected window
 - pages/3_GOAT_Rankings.py     -- the all-history GOAT ladder (both leagues)
 - pages/4_Player_Profile.py    -- careers, official accolades, progression chart
+- pages/5_Projection_Accuracy.py -- track record, calibration, backtest (both leagues)
+- pages/6_Kelly_Calculator.py  -- fractional Kelly sizing with responsible-use note
 
 Presentation: shared.inject_css() owns the theme CSS (accent-gradient title,
 hero strip, metric cards, accent tabs) -- all CSS-only, built on Streamlit's
@@ -66,10 +70,17 @@ import leagues
 
 import awards
 
-st.set_page_config(page_title="NBA Analytics", page_icon="🏀", layout="wide")
+st.set_page_config(page_title="NBA + WNBA Analytics", page_icon="🏀",
+                   layout="wide")
 
 shared.inject_css()
-st.title("🏀 NBA Analytics")
+st.title("🏀 NBA + WNBA Analytics")
+st.caption(
+    "Dual-league basketball analytics: WNBA (2010 → present) and NBA "
+    "(2010-11 → present) through one pipeline, with player projections, a "
+    "measured track record, daily projection snapshots and a lineup "
+    "optimizer. Every page switches league with its NBA | WNBA tabs."
+)
 
 # ---------------------------------------------------------------------------
 # Sidebar: one season selector per league + both inventories + freshness
@@ -107,18 +118,24 @@ with st.sidebar:
         for league in ("nba", "wnba")
     ])
     with st.expander("📈 Model & History"):
-        _m = shared.load_metrics()
-        _single, _naive = _m.get("single_stage", {}), _m.get("naive_baseline", {})
-        if _single and _naive:
-            _beats = "beats" if (_single.get("mae", 1)
-                                 < _naive.get("mae", 0)) else "trails"
-            st.caption(
-                f"{_m.get('validation_season', '—')}: model "
-                f"{_single.get('mae', float('nan')):.3f} MAE vs naive "
-                f"{_naive.get('mae', float('nan')):.3f}: model {_beats} "
-                "the baseline, trained on the box-score history inventoried "
-                "above (full validation: models/metrics.json)."
-            )
+        _shown = False
+        for _lg in ("wnba", "nba"):
+            _m = shared.load_metrics(_lg)
+            _single, _naive = (_m.get("single_stage", {}),
+                               _m.get("naive_baseline", {}))
+            if _single and _naive:
+                _shown = True
+                _beats = "beats" if (_single.get("mae", 1)
+                                     < _naive.get("mae", 0)) else "trails"
+                st.caption(
+                    f"{leagues.display(_lg)} — "
+                    f"{_m.get('validation_season', '—')}: model "
+                    f"{_single.get('mae', float('nan')):.3f} MAE vs naive "
+                    f"{_naive.get('mae', float('nan')):.3f}: model {_beats} "
+                    "the baseline (trained on that league's box scores; full "
+                    f"validation: models/{'metrics.json' if _lg == 'nba' else 'metrics_wnba.json'})."
+                )
+        if _shown:
             st.caption(
                 "Projection caveat: an availability signal (games played "
                 "in the last 5, read only from PRIOR box scores) feeds "
@@ -127,14 +144,15 @@ with st.sidebar:
                 "unchecked."
             )
             st.caption(
-                "The model is trained on NBA box scores only: the WNBA tab "
-                "shows no projections (refresh_dashboard_fallbacks.py skips "
-                "them by design)."
+                "Both leagues carry their own projection model and share the "
+                "same snapshot/track-record pipeline; see the Projection "
+                "Accuracy page for live settled results, calibration and "
+                "backtests."
             )
         else:
             st.caption("Model not trained yet: run `python "
                        "src/model/features.py && python "
-                       "src/model/train.py`.")
+                       "src/model/train.py` (add `--league wnba` for the WNBA).")
 
 
 # ---------------------------------------------------------------------------
@@ -1265,18 +1283,11 @@ def _render_league(league: str, season: str, tab_labels: list) -> None:
                     str(awards_payload.get("season", "—")),
                     league,
                 )
-            if league == "wnba":
-                court_note = (
-                    "Formation 2 G · 2 F · 1 C mirrors a traditional starting "
-                    "lineup (the optimizer and projections under src/model/ "
-                    "are NBA-only); PG/SG land in G and SF/PF in F.")
-            else:
-                court_note = (
-                    "Formation 2 G · 2 F · 1 C mirrors a traditional starting "
-                    "lineup (the backend optimizer lives in "
-                    "src/model/optimizer.py); PG/SG land in G and SF/PF "
-                    "in F.")
-            st.caption(court_note)
+            st.caption(
+                "Formation 2 G · 2 F · 1 C mirrors a traditional starting "
+                "lineup (the backend optimizer lives in "
+                "src/model/optimizer.py and runs on both leagues' "
+                "projections); PG/SG land in G and SF/PF in F.")
 
 
 # ?league= deep link: shared.league_tabs() renders the requested league

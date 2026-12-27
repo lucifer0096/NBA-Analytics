@@ -35,6 +35,7 @@ import pandas as pd
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "collector"))
 
+import leagues  # noqa: E402
 import scoring  # noqa: E402
 
 REPO_ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..")
@@ -43,6 +44,17 @@ PROCESSED_DIR = os.path.join(REPO_ROOT, "data", "processed")
 
 SEASON_DIR_RE = re.compile(r"^\d{4}-\d{2}$")
 
+
+def _resolve_raw_dir(league: str = "nba", raw_dir: str = None) -> str:
+    """Raw data root for `league`: NBA keeps the module-level RAW_DIR so
+    existing tests can monkeypatch it, the WNBA resolves through leagues.py
+    (data/raw_wnba) unless an explicit override is passed."""
+    if raw_dir is not None:
+        return raw_dir
+    if leagues.validate(league) == "nba":
+        return RAW_DIR
+    return leagues.raw_dir(league)
+
 # The deliberate modeling window: pre-2010 seasons exist in the API but are
 # not part of the default table. The upper bound is deliberately dynamic --
 # once the collector starts a new season, its collected games are included
@@ -50,35 +62,45 @@ SEASON_DIR_RE = re.compile(r"^\d{4}-\d{2}$")
 MIN_MODELING_SEASON = 2010
 
 
-def default_seasons() -> list:
+def default_seasons(league: str = "nba", raw_dir: str = None) -> list:
     """Collected seasons from the modeling window, oldest first.
 
     This is based on what is actually on disk rather than a hard-coded
     `2010-11..2026-27` list. That keeps the current/upcoming season in the
     training/projection input automatically while still excluding pre-2010
-    history by default.
+    history by default. Plain single-year labels (the WNBA) sort as
+    years; the NBA's YYYY-YY labels sort by their start year.
     """
+    try:
+        seasons = available_seasons(league, raw_dir)
+    except TypeError:
+        # Backward-compatible with monkeypatches/tests that stub
+        # available_seasons() with a zero-arg callable.
+        seasons = available_seasons()
     return sorted(
-        season for season in available_seasons()
-        if int(season[:4]) >= MIN_MODELING_SEASON
+        (season for season in seasons
+         if int(str(season)[:4]) >= MIN_MODELING_SEASON),
+        key=lambda s: int(str(s)[:4]),
     )
 
 
-def available_seasons() -> list:
+def available_seasons(league: str = "nba", raw_dir: str = None) -> list:
     """Season labels that actually have collected games on disk."""
-    if not os.path.isdir(RAW_DIR):
+    base = _resolve_raw_dir(league, raw_dir)
+    if not os.path.isdir(base):
         return []
+    pattern = leagues.season_dir_re(league)
     seasons = [
-        name for name in os.listdir(RAW_DIR)
-        if SEASON_DIR_RE.match(name)
-        and os.path.isdir(os.path.join(RAW_DIR, name, "games"))
+        name for name in os.listdir(base)
+        if pattern.fullmatch(name)
+        and os.path.isdir(os.path.join(base, name, "games"))
     ]
-    return sorted(seasons)
+    return sorted(seasons, key=lambda s: int(str(s)[:4]))
 
 
-def load_positions() -> pd.DataFrame:
+def load_positions(league: str = "nba", raw_dir: str = None) -> pd.DataFrame:
     """Current player -> position (G/F/C) map; empty frame if never fetched."""
-    path = os.path.join(RAW_DIR, "player_positions.json")
+    path = os.path.join(_resolve_raw_dir(league, raw_dir), "player_positions.json")
     if not os.path.exists(path):
         return pd.DataFrame(columns=["player_id", "position", "team_id"])
     with open(path, encoding="utf-8") as f:
@@ -92,18 +114,20 @@ def load_positions() -> pd.DataFrame:
     return df.drop_duplicates(subset="player_id")[["player_id", "position", "team_id"]]
 
 
-def load_schedule(season: str) -> pd.DataFrame:
+def load_schedule(season: str, league: str = "nba",
+                  raw_dir: str = None) -> pd.DataFrame:
     """One season's schedule.csv (the same file the collector maintains)."""
-    path = os.path.join(RAW_DIR, season, "schedule.csv")
+    path = os.path.join(_resolve_raw_dir(league, raw_dir), season, "schedule.csv")
     if not os.path.exists(path):
         return pd.DataFrame()
     return pd.read_csv(path)
 
 
-def load_season_games(season: str) -> pd.DataFrame:
+def load_season_games(season: str, league: str = "nba",
+                      raw_dir: str = None) -> pd.DataFrame:
     """All parsed box scores for one season -> one player-game DataFrame,
     with the game's final team scores and schedule context joined in."""
-    games_dir = os.path.join(RAW_DIR, season, "games")
+    games_dir = os.path.join(_resolve_raw_dir(league, raw_dir), season, "games")
     files = sorted(glob.glob(os.path.join(games_dir, "*.json")))
     if not files:
         return pd.DataFrame()
@@ -119,7 +143,7 @@ def load_season_games(season: str) -> pd.DataFrame:
 
     # Join team-level game context (final scores, home assignment as the
     # SCHEDULE sees it) from schedule.csv -- used by team/opponent form.
-    sched = load_schedule(season)
+    sched = load_schedule(season, league=league, raw_dir=raw_dir)
     if not sched.empty:
         sched = sched[["game_id", "home_score", "away_score", "home_id", "away_id"]].copy()
         merged = df.merge(sched, on="game_id", how="left")
@@ -147,17 +171,19 @@ def load_season_games(season: str) -> pd.DataFrame:
     return df
 
 
-def load_all_seasons(seasons: list = None) -> pd.DataFrame:
+def load_all_seasons(seasons: list = None, league: str = "nba",
+                     raw_dir: str = None) -> pd.DataFrame:
     """The full training table: every collected season in the default
     2010-onward modeling window (including the current/upcoming season once
     it has games), positions joined, fantasy_points scored under the default
-    weights."""
+    weights. Works for both leagues through `league` (WNBA labels are plain
+    calendar years and its raw tree is data/raw_wnba)."""
     if seasons is None:
-        seasons = default_seasons()
+        seasons = default_seasons(league, raw_dir)
 
     frames = []
     for season in seasons:
-        df = load_season_games(season)
+        df = load_season_games(season, league=league, raw_dir=raw_dir)
         if df.empty:
             print(f"  [{season}] no collected games yet -- skipped")
             continue
@@ -173,7 +199,7 @@ def load_all_seasons(seasons: list = None) -> pd.DataFrame:
 
     combined = pd.concat(frames, ignore_index=True)
 
-    positions = load_positions()
+    positions = load_positions(league, raw_dir)
     if positions.empty:
         print("  WARNING: no player_positions.json -- position column is all UNK")
         combined["position"] = "UNK"
@@ -198,9 +224,15 @@ def load_all_seasons(seasons: list = None) -> pd.DataFrame:
 
 
 if __name__ == "__main__":
-    df = load_all_seasons()
+    import argparse
+
+    parser = argparse.ArgumentParser(description="build the historical game table")
+    parser.add_argument("--league", default="nba", choices=["nba", "wnba"])
+    args = parser.parse_args()
+    df = load_all_seasons(league=args.league)
     os.makedirs(PROCESSED_DIR, exist_ok=True)
-    out_path = os.path.join(PROCESSED_DIR, "historical_games.parquet")
+    suffix = "_wnba" if args.league == "wnba" else ""
+    out_path = os.path.join(PROCESSED_DIR, f"historical_games{suffix}.parquet")
     df.to_parquet(out_path, index=False)
     print(f"Saved to {out_path}")
     print(df["season"].value_counts().sort_index().to_string())

@@ -915,27 +915,154 @@ def _as_date(value) -> date | None:
         return None
 
 
-def refresh_projections(season: str, horizon_days: int = 21) -> dict:
-    """Build a small upcoming-game projection fallback when a model exists.
+PROJECTIONS_SCHEMA_VERSION = "1.0"
 
-    The deployed Streamlit app cannot rebuild the historical feature table
-    from ~20,000 raw game files, so the collector publishes projections for a
-    rolling near-term window here. Missing model/training data is a normal
+
+def _model_file_for_league() -> str:
+    """Committed single-stage model for the current league."""
+    name = "proj_model.txt" if LEAGUE == "nba" else "proj_model_wnba.txt"
+    return os.path.join(REPO_ROOT, "models", name)
+
+
+def _model_version(model_path: str) -> str:
+    """Short content hash so a snapshot names the exact model artifact."""
+    import hashlib
+
+    try:
+        with open(model_path, "rb") as f:
+            digest = hashlib.sha256(f.read()).hexdigest()[:12]
+        return f"sha256:{digest}"
+    except OSError:
+        return "unknown"
+
+
+def _projection_row_record(row: dict) -> dict:
+    """Normalise one projection row for the published snapshot schema."""
+    date_value = row.get("date")
+    game_date = str(date_value)[:10] if date_value else ""
+    return {
+        "game_id": str(row.get("game_id")),
+        "date": row.get("date"),
+        "game_date": game_date,
+        "season": row.get("season"),
+        "player_id": row.get("player_id"),
+        "player_name": row.get("player_name"),
+        "team_id": row.get("team_id"),
+        "opponent_id": row.get("opponent_id"),
+        "is_home": row.get("is_home"),
+        "position": row.get("position"),
+        "projected_points": float(row.get("projected_points") or 0),
+        "naive_points": (
+            float(row["naive_points"])
+            if row.get("naive_points") is not None else None
+        ),
+    }
+
+
+def write_projection_snapshot(payload: dict, league: str = None) -> dict:
+    """Write the day's IMMUTABLE projection snapshot (JSON + CSV) under
+    data/projections/{league}/{snapshot_date}.{json,csv}.
+
+    The first run of each UTC day is frozen: later intraday runs refresh the
+    live dashboard fallback + accuracy ledger, but never rewrite a snapshot
+    that already exists -- no retro-fitting a projection after tip-off.
+    Returns the snapshot envelope, or {} when nothing was written (no
+    projections / file already present).
+    """
+    import csv
+
+    if not payload or not payload.get("projections"):
+        return {}
+    league_slug = leagues.validate(league or LEAGUE)
+    stamp = payload.get("_generated_utc") or time.strftime(
+        "%Y-%m-%dT%H:%M:%SZ", time.gmtime())
+    snapshot_date = str(stamp)[:10]
+    out_dir = os.path.join(DATA_DIR, "projections", league_slug)
+    json_path = os.path.join(out_dir, f"{snapshot_date}.json")
+    csv_path = os.path.join(out_dir, f"{snapshot_date}.csv")
+    if os.path.exists(json_path):
+        return {}
+
+    rows = [_projection_row_record(r) for r in payload.get("projections") or []]
+    rows.sort(key=lambda r: (
+        str(r.get("game_date") or ""), str(r.get("game_id") or ""),
+        -float(r.get("projected_points") or 0)))
+    games = sorted({r["game_id"] for r in rows})
+    tips = sorted(str(r["date"]) for r in rows if r.get("date"))
+    weights = payload.get("weights") or {}
+    model_file = payload.get("model") or (
+        "proj_model.txt" if league_slug == "nba" else "proj_model_wnba.txt")
+    envelope = {
+        "schema_version": PROJECTIONS_SCHEMA_VERSION,
+        "league": league_slug,
+        "league_display": leagues.display(league_slug),
+        "season": payload.get("season"),
+        "snapshot_date": snapshot_date,
+        "generated_utc": stamp,
+        "_generated_utc": stamp,
+        "source": payload.get("source") or "local",
+        "freshness": {
+            "generated_utc": stamp,
+            "window_days": payload.get("window_days"),
+            "game_count": len(games),
+            "projection_count": len(rows),
+            "latest_tipoff_utc": tips[-1] if tips else None,
+        },
+        "model": {"file": model_file,
+                  "version": payload.get("model_version") or "unknown"},
+        "weights": weights,
+        "games": len(games),
+        "projections": rows,
+    }
+    os.makedirs(out_dir, exist_ok=True)
+    # Atomic-ish write: a crash mid-write must not leave a partial committed
+    # snapshot; write the CSV first, JSON last (existence = snapshot exists).
+    fieldnames = [
+        "schema_version", "league", "season", "snapshot_date",
+        "generated_utc", "model_version", "game_id", "game_date", "date",
+        "player_id", "player_name", "team_id", "opponent_id", "is_home",
+        "position", "projected_points", "naive_points",
+    ]
+    with open(csv_path, "w", newline="", encoding="utf-8") as f:
+        writer = csv.DictWriter(f, fieldnames=fieldnames)
+        writer.writeheader()
+        for row in rows:
+            writer.writerow({
+                "schema_version": PROJECTIONS_SCHEMA_VERSION,
+                "league": league_slug,
+                "season": envelope["season"],
+                "snapshot_date": snapshot_date,
+                "generated_utc": stamp,
+                "model_version": envelope["model"]["version"],
+                **{key: row.get(key) for key in fieldnames
+                   if key in row},
+            })
+    with open(json_path, "w", encoding="utf-8") as f:
+        json.dump(envelope, f, separators=(",", ":"))
+    print(f"  projection snapshot: wrote {len(rows)} rows to "
+          f"data/projections/{league_slug}/{snapshot_date}.json/.csv")
+    return envelope
+
+
+def refresh_projections(season: str, horizon_days: int = 21) -> dict:
+    """Build the rolling near-term projection fallback when a model exists.
+
+    Both leagues carry their own model (models/proj_model.txt for the NBA,
+    models/proj_model_wnba.txt for the WNBA) trained on that league's box
+    scores only. The deployed Streamlit app cannot rebuild the historical
+    feature table from thousands of raw game files, so the collector
+    publishes projections for a rolling near-term window here.
+
+    Also writes the day's immutable machine-readable snapshot under
+    data/projections/{league}/ (JSON + CSV) for the public track record and
+    the read-only API/MCP layer. Missing model/training data is a normal
     bootstrap state and must not break the daily collector: the previous
     fallback (if any) is deliberately left untouched.
-
-    NBA-only: models/proj_model.txt is trained on the NBA's data/raw tree
-    (src/model), so the WNBA pass skips it instead of projecting with a
-    model that never saw a WNBA game.
     """
     import pandas as pd
 
-    if LEAGUE != "nba":
-        print("  projections: the trained model is NBA-only -- skipping for "
-              f"{leagues.display(LEAGUE)}")
-        return {}
     schedule_path = os.path.join(RAW_DIR, season, "schedule.csv")
-    model_path = os.path.join(REPO_ROOT, "models", "proj_model.txt")
+    model_path = _model_file_for_league()
     positions_path = os.path.join(RAW_DIR, "player_positions.json")
     if not os.path.exists(schedule_path):
         print("  no current schedule -- skipping projections")
@@ -951,6 +1078,7 @@ def refresh_projections(season: str, horizon_days: int = 21) -> dict:
         sys.path.insert(0, os.path.join(REPO_ROOT, "src", "model"))
         import load_historical
         import predict
+        import scoring
 
         with open(schedule_path, newline="", encoding="utf-8") as f:
             schedule = pd.read_csv(f)
@@ -963,29 +1091,38 @@ def refresh_projections(season: str, horizon_days: int = 21) -> dict:
             & (schedule["status"] != "STATUS_FINAL")
         ]
         if selected.empty:
-            print(f"  no {season} games in the next {horizon_days} days -- "
-                  "keeping existing projections")
+            print(f"  no {LEAGUE.upper()} {season} games in the next "
+                  f"{horizon_days} days -- keeping existing projections")
             return {}
 
-        history = load_historical.load_all_seasons()
-        positions = load_historical.load_positions()
+        history = load_historical.load_all_seasons(league=LEAGUE)
+        positions = load_historical.load_positions(league=LEAGUE)
         model = predict.load_model(model_path)
         projections = predict.project_upcoming(
             history, schedule, positions,
             game_ids=selected["game_id"].tolist(), model=model,
+            league=LEAGUE,
         )
         if projections.empty:
             print("  projection model produced no rows -- keeping existing file")
             return {}
         records = json.loads(projections.to_json(orient="records"))
+        model_file = os.path.basename(model_path)
         payload = _stamp({
+            "schema_version": PROJECTIONS_SCHEMA_VERSION,
+            "league": LEAGUE,
             "season": season,
             "window_days": horizon_days,
             "games": int(projections["game_id"].nunique()),
+            "model": model_file,
+            "model_version": _model_version(model_path),
+            "weights": scoring.DEFAULT_POINTS_WEIGHTS,
             "projections": records,
         }, "local")
+        payload["generated_utc"] = payload.get("_generated_utc")
         path = _dash("dashboard_projections.json")
         _write(path, payload)
+        write_projection_snapshot(payload, LEAGUE)
         return payload
     except Exception as e:  # noqa: BLE001 -- collector must remain resumable
         print(f"  WARNING: projection refresh skipped: {type(e).__name__}: {e}")
@@ -999,6 +1136,8 @@ def refresh_projections(season: str, horizon_days: int = 21) -> dict:
 # score exists, each stored projection moves to the accuracy trail with its
 # real final. The dashboard then shows error BY HORIZON (same day vs three
 # weeks out) from measured finals instead of asking anyone to trust the model.
+# Both leagues run the same ledger with their own model and raw tree; the
+# WNBA trees carry a _wnba suffix so season labels never share a folder.
 
 PROJECTION_BUCKETS = (
     ("Same day", 0, 0),
@@ -1019,11 +1158,14 @@ def _projection_bucket(days_before: int):
 
 
 def _proj_paths(season: str) -> tuple:
-    """(pending ledger CSV, settled accuracy trail CSV) for one season.
-    DATA_DIR-relative like every other fallback: the projection model is
-    NBA-only, so only the NBA tree ever carries these."""
-    return (os.path.join(DATA_DIR, "projection_ledger", f"{season}.csv"),
-            os.path.join(DATA_DIR, "projection_accuracy", f"{season}.csv"))
+    """(pending ledger CSV, settled accuracy trail CSV) for one season and
+    the current league. The NBA keeps the original un-suffixed directories;
+    the WNBA uses projection_ledger_wnba / projection_accuracy_wnba."""
+    suffix = "" if LEAGUE == "nba" else "_wnba"
+    return (os.path.join(DATA_DIR, f"projection_ledger{suffix}",
+                         f"{season}.csv"),
+            os.path.join(DATA_DIR, f"projection_accuracy{suffix}",
+                         f"{season}.csv"))
 
 
 def _actual_points(season: str) -> tuple:
@@ -1075,6 +1217,84 @@ def _actual_points(season: str) -> tuple:
     return actuals, games
 
 
+def _settled_summary(scored, all_rows) -> dict:
+    """Aggregate one season's scored trail rows into the dashboard shape:
+    horizon buckets, projection-band calibration, naive-baseline comparison,
+    residual time series and settlement counts."""
+    import pandas as pd
+
+    sys.path.insert(0, os.path.join(REPO_ROOT, "src", "model"))
+    import calibration
+
+    buckets = []
+    for label, _, _ in PROJECTION_BUCKETS:
+        b = scored[scored["bucket"] == label]
+        if b.empty:
+            continue
+        err = b["actual"] - b["projected"]
+        entry = {
+            "bucket": label,
+            "n": int(len(b)),
+            "mae": round(float(err.abs().mean()), 2),
+            "bias": round(float(err.mean()), 2),
+            "rmse": round(float((err ** 2).mean() ** 0.5), 2),
+        }
+        if "naive_points" in b.columns:
+            naive = pd.to_numeric(b["naive_points"], errors="coerce")
+            mask = naive.notna()
+            if mask.any():
+                naive_err = (b.loc[mask, "actual"] - naive[mask]).abs()
+                entry["naive_mae"] = round(float(naive_err.mean()), 2)
+                entry["n_naive"] = int(mask.sum())
+        buckets.append(entry)
+
+    overall = calibration.error_metrics(
+        scored["projected"].tolist(), scored["actual"].tolist())
+    bands = calibration.projection_bands(
+        scored["projected"].tolist(), scored["actual"].tolist())
+
+    naive_block = {"n": 0, "mae": None, "model_mae": None, "delta": None}
+    if "naive_points" in scored.columns:
+        naive_all = pd.to_numeric(scored["naive_points"], errors="coerce")
+        mask = naive_all.notna()
+        if mask.any():
+            model_mae = float(
+                (scored.loc[mask, "actual"]
+                 - scored.loc[mask, "projected"]).abs().mean())
+            naive_mae = float(
+                (scored.loc[mask, "actual"] - naive_all[mask]).abs().mean())
+            naive_block = {
+                "n": int(mask.sum()),
+                "mae": round(naive_mae, 2),
+                "model_mae": round(model_mae, 2),
+                "delta": round(model_mae - naive_mae, 2),
+            }
+
+    series = []
+    if "date" in scored.columns:
+        records = scored[["date", "projected", "actual"]].to_dict("records")
+        series = calibration.error_series_by_date(records)
+
+    return {
+        "buckets": buckets,
+        "bands": bands,
+        "overall": {
+            "n": overall["n"],
+            "mae": round(overall["mae"], 2) if overall["mae"] is not None else None,
+            "bias": round(overall["bias"], 2) if overall["bias"] is not None else None,
+            "rmse": round(overall["rmse"], 2) if overall["rmse"] is not None else None,
+        },
+        "naive": naive_block,
+        "series": series,
+        "scored": int(len(scored)),
+        "no_player_row": int(
+            pd.to_numeric(all_rows["actual"], errors="coerce").isna().sum()),
+        "dnp_zero": int(
+            (pd.to_numeric(all_rows["played"], errors="coerce") == 0).sum()),
+        "pending": 0,
+    }
+
+
 def refresh_projection_accuracy(season: str, payload: dict = None) -> dict:
     """Advance the projection ledger and rebuild the accuracy fallback.
 
@@ -1084,8 +1304,10 @@ def refresh_projection_accuracy(season: str, payload: dict = None) -> dict:
        stays bounded: at most one row per horizon per projected player.
     2. Move every ledger row whose game now has a box score to the settled
        accuracy trail with its real final, and drop it from the ledger.
-    3. Rebuild data/dashboard_projection_accuracy.json from ALL settled
-       trails, per season and per horizon bucket.
+    3. Rebuild data/dashboard[_wnba]_projection_accuracy.json from ALL
+       settled trails for this league, per season and per horizon bucket,
+       with projection-band calibration, naive-baseline MAE and a residual
+       time series.
 
     Honest by construction: players projected but absent from a settled
     game's box score are recorded with an EMPTY actual (counted in the
@@ -1094,21 +1316,19 @@ def refresh_projection_accuracy(season: str, payload: dict = None) -> dict:
     inventing a 0 would overstate the model's error in a way the data
     can't back. Did-not-play rows ARE in the box score and score their
     real 0. A season with no ledger at all is an honest empty, never a
-    fabricated table.
+    fabricated table. Both leagues run this path with their own model/raw
+    tree.
     """
     import pandas as pd
 
-    if LEAGUE != "nba":
-        print("  projection accuracy: the trained model is NBA-only -- "
-              f"skipping for {leagues.display(LEAGUE)}")
-        return {}
     ledger_path, accuracy_path = _proj_paths(season)
     today = datetime.now(timezone.utc).date()
     key_cols = ["game_id", "player_id", "bucket"]
     ledger_cols = key_cols + ["date", "team_id", "position",
-                              "projected_points", "snapshot_date"]
-    trail_cols = key_cols + ["player_name", "position", "projected",
-                             "actual", "played"]
+                              "projected_points", "naive_points",
+                              "snapshot_date"]
+    trail_cols = key_cols + ["date", "player_name", "position", "projected",
+                             "naive_points", "actual", "played"]
 
     def _read(path, cols):
         if not os.path.exists(path):
@@ -1118,8 +1338,12 @@ def refresh_projection_accuracy(season: str, payload: dict = None) -> dict:
         except (OSError, ValueError):
             print(f"  WARNING: {path} unreadable -- starting a fresh one")
             return pd.DataFrame(columns=cols)
-        missing = [c for c in cols if c not in df.columns]
-        return df if not missing else df.reindex(columns=cols)
+        # Old files lack newer columns (date/naive_points): add them blank
+        # rather than dropping the file's real settled history.
+        for col in cols:
+            if col not in df.columns:
+                df[col] = pd.NA
+        return df.reindex(columns=cols)
 
     ledger = _read(ledger_path, ledger_cols)
     trail = _read(accuracy_path, trail_cols)
@@ -1134,6 +1358,7 @@ def refresh_projection_accuracy(season: str, payload: dict = None) -> dict:
             bucket = _projection_bucket((game_date - today).days)
             if bucket is None:
                 continue  # outside the published window: not recorded
+            naive_value = row.get("naive_points")
             fresh.append({
                 "game_id": str(row.get("game_id")),
                 "player_id": str(row.get("player_id")),
@@ -1142,6 +1367,7 @@ def refresh_projection_accuracy(season: str, payload: dict = None) -> dict:
                 "team_id": str(row.get("team_id")),
                 "position": row.get("position"),
                 "projected_points": float(row.get("projected_points") or 0),
+                "naive_points": naive_value,
                 "snapshot_date": today.isoformat(),
             })
         if fresh:
@@ -1159,10 +1385,14 @@ def refresh_projection_accuracy(season: str, payload: dict = None) -> dict:
             settled_rows = []
             for _, r in settled.iterrows():
                 hit = actuals.get((r["game_id"], r["player_id"]))
+                naive_value = r.get("naive_points")
+                if pd.isna(naive_value):
+                    naive_value = ""
                 settled_rows.append({
                     "game_id": r["game_id"],
                     "player_id": r["player_id"],
                     "bucket": r["bucket"],
+                    "date": r.get("date") or "",
                     "player_name": hit["name"] if hit else "",
                     "position": r.get("position") or "",
                     "projected": float(r["projected_points"] or 0),
@@ -1170,6 +1400,7 @@ def refresh_projection_accuracy(season: str, payload: dict = None) -> dict:
                     # the note counts those, the error math skips them.
                     "actual": float(hit["fp"]) if hit else "",
                     "played": int(hit["played"]) if hit else "",
+                    "naive_points": naive_value,
                 })
             trail = pd.concat([trail, pd.DataFrame(settled_rows)],
                               ignore_index=True)
@@ -1198,42 +1429,25 @@ def refresh_projection_accuracy(season: str, payload: dict = None) -> dict:
             scored = df[actual.notna() & projected.notna()].copy()
             scored["actual"] = actual[scored.index]
             scored["projected"] = projected[scored.index]
-            buckets = []
-            for label, _, _ in PROJECTION_BUCKETS:
-                b = scored[scored["bucket"] == label]
-                if b.empty:
-                    continue
-                err = b["actual"] - b["projected"]
-                buckets.append({
-                    "bucket": label,
-                    "n": int(len(b)),
-                    "mae": round(float(err.abs().mean()), 2),
-                    "bias": round(float(err.mean()), 2),
-                    "rmse": round(float((err ** 2).mean() ** 0.5), 2),
-                })
-            seasons_payload[name[:-4]] = {
-                "buckets": buckets,
-                "scored": int(len(scored)),
-                "no_player_row": int(actual.isna().sum()),
-                "dnp_zero": int(
-                    (pd.to_numeric(df["played"], errors="coerce") == 0).sum()),
-                "pending": 0,
-            }
+            seasons_payload[name[:-4]] = _settled_summary(scored, df)
     # The season being refreshed carries the live pending count.
     entry = seasons_payload.setdefault(season, {
-        "buckets": [], "scored": 0, "no_player_row": 0,
-        "dnp_zero": 0, "pending": 0})
+        "buckets": [], "bands": [], "series": [],
+        "overall": {"n": 0, "mae": None, "bias": None, "rmse": None},
+        "naive": {"n": 0, "mae": None, "model_mae": None, "delta": None},
+        "scored": 0, "no_player_row": 0, "dnp_zero": 0, "pending": 0})
     entry["pending"] = int(len(ledger))
 
     sys.path.insert(0, os.path.join(REPO_ROOT, "src", "model"))
     import scoring
     out = _stamp({
+        "schema_version": PROJECTIONS_SCHEMA_VERSION,
+        "league": LEAGUE,
         "bucket_order": [b[0] for b in PROJECTION_BUCKETS],
-        # The scoring line is stated from here, so the UI caption can never
-        # describe a different target than the model was trained on.
         "weights": scoring.DEFAULT_POINTS_WEIGHTS,
         "seasons": seasons_payload,
     }, "local")
+    out["generated_utc"] = out.get("_generated_utc")
     _write(_dash("dashboard_projection_accuracy.json"), out)
 
     # Persist the pending ledger: it shrinks as games settle. An empty
@@ -1245,7 +1459,7 @@ def refresh_projection_accuracy(season: str, payload: dict = None) -> dict:
         os.makedirs(os.path.dirname(ledger_path), exist_ok=True)
         ledger.sort_values(["date", "game_id", "player_id", "bucket"]).to_csv(
             ledger_path, index=False)
-    print(f"  projection ledger: {len(ledger)} pending, "
+    print(f"  projection ledger [{LEAGUE.upper()}]: {len(ledger)} pending, "
           f"{len(trail)} settled row(s) on the trail")
     return out
 
@@ -1307,12 +1521,13 @@ def main(argv=None) -> None:
         # Game Score window); written even when empty so a stale hot list
         # can never masquerade as this season's.
         refresh_hotform(current)
-        # Near-term projections for the deployed app -- silently skipped
-        # until train.py has produced models/proj_model.txt (bootstrap
-        # state) or when refreshing the WNBA (NBA-trained model only). The
-        # payload feeds the accuracy ledger below, which settles stored
-        # projections against finals and rebuilds the accuracy fallback
-        # even when today's projection run was skipped.
+        # Near-term projections for the deployed app -- one model per
+        # league (models/proj_model[_wnba].txt); silently skipped until
+        # that league's model exists (bootstrap state). The payload also
+        # writes the day's immutable snapshot and feeds the accuracy ledger
+        # below, which settles stored projections against finals and
+        # rebuilds the accuracy fallback even when today's projection run
+        # was skipped.
         payload = refresh_projections(current)
         refresh_projection_accuracy(current, payload)
     print("Done.")

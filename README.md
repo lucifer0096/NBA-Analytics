@@ -1,6 +1,61 @@
-# NBA Analytics
+# NBA Analytics — NBA + WNBA player projections and analytics
 
-An NBA **and WNBA** analytics platform built on **ESPN's free public APIs** (no auth, no API key): a dual-league collector that snapshots every finalized game's box score (**NBA 2010-11 → present, WNBA 2010 → present**) feeding a Streamlit dashboard -- standings, schedules and scores, awards ladders, all-time boards, GOAT rankings and player profiles, every page switching between the two leagues -- plus a projection model (LightGBM over leak-free features; the target is a *configurable weighted sum* of a box score, `src/model/scoring.py`) and a PuLP lineup optimizer as backend components, with offline-first tests and daily GitHub Actions automation. Structured as the basketball sibling of this author's [FPL-Analytics](https://github.com/lucifer0096/FPL-Analytics): collector → leak-free features → projections → optimizer → dashboard.
+**Dual-league basketball analytics, led by WNBA coverage**, built on
+**ESPN's free public APIs** (no auth, no API key): one pipeline collects every
+finalized game's box score for the **WNBA (2010 → present)** and the **NBA
+(2010-11 → present)**, trains a **player-game projection model for each
+league**, and publishes a measurable track record, daily machine-readable
+projection snapshots, a lineup optimizer with a leak-free backtest, and a
+Kelly-criterion calculator.
+
+Every dashboard page switches between the two leagues with the same tabs, and
+the two leagues share every loader, model pipeline, and fallback. The app runs
+offline from committed fallback files; daily GitHub Actions keep the data
+fresh; tests are deterministic and offline-first.
+
+**What is inside**
+
+1. **WNBA first-class coverage** — 2010 → 2026 from the same collector as the
+   NBA (standings, schedules, awards ladders, all-time boards, GOAT rankings,
+   player profiles, and player projections). See the WNBA spotlight below.
+2. **Player-game projections for both leagues** — separate LightGBM models
+   over leak-free rolling form, availability, rest, team-form and matchup
+   features, with chronological validation/holdout splits and a naive
+   rolling-5 baseline (`docs/MODELING.md`).
+3. **Measured track record** — pre-game projections are snapshotted before
+   tip-off, settled against real ESPN box scores after the game, and shown on
+   a Projection Accuracy page (MAE/RMSE/bias by horizon and projection band,
+   calibration, naive-baseline comparison, biggest misses, freshness).
+4. **Daily projection snapshots + read-only MCP server** — committed JSON and
+   CSV per day under `data/projections/`, with a documented schema, cadence
+   and freshness timestamp, plus a tiny stdlib JSON-RPC/MCP wrapper.
+5. **Lineup optimizer backtest** — PuLP MILP lineups built from pre-game-only
+   projections, scored against actuals and compared with greedy and random
+   baselines in both leagues.
+6. **Kelly calculator** — fractional-Kelly sizing with the formula shown,
+   caps, and a plain responsible-use note.
+7. **Dashboard** — Home (Schedule & Scores, Standings, Injuries, Awards
+   Ladder, Court View) plus left-nav pages: Projection Accuracy, Kelly
+   Calculator, All-Time Stats, GOAT Rankings, Player Profile. Every page has
+   `NBA | WNBA` tabs (`?league=wnba` opens the WNBA tab first).
+
+## WNBA spotlight (committed 2026 data)
+
+A real example of what the WNBA side shows — no claim beyond the committed
+files:
+
+| WNBA 2026 example | Value |
+|---|---|
+| Regular season | 15 teams, 2026 season complete in the committed collector data |
+| Top seed (committed standings) | Atlanta Dream, 30-14, +6.8 point differential |
+| MVP race leader / official MVP | A'ja Wilson (Las Vegas), 26.2 PPG · 9.4 RPG · 3.2 APG, 31-14 team record |
+| Official 2026 WNBA awards (ESPN index) | MVP A'ja Wilson · DPOY Angel Reese · ROY Olivia Miles · MIP Jessica Shepard · Sixth Man Janelle Salaun |
+| WNBA projection model (validation 2024) | 6.97 MAE vs 7.35 naive rolling-5 baseline; play-availability classifier AUC 0.90 |
+| WNBA history in the dashboard | 2010 → present box scores, all-time boards, GOAT rankings (441 players), player profiles |
+
+Run `streamlit run app/app.py` and open `?league=wnba` (or the WNBA tab on any
+page) to see these views. The WNBA model is trained on WNBA box scores only —
+the NBA model is never reused for WNBA rows.
 
 **Why ESPN's APIs?** Researched against the alternatives first (see [docs/KNOWN-ISSUES.md](docs/KNOWN-ISSUES.md)): `stats.nba.com` is free and deep but blocks whole networks (verified unreachable here, including via proxy), basketball-reference blocks bots, balldontlie now requires a registered key, and NBA's own CDNs 403. ESPN's `site.api.espn.com` family needs nothing, reaches **1995-96** (verified on a real fixture), and its per-game summary endpoint returns full box scores: 30 schedule calls + one summary call per game covers a whole season.
 

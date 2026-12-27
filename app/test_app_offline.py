@@ -74,7 +74,7 @@ def test_home_page_renders_offline(offline_espn):
     # (All-Time/GOAT/Profile moved to left-nav pages; Court View moved
     # here from the deleted Model & History page; Injuries added under
     # the season selector) even with every live call failing.
-    assert any("NBA Analytics" in str(t.value) for t in at.title)
+    assert any("NBA + WNBA Analytics" in str(t.value) for t in at.title)
     tab_labels = [str(t.label) for t in at.tabs]
     assert tab_labels == ["NBA", "📅 Schedule & Scores", "📊 Standings",
                           "🩹 Injuries", "🏆 Awards Ladder", "🏟️ Court View",

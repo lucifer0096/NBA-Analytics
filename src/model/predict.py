@@ -23,10 +23,17 @@ from train import prepare_x  # noqa: E402
 import features as feature_builders  # noqa: E402
 
 MODEL_PATH = os.path.join("models", "proj_model.txt")
+WNBA_MODEL_PATH = os.path.join("models", "proj_model_wnba.txt")
 
 
-def load_model(path: str = None) -> lgb.Booster:
-    return lgb.Booster(model_file=path or MODEL_PATH)
+def model_path(league: str = "nba") -> str:
+    """Committed model file for `league` (NBA keeps the historical name,
+    the WNBA uses models/proj_model_wnba.txt)."""
+    return WNBA_MODEL_PATH if str(league).lower() == "wnba" else MODEL_PATH
+
+
+def load_model(path: str = None, league: str = "nba") -> lgb.Booster:
+    return lgb.Booster(model_file=path or model_path(league))
 
 
 def predict_points(df: pd.DataFrame, model: lgb.Booster = None) -> np.ndarray:
@@ -80,7 +87,15 @@ def build_projection_rows(history: pd.DataFrame,
     if placeholders.empty:
         return pd.DataFrame()
 
-    placeholders["player_name"] = pd.NA
+    # Carry each player's most recent recorded name so snapshots/API rows are
+    # readable; a brand-new id stays blank rather than inventing text.
+    if "player_name" in history.columns and not history.empty:
+        names = (history[["player_id", "player_name"]]
+                 .dropna(subset=["player_name"])
+                 .drop_duplicates("player_id", keep="last"))
+        placeholders = placeholders.merge(names, on="player_id", how="left")
+    else:
+        placeholders["player_name"] = pd.NA
     placeholders["did_not_play"] = 0
     placeholders["played"] = np.nan
     for column in ("min", "pts", "reb", "ast", "fantasy_points",
@@ -119,7 +134,7 @@ def build_projection_rows(history: pd.DataFrame,
     return pd.concat(projected_frames, ignore_index=True).reset_index(drop=True)
 
 
-def _schedule_for_cli():
+def _schedule_for_cli(league: str = "nba"):
     """Prefer the current/upcoming season's schedule for CLI projections.
 
     `available_seasons()` only reports directories containing collected games,
@@ -128,23 +143,22 @@ def _schedule_for_cli():
     final. The CLI therefore checks schedule-bearing directories explicitly.
     """
     import espn_api
+    import leagues
     import load_historical
 
-    raw_dir = os.path.dirname(os.path.dirname(os.path.dirname(
-        os.path.abspath(__file__)
-    )))
-    raw_dir = os.path.join(raw_dir, "data", "raw")
-    current = espn_api.current_season_label()
+    raw_dir = leagues.raw_dir(league)
+    current = espn_api.current_season_label(league=league)
     candidates = [current]
+    pattern = leagues.season_dir_re(league)
     if os.path.isdir(raw_dir):
         candidates.extend(sorted(
             (name for name in os.listdir(raw_dir)
-             if name[:4].isdigit() and "-" in name
+             if pattern.fullmatch(name)
              and os.path.isfile(os.path.join(raw_dir, name, "schedule.csv"))),
             reverse=True,
         ))
     for season in dict.fromkeys(candidates):
-        schedule = load_historical.load_schedule(season)
+        schedule = load_historical.load_schedule(season, league=league)
         if not schedule.empty:
             return season, schedule
     return current, pd.DataFrame()
@@ -154,7 +168,8 @@ def project_upcoming(history: pd.DataFrame,
                       schedule: pd.DataFrame,
                       player_teams: pd.DataFrame,
                       game_ids: list = None,
-                      model: lgb.Booster = None) -> pd.DataFrame:
+                      model: lgb.Booster = None,
+                      league: str = "nba") -> pd.DataFrame:
     """End-to-end: upcoming schedule -> player projections DataFrame with a
     `projected_points` column (plus player position/team for the optimizer).
 
@@ -170,26 +185,45 @@ def project_upcoming(history: pd.DataFrame,
     if rows.empty:
         return pd.DataFrame()
 
+    if model is None:
+        model = load_model(league=league)
     rows["projected_points"] = predict_points(rows, model=model)
-    keep = ["game_id", "date", "season", "player_id", "team_id",
-            "opponent_id", "is_home", "position", "projected_points"]
+    # Naive baseline on the same rows: the player's own rolling-5 average
+    # (clipped at 0, NaN history -> 0), identical to train.py's baseline.
+    if "fantasy_points_avg_last_5" in rows.columns:
+        rows["naive_points"] = (
+            pd.to_numeric(rows["fantasy_points_avg_last_5"], errors="coerce")
+            .fillna(0).clip(lower=0)
+        )
+    else:
+        rows["naive_points"] = 0.0
+    keep = ["game_id", "date", "season", "player_id", "player_name",
+            "team_id", "opponent_id", "is_home", "position",
+            "projected_points", "naive_points"]
+    keep = [c for c in keep if c in rows.columns]
     return rows[keep].sort_values(
         ["date", "projected_points"], ascending=[True, False]
     ).reset_index(drop=True)
 
 
 if __name__ == "__main__":
+    import argparse
+
     import load_historical
 
-    history = load_historical.load_all_seasons()
-    schedule_season, schedule = _schedule_for_cli()
-    positions = load_historical.load_positions()
+    parser = argparse.ArgumentParser(description="project upcoming games")
+    parser.add_argument("--league", default="nba", choices=["nba", "wnba"])
+    args = parser.parse_args()
+    history = load_historical.load_all_seasons(league=args.league)
+    schedule_season, schedule = _schedule_for_cli(args.league)
+    positions = load_historical.load_positions(args.league)
     if schedule.empty or positions.empty:
         raise SystemExit("Need a collected schedule + player_positions.json "
                          "(run the collector first).")
 
     print(f"Projecting {schedule_season} schedule ({len(schedule):,} games)...")
-    projections = project_upcoming(history, schedule, positions)
+    projections = project_upcoming(history, schedule, positions,
+                                   league=args.league)
     if projections.empty:
         print("No upcoming scheduled games to project.")
     else:

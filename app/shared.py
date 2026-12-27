@@ -2862,8 +2862,10 @@ def load_official_winners(season: str, league: str = "nba") -> dict:
 
 
 @st.cache_data(ttl=3600, show_spinner=False)
-def load_metrics() -> dict:
-    path = REPO_ROOT / "models" / "metrics.json"
+def load_metrics(league: str = "nba") -> dict:
+    name = "metrics.json" if leagues.validate(league) == "nba" \
+        else "metrics_wnba.json"
+    path = REPO_ROOT / "models" / name
     if not path.exists():
         return {}
     try:
@@ -2871,7 +2873,7 @@ def load_metrics() -> dict:
             return json.load(f)
     except (json.JSONDecodeError, OSError):
         _record_fallback_error(
-            "models/metrics.json is unreadable: the sidebar shows the "
+            f"models/{name} is unreadable: the sidebar shows the "
             "'train first' note instead of stale numbers."
         )
         return {}

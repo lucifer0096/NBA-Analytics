@@ -25,16 +25,24 @@ SEASON_ORDER = [f"{y}-{str(y + 1)[2:]}" for y in range(2010, 2040)]
 
 
 def _season_start_year(season: str) -> int:
-    match = re.fullmatch(r"(\d{4})-\d{2}", str(season))
-    if match is None:
-        raise ValueError(f"Invalid season label: {season!r}; expected YYYY-YY")
-    return int(match.group(1))
+    """Calendar start year of either label shape: the NBA's two-year
+    ``YYYY-YY`` (2010-11 -> 2010) and the WNBA's plain calendar year
+    ``YYYY`` (2026 -> 2026). Ordering only needs the start year, which is
+    also what makes chronological sorting work for both leagues."""
+    text = str(season)
+    match = re.fullmatch(r"(\d{4})-\d{2}", text)
+    if match is not None:
+        return int(match.group(1))
+    if re.fullmatch(r"\d{4}", text):
+        return int(text)
+    raise ValueError(
+        f"Invalid season label: {season!r}; expected YYYY-YY or YYYY"
+    )
 
 
 def _season_rank_map(seasons) -> dict:
-    known = {season: index for index, season in enumerate(SEASON_ORDER)}
-    unknown = sorted(set(map(str, seasons)) - set(known), key=_season_start_year)
-    return {season: index for index, season in enumerate(SEASON_ORDER + unknown)}
+    unique = sorted(set(map(str, seasons)), key=_season_start_year)
+    return {season: index for index, season in enumerate(unique)}
 
 
 def _season_sort_key(df: pd.DataFrame) -> pd.DataFrame:
@@ -230,9 +238,15 @@ def build_feature_table(df: pd.DataFrame) -> pd.DataFrame:
 
 
 if __name__ == "__main__":
+    import argparse
     import os
 
-    in_path = os.path.join("data", "processed", "historical_games.parquet")
+    parser = argparse.ArgumentParser(description="build the leak-free feature table")
+    parser.add_argument("--league", default="nba", choices=["nba", "wnba"])
+    args = parser.parse_args()
+    suffix = "_wnba" if args.league == "wnba" else ""
+    in_path = os.path.join("data", "processed",
+                           f"historical_games{suffix}.parquet")
     df = pd.read_parquet(in_path)
     print(f"Loaded {len(df):,} rows")
 
@@ -245,6 +259,6 @@ if __name__ == "__main__":
     has_signal = first_games["fantasy_points_avg_last_3"].notna().sum()
     print(f"First-career-game rows with a rolling avg (must be 0): {has_signal}")
 
-    out_path = os.path.join("data", "processed", "features.parquet")
+    out_path = os.path.join("data", "processed", f"features{suffix}.parquet")
     featured.to_parquet(out_path, index=False)
     print(f"Saved to {out_path}")

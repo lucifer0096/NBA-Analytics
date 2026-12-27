@@ -1,0 +1,150 @@
+"""Projection Accuracy — NBA + WNBA track record.
+
+Shows backtest (out-of-sample, leak-free) and live settled ledger accuracy.
+Backtest numbers are labelled as backtest and are never mixed with live
+pre-game snapshot rows.
+"""
+
+import json
+import os
+
+import pandas as pd
+import streamlit as st
+
+import shared
+import leagues
+
+st.set_page_config(page_title="Projection Accuracy — NBA/WNBA Analytics", page_icon="🎯", layout="wide")
+shared.inject_css()
+st.title("🎯 Projection Accuracy")
+st.caption(
+    "Track record for player-game projections. Backtest = out-of-sample seasons scored "
+    "from leak-free pre-game features (never training rows). Live = pre-game projection "
+    "snapshots settled against real ESPN box scores after games finish."
+)
+
+ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
+
+
+def _load_backtest(league: str) -> dict:
+    path = os.path.join(ROOT, "data", "dashboard_backtest.json")
+    if not os.path.exists(path):
+        return {}
+    try:
+        with open(path, encoding="utf-8") as f:
+            data = json.load(f)
+    except Exception:
+        return {}
+    return (data.get("leagues") or {}).get(league, {})
+
+
+def _load_projection_payload(league: str) -> dict:
+    return shared._read_fallback("dashboard_projections.json", league) or {}
+
+
+tabs = st.tabs(["NBA", "WNBA"])
+for tab, league in zip(tabs, ["nba", "wnba"]):
+    with tab:
+        st.subheader(f"{leagues.display(league)} projection track record")
+        backtest = _load_backtest(league)
+        if not backtest:
+            st.info("No committed backtest artifact found yet. Run: `python src/model/backtest.py`.")
+        else:
+            st.markdown("### Backtest (out-of-sample, labelled)")
+            st.caption(
+                "These rows are backtest results from finished seasons using only pre-game "
+                "(leak-free) features. They are separate from the live pre-game snapshot ledger."
+            )
+            seasons = backtest.get("seasons", {})
+            rows = []
+            for season, s in seasons.items():
+                overall = s.get("overall", {})
+                rows.append({
+                    "Season": season,
+                    "Kind": "Backtest",
+                    "n": overall.get("n"),
+                    "Model MAE": overall.get("mae"),
+                    "Naive MAE": overall.get("naive_mae"),
+                    "Bias": overall.get("bias"),
+                    "RMSE": overall.get("rmse"),
+                })
+            if rows:
+                st.dataframe(pd.DataFrame(rows), use_container_width=True, hide_index=True)
+
+            brier = backtest.get("brier_availability", {})
+            if brier:
+                st.markdown("#### Availability probability calibration (Brier)")
+                st.caption(
+                    "There is no win-probability/moneyline model in this repo. Brier score is reported "
+                    "for the model's P(plays) availability classifier (a real probability output). "
+                    "Closing-line value (CLV) is unavailable: no legitimate closing-line source is integrated."
+                )
+                st.dataframe(pd.DataFrame([{
+                    "n": brier.get("n"),
+                    "Brier": brier.get("brier"),
+                    "Base-rate Brier": brier.get("reference_brier"),
+                    "Skill vs base rate": brier.get("skill_score"),
+                    "Observed play rate": brier.get("base_rate"),
+                }]), use_container_width=True, hide_index=True)
+                cal = pd.DataFrame(brier.get("calibration_curve") or [])
+                if not cal.empty:
+                    st.markdown("##### Reliability curve (P(plays))")
+                    st.dataframe(cal, use_container_width=True, hide_index=True)
+
+            # projection error by band over time (from first eval season available)
+            for season, s in seasons.items():
+                bands = pd.DataFrame(s.get("bands") or [])
+                if not bands.empty:
+                    st.markdown(f"#### Calibration by projection band — {season} (backtest)")
+                    st.dataframe(bands, use_container_width=True, hide_index=True)
+                series = pd.DataFrame(s.get("error_over_time") or [])
+                if not series.empty:
+                    st.markdown(f"#### Error over time — {season} (backtest)")
+                    st.line_chart(series.set_index("date")[["mae", "rolling_mae", "bias"]])
+                misses = pd.DataFrame(s.get("biggest_misses") or [])
+                if not misses.empty:
+                    st.markdown(f"#### Biggest misses — {season} (backtest)")
+                    st.dataframe(misses, use_container_width=True, hide_index=True)
+                break
+
+            opt = backtest.get("optimizer_backtest", {})
+            if opt:
+                st.markdown("### Lineup optimizer backtest (pre-game projections only)")
+                st.caption(
+                    "Lineups built from pre-game projections only and scored against actual fantasy points. "
+                    "No salary cap / no team-count constraint in this optimizer; optimizer and greedy can tie "
+                    "when they pick the same eligible top players."
+                )
+                orows = []
+                for season, s in opt.get("seasons", {}).items():
+                    orows.append({
+                        "Season": season,
+                        "Slates": s.get("slates_scored"),
+                        "Skipped slates": s.get("slates_skipped"),
+                        "Optimizer avg": s.get("optimizer_avg"),
+                        "Greedy avg": s.get("greedy_avg"),
+                        "Random avg": s.get("random_avg"),
+                        "Optimizer - Greedy": s.get("optimizer_minus_greedy"),
+                        "Optimizer - Random": s.get("optimizer_minus_random"),
+                    })
+                if orows:
+                    st.dataframe(pd.DataFrame(orows), use_container_width=True, hide_index=True)
+                st.info(opt.get("caveat", ""))
+
+        st.markdown("### Live settled ledger (pre-game snapshots)")
+        buckets, meta, note = shared.load_projection_accuracy(shared.current_season_label(league) if hasattr(shared, 'current_season_label') else ("2026-27" if league=="nba" else "2026"), league)
+        st.caption(note)
+        if buckets:
+            st.dataframe(pd.DataFrame(buckets), use_container_width=True, hide_index=True)
+            st.caption(f"Scored: {meta.get('scored',0)} · Pending: {meta.get('pending',0)} · No player row: {meta.get('no_player_row',0)}")
+        else:
+            st.info("No live settled rows yet for this season. Pre-game snapshots will accumulate as the collector runs before games and settles after finals.")
+
+        proj = _load_projection_payload(league)
+        if proj:
+            st.markdown("### Latest projection snapshot")
+            st.caption(f"Season: {proj.get('season')} · Generated: {proj.get('_generated_utc')} · Games in window: {proj.get('games')} · Window days: {proj.get('window_days')}")
+            rows = (proj.get("projections") or [])[:50]
+            if rows:
+                st.dataframe(pd.DataFrame(rows), use_container_width=True, hide_index=True)
+        st.caption("CLV (closing-line value): unavailable — no legitimate closing-line source is integrated; no odds sites are scraped.")

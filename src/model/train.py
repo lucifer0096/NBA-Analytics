@@ -35,6 +35,35 @@ VALIDATION_SEASON = "2024-25"
 FINAL_HOLDOUT_SEASON = "2025-26"  # never touched during training/tuning
 EXCLUDED_SEASONS = [FINAL_HOLDOUT_SEASON]
 
+# Per-league training configuration. The NBA path keeps every historical
+# filename; the WNBA uses its own feature table + model + metrics names
+# (`leagues.named_path` convention, suffix before the extension).
+LEAGUE_CONFIG = {
+    "nba": {
+        "validation": VALIDATION_SEASON,
+        "holdout": FINAL_HOLDOUT_SEASON,
+        "features": os.path.join("data", "processed", "features.parquet"),
+        "model": os.path.join("models", "proj_model.txt"),
+        "metrics": os.path.join("models", "metrics.json"),
+        "play_model": os.path.join("models", "proj_model_play_classifier.txt"),
+        "points_model": os.path.join("models", "proj_model_points_given_played.txt"),
+        "suffix": "",
+    },
+    "wnba": {
+        # WNBA labels are plain calendar years. Validation = 2024, final
+        # holdout = 2025 (never trained on or tuned against).
+        "validation": "2024",
+        "holdout": "2025",
+        "features": os.path.join("data", "processed", "features_wnba.parquet"),
+        "model": os.path.join("models", "proj_model_wnba.txt"),
+        "metrics": os.path.join("models", "metrics_wnba.json"),
+        "play_model": os.path.join("models", "proj_model_play_classifier_wnba.txt"),
+        "points_model": os.path.join("models",
+                                     "proj_model_points_given_played_wnba.txt"),
+        "suffix": "_wnba",
+    },
+}
+
 TARGET_COLUMN = "fantasy_points"
 PLAYED_COLUMN = "played"  # derived in load_historical: min > 0
 
@@ -72,22 +101,25 @@ FEATURE_COLUMNS = [
 ]
 
 
-def load_training_data(path: str = None) -> pd.DataFrame:
+def load_training_data(path: str = None,
+                       excluded_seasons: list = None) -> pd.DataFrame:
     path = path or os.path.join("data", "processed", "features.parquet")
+    excluded = EXCLUDED_SEASONS if excluded_seasons is None else excluded_seasons
     df = pd.read_parquet(path)
-    df = df[~df["season"].isin(EXCLUDED_SEASONS)].copy()
+    df = df[~df["season"].isin(excluded)].copy()
     if PLAYED_COLUMN not in df.columns:
         df[PLAYED_COLUMN] = (df["min"].fillna(0) > 0).astype(int)
     return df
 
 
-def chronological_split(df: pd.DataFrame) -> tuple:
+def chronological_split(df: pd.DataFrame,
+                        validation_season: str = VALIDATION_SEASON) -> tuple:
     """Everything before VALIDATION_SEASON trains; VALIDATION_SEASON itself
     is the evaluation window; later seasons (including the holdout) stay out
     of both, so appending a newly-collected season can never silently change
     the historical validation result."""
-    train = df[df["season"] < VALIDATION_SEASON].copy()
-    val = df[df["season"] == VALIDATION_SEASON].copy()
+    train = df[df["season"] < validation_season].copy()
+    val = df[df["season"] == validation_season].copy()
     return train, val
 
 
@@ -138,17 +170,23 @@ def train_points_given_played(X_train: pd.DataFrame, y_train: pd.Series) -> lgb.
     return model
 
 
-def main() -> None:
-    df = load_training_data()
-    print(f"Loaded {len(df):,} rows (after excluding {EXCLUDED_SEASONS})")
+def main(league: str = "nba") -> None:
+    if league not in LEAGUE_CONFIG:
+        raise SystemExit(f"unknown league {league!r}")
+    cfg = LEAGUE_CONFIG[league]
+    validation_season = cfg["validation"]
+    holdout_season = cfg["holdout"]
+    df = load_training_data(cfg["features"], [holdout_season])
+    print(f"Loaded {len(df):,} rows for {league.upper()} "
+          f"(after excluding {holdout_season})")
 
-    train_df, val_df = chronological_split(df)
-    print(f"Train: {len(train_df):,} rows (seasons before {VALIDATION_SEASON})")
-    print(f"Validation: {len(val_df):,} rows (season {VALIDATION_SEASON})")
+    train_df, val_df = chronological_split(df, validation_season)
+    print(f"Train: {len(train_df):,} rows (seasons before {validation_season})")
+    print(f"Validation: {len(val_df):,} rows (season {validation_season})")
     if val_df.empty:
         raise SystemExit(
-            f"Validation season {VALIDATION_SEASON} has no rows -- collect it "
-            f"(`snapshot.py --season {VALIDATION_SEASON}`) or move VALIDATION_SEASON."
+            f"Validation season {validation_season} has no rows -- collect it "
+            f"(`snapshot.py --season {validation_season}`) or move VALIDATION_SEASON."
         )
 
     X_train, X_val = prepare_x(train_df), prepare_x(val_df)
@@ -156,8 +194,9 @@ def main() -> None:
     y_val = val_df[TARGET_COLUMN].astype(float)
 
     metrics = {
-        "validation_season": VALIDATION_SEASON,
-        "final_holdout_season": FINAL_HOLDOUT_SEASON,
+        "league": league,
+        "validation_season": validation_season,
+        "final_holdout_season": holdout_season,
         "n_train_rows": int(len(train_df)),
         "n_validation_rows": int(len(val_df)),
     }
@@ -165,7 +204,7 @@ def main() -> None:
     print("\nTraining single-stage model...")
     single_model = train_single_stage(X_train, y_train)
     single_pred = np.clip(single_model.predict(X_val), 0, None)
-    print(f"\n=== Validation results (season {VALIDATION_SEASON}) ===")
+    print(f"\n=== Validation results (season {validation_season}) ===")
     metrics["single_stage"] = evaluate("Single-stage model", y_val, single_pred)
 
     print("\nTraining two-stage model (P(plays) x E[points|plays])...")
@@ -211,13 +250,18 @@ def main() -> None:
     print(importance.to_string())
 
     os.makedirs("models", exist_ok=True)
-    single_model.booster_.save_model(os.path.join("models", "proj_model.txt"))
-    play_clf.booster_.save_model(os.path.join("models", "proj_model_play_classifier.txt"))
-    points_model.booster_.save_model(os.path.join("models", "proj_model_points_given_played.txt"))
-    with open(METRICS_PATH, "w", encoding="utf-8") as f:
+    single_model.booster_.save_model(cfg["model"])
+    play_clf.booster_.save_model(cfg["play_model"])
+    points_model.booster_.save_model(cfg["points_model"])
+    with open(cfg["metrics"], "w", encoding="utf-8") as f:
         json.dump(metrics, f, indent=2)
-    print("\nSaved 3 model files and metrics.json to models/")
+    print(f"\nSaved 3 model files and {cfg['metrics']}")
 
 
 if __name__ == "__main__":
-    main()
+    import argparse
+
+    parser = argparse.ArgumentParser(description="train the projection model")
+    parser.add_argument("--league", default="nba", choices=list(LEAGUE_CONFIG))
+    args = parser.parse_args()
+    main(args.league)
