@@ -1,4 +1,4 @@
-"""Kelly criterion calculator — sizing helper, not betting advice."""
+"""Optional Kelly criterion calculator — sizing helper, not betting advice."""
 
 import os
 import sys
@@ -10,12 +10,16 @@ import shared
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "..", "src", "model"))
 import kelly  # noqa: E402
 
-st.set_page_config(page_title="Kelly Calculator — NBA/WNBA Analytics", page_icon="🧮", layout="wide")
+st.set_page_config(page_title="Optional: Kelly Calculator — NBA/WNBA Analytics", page_icon="🧮", layout="wide")
 shared.inject_css()
-st.title("🧮 Kelly Criterion Calculator")
-st.caption("Maths helper for stake sizing. Not a pick, not a tip, not financial advice.")
+st.title("🧮 Optional: Kelly Criterion Calculator")
+st.caption("Optional maths helper for stake sizing. Not a pick, not a tip, not financial advice. Not part of the core stats/projection dashboard.")
 
+st.info("This is an optional tool. It is hidden by default and only runs the calculation if you opt in below.")
 st.warning(kelly.RESPONSIBLE_USE_NOTE)
+
+if not st.checkbox("Show Kelly calculator (optional)", value=False):
+    st.stop()
 
 with st.expander("Formula", expanded=False):
     st.code(kelly.FORMULA_TEXT)

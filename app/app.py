@@ -52,7 +52,7 @@ WNBA tab runs no projections). Left-nav pages carry the rest:
 - pages/3_GOAT_Rankings.py     -- the all-history GOAT ladder (both leagues)
 - pages/4_Player_Profile.py    -- careers, official accolades, progression chart
 - pages/5_Projection_Accuracy.py -- track record, calibration, backtest (both leagues)
-- pages/6_Kelly_Calculator.py  -- fractional Kelly sizing with responsible-use note
+- pages/6_Kelly_Calculator.py  -- optional fractional Kelly sizing (opt-in, responsible-use note)
 
 Presentation: shared.inject_css() owns the theme CSS (accent-gradient title,
 hero strip, metric cards, accent tabs) -- all CSS-only, built on Streamlit's

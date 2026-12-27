@@ -5,8 +5,8 @@
 finalized game's box score for the **WNBA (2010 → present)** and the **NBA
 (2010-11 → present)**, trains a **player-game projection model for each
 league**, and publishes a measurable track record, daily machine-readable
-projection snapshots, a lineup optimizer with a leak-free backtest, and a
-Kelly-criterion calculator.
+projection snapshots, a lineup optimizer with a leak-free backtest, and an
+optional Kelly-criterion calculator.
 
 Every dashboard page switches between the two leagues with the same tabs, and
 the two leagues share every loader, model pipeline, and fallback. The app runs
@@ -32,10 +32,10 @@ fresh; tests are deterministic and offline-first.
 5. **Lineup optimizer backtest** — PuLP MILP lineups built from pre-game-only
    projections, scored against actuals and compared with greedy and random
    baselines in both leagues.
-6. **Kelly calculator** — fractional-Kelly sizing with the formula shown,
-   caps, and a plain responsible-use note.
+6. **Optional Kelly calculator** — fractional-Kelly sizing with the formula shown,
+   caps, and a plain responsible-use note (opt-in, not part of the core stats/projection dashboard).
 7. **Dashboard** — Home (Schedule & Scores, Standings, Injuries, Awards
-   Ladder, Court View) plus left-nav pages: Projection Accuracy, Kelly
+   Ladder, Court View) plus left-nav pages: Projection Accuracy, Optional Kelly
    Calculator, All-Time Stats, GOAT Rankings, Player Profile. Every page has
    `NBA | WNBA` tabs (`?league=wnba` opens the WNBA tab first).
 
@@ -239,7 +239,7 @@ planned features only — no code was copied.
 
 - Sports Probabilities MCP by Elio Govea — ELO win probabilities, backtest
   engine, Kelly sizing and Brier calibration, distributed via MCP/API. The
-  calibration, Kelly calculator, API/MCP exposure and optimizer-backtest
+  calibration, optional Kelly calculator, API/MCP exposure and optimizer-backtest
   roadmap items came from that example.
 - deepshot by Francesco — a well-starred open-source NBA prediction project;
   a reminder that distribution and a public track record matter.
