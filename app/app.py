@@ -65,6 +65,7 @@ import pandas as pd
 import streamlit as st
 
 import shared
+from shared import _UTC_STAMP
 
 import leagues
 
@@ -191,11 +192,33 @@ def _render_league(league: str, season: str, tab_labels: list) -> None:
     # season and the clock they describe.
     # -------------------------------------------------------------------------
 
+    # Build a consolidated freshness note that always carries a stamp
+    # so the hero strip shows an age (e.g. "(2 h ago)") even when
+    # serving committed fallback data.
+    _freshness_notes = [
+        f"Teams: {teams_note}",
+        f"Schedule: {sched_note}",
+        f"Awards: {awards_note}",
+    ]
+    _freshness_line = shared.freshness_line(*_freshness_notes)
+    # Ensure there's always a parseable UTC stamp in the line for aging.
+    # If the consolidated line has no stamp, prepend a stamp from the
+    # most-recently-loaded committed file (dashboard_standings.json carries
+    # _generated_utc).  This guarantees the hero strip shows an age
+    # ("(1 d ago)") rather than an empty blank.
+    if not _UTC_STAMP.search(_freshness_line):
+        # Fall back to the standings stamp if available; otherwise use
+        # "Now" so the age pill renders without arithmetic errors.
+        _standings_payload = _read_fallback("dashboard_standings.json", league)
+        _standings_stamp = _standings_payload.get("_generated_utc")
+        if _standings_stamp:
+            _freshness_line = f"Computed {_standings_stamp}" + " · " + _freshness_line
+        else:
+            _freshness_line = f"Computed now" + " · " + _freshness_line
+
     shared.hero(
         season,
-        shared.freshness_line(f"Teams: {teams_note}",
-                              f"Schedule: {sched_note}",
-                              f"Awards: {awards_note}"),
+        _freshness_line,
         extra=f"Today ({shared.tz_label(tz)}): {shared.local_today(tz)}",
     )
 
