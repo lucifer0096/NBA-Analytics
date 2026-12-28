@@ -15,8 +15,10 @@ import html
 import json
 import re
 import sys
+import time
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
+from urllib.error import URLError
 from urllib.parse import quote
 from zoneinfo import ZoneInfo
 
@@ -33,6 +35,56 @@ sys.path.insert(0, str(REPO_ROOT / "src" / "model"))
 
 import espn_api  # noqa: E402
 import leagues  # noqa: E402
+
+# --- Live-fetch circuit breaker (dashboard process only) -------------------
+# First paint used to stack every loader's ESPN timeout serially: with a
+# hanging network each live-first loader burned the full 20s urlopen timeout
+# before falling back (16 calls on the home page measured 2026-12-28 -- at a
+# real 20s timeout that is a 120s+ hang, issue #15). The dashboard now caps
+# each live attempt at 10s and, after the first TIMEOUT, skips further live
+# attempts for 120s so the remaining loaders fall back to the committed
+# snapshots immediately. Only timeouts trip it: instant failures (offline
+# deploy, DNS) already fall back fast, and a slow-but-successful ESPN is
+# never penalised. The collector never imports this module (it calls
+# espn_api directly in its own process), so collector cadence/timeouts are
+# untouched. Tests that monkeypatch espn_api._get_json replace this wrapper
+# outright, which is exactly the instant-failure path they intend.
+_LIVE_CIRCUIT_OPEN_UNTIL = 0.0
+_DASHBOARD_LIVE_TIMEOUT = 10
+_LIVE_CIRCUIT_SECONDS = 120
+_original_get_json = espn_api._get_json
+
+
+def _get_json_with_circuit(url: str, timeout: int = 20) -> dict:
+    # (see the idempotent-wrap note below the definition)
+    global _LIVE_CIRCUIT_OPEN_UNTIL
+    if time.monotonic() < _LIVE_CIRCUIT_OPEN_UNTIL:
+        raise OSError(
+            "ESPN live fetch skipped after a recent timeout; "
+            "serving committed snapshot data"
+        )
+    try:
+        return _original_get_json(
+            url, timeout=min(timeout, _DASHBOARD_LIVE_TIMEOUT)
+        )
+    except TimeoutError:
+        _LIVE_CIRCUIT_OPEN_UNTIL = time.monotonic() + _LIVE_CIRCUIT_SECONDS
+        raise
+    except URLError as exc:
+        # urlopen surfaces connect/read timeouts both bare and wrapped.
+        if isinstance(getattr(exc, "reason", None), TimeoutError):
+            _LIVE_CIRCUIT_OPEN_UNTIL = (
+                time.monotonic() + _LIVE_CIRCUIT_SECONDS
+            )
+        raise
+
+
+_get_json_with_circuit._dashboard_circuit = True  # type: ignore[attr-defined]
+# Idempotent wrap: Streamlit/AppTest can re-execute module imports in one
+# process. Without the guard, a reload would capture the previous wrapper
+# (or a test stub) as _original_get_json and stack stale circuit state.
+if not getattr(espn_api._get_json, "_dashboard_circuit", False):
+    espn_api._get_json = _get_json_with_circuit
 
 # Award display constants (STAT_LABELS/RACE_FORMULAS/...) come from the module
 # that computes them, so the UI can never show a label/formula that disagrees

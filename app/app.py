@@ -209,12 +209,14 @@ def _render_league(league: str, season: str, tab_labels: list) -> None:
     if not _UTC_STAMP.search(_freshness_line):
         # Fall back to the standings stamp if available; otherwise use
         # "Now" so the age pill renders without arithmetic errors.
-        _standings_payload = _read_fallback("dashboard_standings.json", league)
+        _standings_payload = shared._read_fallback(
+            "dashboard_standings.json", league
+        )
         _standings_stamp = _standings_payload.get("_generated_utc")
         if _standings_stamp:
             _freshness_line = f"Computed {_standings_stamp}" + " · " + _freshness_line
         else:
-            _freshness_line = f"Computed now" + " · " + _freshness_line
+            _freshness_line = "Computed now" + " · " + _freshness_line
 
     shared.hero(
         season,

@@ -92,6 +92,35 @@ def test_home_page_renders_offline(offline_espn):
     assert "no auth" not in text.lower()
 
 
+def test_live_fetch_circuit_opens_after_first_timeout(monkeypatch):
+    """Issue #15: a hanging ESPN must not stack its timeout across every
+    loader on first paint (16 live calls measured on the home page). The
+    dashboard wrapper caps the first attempt at 10s; after the first
+    timeout it fails later live attempts instantly so the committed
+    snapshots render. The collector (separate process, no shared import)
+    keeps its own 20s timeout untouched."""
+    import shared
+
+    calls = []
+
+    def hanging(url, timeout=20):
+        calls.append(timeout)
+        raise TimeoutError("simulated hang")
+
+    monkeypatch.setattr(shared, "_original_get_json", hanging)
+    monkeypatch.setattr(shared, "_LIVE_CIRCUIT_OPEN_UNTIL", 0.0)
+    # Call the wrapper directly: AppTest reloads modules and other tests
+    # monkeypatch espn_api._get_json, so the module attribute's identity
+    # is not stable across the suite -- the wrapper's own behaviour is
+    # the contract under test.
+    with pytest.raises(TimeoutError):
+        shared._get_json_with_circuit("https://example.invalid/teams")
+    assert calls == [shared._DASHBOARD_LIVE_TIMEOUT]
+    with pytest.raises(OSError, match="skipped after a recent timeout"):
+        shared._get_json_with_circuit("https://example.invalid/standings")
+    assert calls == [shared._DASHBOARD_LIVE_TIMEOUT]
+
+
 def test_home_page_falls_back_to_committed_data(offline_espn):
     """With live calls dead, committed fallbacks still feed the page: the
     freshness caption must say 'Offline fallback', never crash -- and the
