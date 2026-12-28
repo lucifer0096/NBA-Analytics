@@ -1644,19 +1644,6 @@
    "game_id": "401910210",
    "date": "2026-12-29T03:30Z",
    "season": "2026-27",
-   "player_id": 3978,
-   "player_name": "DeMar DeRozan",
-   "team_id": 7,
-   "opponent_id": 16,
-   "is_home": true,
-   "position": "G",
-   "projected_points": 12.6341795465,
-   "naive_points": 17.6
-  },
-  {
-   "game_id": "401910210",
-   "date": "2026-12-29T03:30Z",
-   "season": "2026-27",
    "player_id": 4432847,
    "player_name": "Terrence Shannon Jr.",
    "team_id": 16,
@@ -10861,19 +10848,6 @@
    "game_id": "401910230",
    "date": "2026-12-31T21:00Z",
    "season": "2026-27",
-   "player_id": 3978,
-   "player_name": "DeMar DeRozan",
-   "team_id": 7,
-   "opponent_id": 16,
-   "is_home": false,
-   "position": "G",
-   "projected_points": 12.2431073076,
-   "naive_points": 17.6
-  },
-  {
-   "game_id": "401910230",
-   "date": "2026-12-31T21:00Z",
-   "season": "2026-27",
    "player_id": 4698719,
    "player_name": "Trevon Brazile",
    "team_id": 7,
@@ -16308,19 +16282,6 @@
    "game_id": "401910242",
    "date": "2027-01-02T22:00Z",
    "season": "2026-27",
-   "player_id": 3978,
-   "player_name": "DeMar DeRozan",
-   "team_id": 7,
-   "opponent_id": 18,
-   "is_home": true,
-   "position": "G",
-   "projected_points": 12.6801033034,
-   "naive_points": 17.6
-  },
-  {
-   "game_id": "401910242",
-   "date": "2027-01-02T22:00Z",
-   "season": "2026-27",
    "player_id": 4277869,
    "player_name": "Jose Alvarado",
    "team_id": 18,
@@ -20515,19 +20476,6 @@
    "position": "F",
    "projected_points": 12.9398429036,
    "naive_points": 14.4
-  },
-  {
-   "game_id": "401910251",
-   "date": "2027-01-03T22:00Z",
-   "season": "2026-27",
-   "player_id": 3978,
-   "player_name": "DeMar DeRozan",
-   "team_id": 7,
-   "opponent_id": 8,
-   "is_home": true,
-   "position": "G",
-   "projected_points": 12.7725525447,
-   "naive_points": 17.6
   },
   {
    "game_id": "401910251",
@@ -30426,19 +30374,6 @@
    "game_id": "401910272",
    "date": "2027-01-06T03:00Z",
    "season": "2026-27",
-   "player_id": 3978,
-   "player_name": "DeMar DeRozan",
-   "team_id": 7,
-   "opponent_id": 21,
-   "is_home": true,
-   "position": "G",
-   "projected_points": 12.7563284791,
-   "naive_points": 17.6
-  },
-  {
-   "game_id": "401910272",
-   "date": "2027-01-06T03:00Z",
-   "season": "2026-27",
    "player_id": 4277848,
    "player_name": "Marvin Bagley III",
    "team_id": 7,
@@ -34100,19 +34035,6 @@
    "position": "G",
    "projected_points": 12.2820444396,
    "naive_points": 15.4
-  },
-  {
-   "game_id": "401910280",
-   "date": "2027-01-08T00:00Z",
-   "season": "2026-27",
-   "player_id": 3978,
-   "player_name": "DeMar DeRozan",
-   "team_id": 7,
-   "opponent_id": 30,
-   "is_home": false,
-   "position": "G",
-   "projected_points": 12.2020406928,
-   "naive_points": 17.6
   },
   {
    "game_id": "401910280",
@@ -42685,19 +42607,6 @@
    "game_id": "401910299",
    "date": "2027-01-09T22:00Z",
    "season": "2026-27",
-   "player_id": 3978,
-   "player_name": "DeMar DeRozan",
-   "team_id": 7,
-   "opponent_id": 5,
-   "is_home": false,
-   "position": "G",
-   "projected_points": 11.967663939,
-   "naive_points": 17.6
-  },
-  {
-   "game_id": "401910299",
-   "date": "2027-01-09T22:00Z",
-   "season": "2026-27",
    "player_id": 4277848,
    "player_name": "Marvin Bagley III",
    "team_id": 7,
@@ -49546,19 +49455,6 @@
    "naive_points": 19.0
   },
   {
-   "game_id": "401910316",
-   "date": "2027-01-12T00:00Z",
-   "season": "2026-27",
-   "player_id": 3978,
-   "player_name": "DeMar DeRozan",
-   "team_id": 7,
-   "opponent_id": 18,
-   "is_home": false,
-   "position": "G",
-   "projected_points": 11.7299141871,
-   "naive_points": 17.6
-  },
-  {
    "game_id": "401910313",
    "date": "2027-01-12T00:00Z",
    "season": "2026-27",
@@ -53262,19 +53158,6 @@
    "position": "G",
    "projected_points": 12.6501066531,
    "naive_points": 19.0
-  },
-  {
-   "game_id": "401910323",
-   "date": "2027-01-13T01:00Z",
-   "season": "2026-27",
-   "player_id": 3978,
-   "player_name": "DeMar DeRozan",
-   "team_id": 7,
-   "opponent_id": 15,
-   "is_home": false,
-   "position": "G",
-   "projected_points": 12.0968427013,
-   "naive_points": 17.6
   },
   {
    "game_id": "401910323",
@@ -61431,19 +61314,6 @@
    "game_id": "401910339",
    "date": "2027-01-15T02:00Z",
    "season": "2026-27",
-   "player_id": 3978,
-   "player_name": "DeMar DeRozan",
-   "team_id": 7,
-   "opponent_id": 29,
-   "is_home": true,
-   "position": "G",
-   "projected_points": 11.8365808289,
-   "naive_points": 17.6
-  },
-  {
-   "game_id": "401910339",
-   "date": "2027-01-15T02:00Z",
-   "season": "2026-27",
    "player_id": 4277848,
    "player_name": "Marvin Bagley III",
    "team_id": 7,
@@ -69010,19 +68880,6 @@
    "game_id": "401910356",
    "date": "2027-01-17T02:00Z",
    "season": "2026-27",
-   "player_id": 3978,
-   "player_name": "DeMar DeRozan",
-   "team_id": 7,
-   "opponent_id": 30,
-   "is_home": true,
-   "position": "G",
-   "projected_points": 12.4170681158,
-   "naive_points": 17.6
-  },
-  {
-   "game_id": "401910356",
-   "date": "2027-01-17T02:00Z",
-   "season": "2026-27",
    "player_id": 4277848,
    "player_name": "Marvin Bagley III",
    "team_id": 7,
@@ -72312,19 +72169,6 @@
    "game_id": "401910363",
    "date": "2027-01-18T01:00Z",
    "season": "2026-27",
-   "player_id": 3978,
-   "player_name": "DeMar DeRozan",
-   "team_id": 7,
-   "opponent_id": 19,
-   "is_home": true,
-   "position": "G",
-   "projected_points": 11.8848380812,
-   "naive_points": 17.6
-  },
-  {
-   "game_id": "401910363",
-   "date": "2027-01-18T01:00Z",
-   "season": "2026-27",
    "player_id": 4277848,
    "player_name": "Marvin Bagley III",
    "team_id": 7,
@@ -74831,7 +74675,7 @@
    "naive_points": 0.0
   }
  ],
- "_generated_utc": "2026-12-28T17:16:52Z",
+ "_generated_utc": "2026-12-28T22:33:54Z",
  "source": "local",
- "generated_utc": "2026-12-28T17:16:52Z"
+ "generated_utc": "2026-12-28T22:33:54Z"
 }

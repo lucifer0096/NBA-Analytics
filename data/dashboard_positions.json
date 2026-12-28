@@ -775,12 +775,6 @@
    "team_id": 7
   },
   {
-   "player_id": 3978,
-   "player_name": "DeMar DeRozan",
-   "position": "G",
-   "team_id": 7
-  },
-  {
    "player_id": 4065813,
    "player_name": "Alpha Diallo",
    "position": "F",
@@ -3199,6 +3193,6 @@
    "team_id": 27
   }
  ],
- "_generated_utc": "2026-12-27T07:47:45Z",
+ "_generated_utc": "2026-12-28T22:30:36Z",
  "source": "local"
 }
