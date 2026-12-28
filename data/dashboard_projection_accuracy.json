@@ -21,38 +21,42 @@
    "buckets": [
     {
      "bucket": "Same day",
-     "n": 879,
-     "mae": 7.26,
-     "bias": 0.29,
-     "rmse": 9.69
+     "n": 1033,
+     "mae": 7.19,
+     "bias": 0.32,
+     "rmse": 9.62,
+     "naive_mae": 7.17,
+     "n_naive": 154
     },
     {
      "bucket": "1-2 days out",
-     "n": 3230,
+     "n": 3535,
      "mae": 7.34,
-     "bias": 0.11,
-     "rmse": 9.66
+     "bias": 0.19,
+     "rmse": 9.67,
+     "naive_mae": 8.1,
+     "n_naive": 151
     },
     {
      "bucket": "3-7 days out",
-     "n": 3175,
-     "mae": 7.48,
-     "bias": 0.43,
+     "n": 3479,
+     "mae": 7.49,
+     "bias": 0.51,
      "rmse": 9.9
     },
     {
      "bucket": "8-14 days out",
-     "n": 2149,
-     "mae": 7.9,
-     "bias": 1.56,
-     "rmse": 10.35
+     "n": 2452,
+     "mae": 7.85,
+     "bias": 1.62,
+     "rmse": 10.3
     },
     {
      "bucket": "15-21 days out",
-     "n": 783,
-     "mae": 8.49,
-     "bias": 4.22,
-     "rmse": 11.26
+     "n": 1082,
+     "mae": 8.52,
+     "bias": 4.34,
+     "rmse": 11.27
     }
    ],
    "bands": [
@@ -60,86 +64,86 @@
      "band": "0-10",
      "lo": 0.0,
      "hi": 10.0,
-     "n": 3358,
-     "mean_projected": 4.82,
-     "mean_actual": 5.58,
-     "calibration_gap": 0.76,
-     "mae": 5.5,
-     "bias": 0.76,
-     "rmse": 7.49
+     "n": 3873,
+     "mean_projected": 4.84,
+     "mean_actual": 5.77,
+     "calibration_gap": 0.92,
+     "mae": 5.63,
+     "bias": 0.92,
+     "rmse": 7.69
     },
     {
      "band": "10-20",
      "lo": 10.0,
      "hi": 20.0,
-     "n": 3009,
-     "mean_projected": 14.95,
-     "mean_actual": 15.82,
-     "calibration_gap": 0.87,
-     "mae": 7.8,
-     "bias": 0.87,
-     "rmse": 9.99
+     "n": 3392,
+     "mean_projected": 14.94,
+     "mean_actual": 16.05,
+     "calibration_gap": 1.11,
+     "mae": 7.77,
+     "bias": 1.11,
+     "rmse": 9.97
     },
     {
      "band": "20-30",
      "lo": 20.0,
      "hi": 30.0,
-     "n": 2223,
-     "mean_projected": 24.72,
-     "mean_actual": 26.06,
-     "calibration_gap": 1.34,
-     "mae": 8.85,
-     "bias": 1.34,
-     "rmse": 11.29
+     "n": 2487,
+     "mean_projected": 24.71,
+     "mean_actual": 25.93,
+     "calibration_gap": 1.21,
+     "mae": 8.76,
+     "bias": 1.21,
+     "rmse": 11.21
     },
     {
      "band": "30-40",
      "lo": 30.0,
      "hi": 40.0,
-     "n": 1222,
-     "mean_projected": 34.07,
-     "mean_actual": 33.84,
-     "calibration_gap": -0.23,
-     "mae": 9.54,
-     "bias": -0.23,
-     "rmse": 12.13
+     "n": 1377,
+     "mean_projected": 34.03,
+     "mean_actual": 34.18,
+     "calibration_gap": 0.16,
+     "mae": 9.65,
+     "bias": 0.16,
+     "rmse": 12.21
     },
     {
      "band": "40-50",
      "lo": 40.0,
      "hi": 50.0,
-     "n": 321,
-     "mean_projected": 44.06,
+     "n": 368,
+     "mean_projected": 44.01,
      "mean_actual": 45.45,
-     "calibration_gap": 1.38,
-     "mae": 10.17,
-     "bias": 1.38,
-     "rmse": 13.15
+     "calibration_gap": 1.44,
+     "mae": 10.27,
+     "bias": 1.44,
+     "rmse": 13.17
     },
     {
      "band": "50+",
      "lo": 50.0,
      "hi": null,
-     "n": 83,
-     "mean_projected": 53.2,
-     "mean_actual": 57.0,
-     "calibration_gap": 3.8,
-     "mae": 11.11,
-     "bias": 3.8,
-     "rmse": 14.28
+     "n": 84,
+     "mean_projected": 53.18,
+     "mean_actual": 56.89,
+     "calibration_gap": 3.71,
+     "mae": 11.02,
+     "bias": 3.71,
+     "rmse": 14.2
     }
    ],
    "overall": {
-    "n": 10216,
-    "mae": 7.58,
-    "bias": 0.84,
-    "rmse": 10.01
+    "n": 11581,
+    "mae": 7.59,
+    "bias": 0.99,
+    "rmse": 10.03
    },
    "naive": {
-    "n": 0,
-    "mae": null,
-    "model_mae": null,
-    "delta": null
+    "n": 305,
+    "mae": 7.63,
+    "model_mae": 7.26,
+    "delta": -0.37
    },
    "series": [
     {
@@ -151,26 +155,33 @@
     },
     {
      "date": "2026-12-27",
-     "n": 384,
-     "mae": 7.55,
-     "bias": 1.51,
-     "rolling_mae": 7.88
+     "n": 1154,
+     "mae": 7.34,
+     "bias": 1.56,
+     "rolling_mae": 7.58
+    },
+    {
+     "date": "2026-12-28",
+     "n": 595,
+     "mae": 8.22,
+     "bias": 2.68,
+     "rolling_mae": 7.75
     },
     {
      "date": "nan",
      "n": 9314,
      "mae": 7.55,
      "bias": 0.75,
-     "rolling_mae": 7.58
+     "rolling_mae": 7.59
     }
    ],
-   "scored": 10216,
-   "no_player_row": 4063,
-   "dnp_zero": 1523,
-   "pending": 13023
+   "scored": 11581,
+   "no_player_row": 4629,
+   "dnp_zero": 1707,
+   "pending": 11872
   }
  },
- "_generated_utc": "2026-12-27T18:09:52Z",
+ "_generated_utc": "2026-12-28T08:56:08Z",
  "source": "local",
- "generated_utc": "2026-12-27T18:09:52Z"
+ "generated_utc": "2026-12-28T08:56:08Z"
 }
