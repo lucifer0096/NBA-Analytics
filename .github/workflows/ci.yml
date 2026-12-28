@@ -35,7 +35,7 @@ jobs:
       - name: Set up Python
         uses: actions/setup-python@v7
         with:
-          # 3.12+ is required: requirements.txt pins numpy==2.5.3, which
+          # 3.12+ is required: requirements.txt pins numpy==2.5.5, which
           # declares requires_python>=3.12 and ships no cp311 wheel. 3.14
           # matches the Streamlit Cloud runtime the app actually deploys on.
           python-version: "3.14"

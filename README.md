@@ -1,5 +1,13 @@
 # NBA Analytics — NBA + WNBA player projections and analytics
 
+[![CI](https://github.com/lucifer0096/NBA-Analytics/actions/workflows/ci.yml/badge.svg)](https://github.com/lucifer0096/NBA-Analytics/actions/workflows/ci.yml)
+![Python 3.14](https://img.shields.io/badge/Python-3.14-blue)
+![Streamlit](https://img.shields.io/badge/Streamlit-dashboard-FF4B4B)
+
+Portfolio project by Rahul Bhaskaran (Auckland, NZ): dual-league NBA + WNBA
+player projections with a measured track record, built end-to-end (collector,
+per-league LightGBM models, leak-free backtest, dashboard, daily snapshots).
+
 **Dual-league basketball analytics, led by WNBA coverage**, built on
 **ESPN's free public APIs** (no auth, no API key): one pipeline collects every
 finalized game's box score for the **WNBA (2010 → present)** and the **NBA
@@ -62,7 +70,7 @@ the NBA model is never reused for WNBA rows.
 ## Quickstart
 
 ```bash
-pip install -r requirements.txt   # exact tested pins, Python 3.12+ (3.14 matches CI)
+pip install -r requirements.txt -r requirements-dev.txt   # exact tested pins, Python 3.12+ (3.14 matches CI); dev file adds ruff/pytest-cov
 
 streamlit run app/app.py          # dashboard; runs offline from committed data/dashboard_* fallbacks
 
@@ -75,7 +83,7 @@ python src/model/load_historical.py                  # raw box scores → data/p
 python src/model/features.py                         # → features.parquet (leak-free feature table)
 python src/model/train.py                            # → models/proj_model.txt + metrics.json
 
-pytest -q                         # deterministic tests + offline dashboard render tests (~10s, no network)
+pytest -q                         # deterministic tests + offline dashboard render tests (no network)
 pytest -m live                    # live ESPN-API checks (needs network)
 ruff check app src                # lint, the same rule set CI gates on
 ```
@@ -110,8 +118,13 @@ collector's raw data (Streamlit Cloud can't run the collector: `data/raw/`
 is gitignored, and no view needs raw anyway -- standings, schedules,
 postseason, races, leaderboards and profiles all read committed files):
 
-1. Push this repo to GitHub (see [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md)
-   for the exact commands if you're pushing it for the first time).
+1. This repo is already published at
+   [github.com/lucifer0096/NBA-Analytics](https://github.com/lucifer0096/NBA-Analytics)
+   — select it directly below. There is currently **no live Streamlit
+   dashboard URL recorded in this repo**; run it locally (Quickstart above)
+   or deploy with the steps below, then add the deployed URL here and as
+   the GitHub repo homepage. (First-time publish commands for a fork:
+   [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md).)
 2. On [share.streamlit.io](https://share.streamlit.io): **New app** →
    pick the repo → **Main file path** `app/app.py` → **Deploy**.
    Python version follows `requirements.txt` (3.14, same as CI).

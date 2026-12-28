@@ -1,8 +1,15 @@
 # Deployment
 
-## 1. Push to GitHub
+## 1. Repository — already published
 
-This repo may already have a remote. From the repo root:
+This repo is published at
+<https://github.com/lucifer0096/NBA-Analytics>; Streamlit Community Cloud
+can deploy it as-is (step 2). There is currently no live dashboard URL
+recorded in the repo — after deploying, add the URL to the README and as
+the GitHub repo homepage.
+
+Only if you are publishing your own fork/clone for the first time, from
+the repo root:
 
 ```bash
 # Create an empty repo named NBA-Analytics on github.com/new (no README:

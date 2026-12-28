@@ -1,5 +1,12 @@
 __pycache__/
 *.pyc
+
+# Local secrets -- never commit (Streamlit reads .streamlit/secrets.toml;
+# the app itself needs no key, ESPN's APIs are unauthenticated).
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
 .ipynb_checkpoints/
 .venv/
 venv/
@@ -12,6 +19,9 @@ venv/
 # copies committed at the paths below (see refresh_dashboard_fallbacks.py),
 # because Streamlit Cloud can't run the collector itself.
 data/raw/
+# NOTE: data/raw_wnba/ is deliberately NOT ignored -- the WNBA tree is
+# small enough to ship with the repo (see docs/DEPLOYMENT.md), unlike the
+# NBA's ~20k-file backfill above.
 
 # Processed data is normally gitignored (regenerates via load_historical.py +
 # features.py against data/raw/), EXCEPT the committed artifacts below: the
