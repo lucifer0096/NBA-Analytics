@@ -3756,8 +3756,8 @@
    "opponent_id": 29,
    "is_home": false,
    "position": "F",
-   "projected_points": 19.4496598355,
-   "naive_points": 24.0
+   "projected_points": 19.3855689397,
+   "naive_points": 23.8
   },
   {
    "game_id": "401910215",
@@ -4199,7 +4199,7 @@
    "is_home": false,
    "position": "F",
    "projected_points": 7.5289193952,
-   "naive_points": 4.8
+   "naive_points": 5.0
   },
   {
    "game_id": "401910216",
@@ -8930,8 +8930,8 @@
    "opponent_id": 30,
    "is_home": false,
    "position": "F",
-   "projected_points": 20.1636847456,
-   "naive_points": 24.0
+   "projected_points": 19.91677089,
+   "naive_points": 23.8
   },
   {
    "game_id": "401910226",
@@ -9087,7 +9087,7 @@
    "is_home": false,
    "position": "F",
    "projected_points": 7.6177374748,
-   "naive_points": 4.8
+   "naive_points": 5.0
   },
   {
    "game_id": "401910226",
@@ -13051,8 +13051,8 @@
    "opponent_id": 27,
    "is_home": false,
    "position": "F",
-   "projected_points": 20.1259152608,
-   "naive_points": 24.0
+   "projected_points": 19.8790014051,
+   "naive_points": 23.8
   },
   {
    "game_id": "401910235",
@@ -13208,7 +13208,7 @@
    "is_home": false,
    "position": "F",
    "projected_points": 7.2730872792,
-   "naive_points": 4.8
+   "naive_points": 5.0
   },
   {
    "game_id": "401910235",
@@ -22346,8 +22346,8 @@
    "opponent_id": 16,
    "is_home": false,
    "position": "F",
-   "projected_points": 19.4156370264,
-   "naive_points": 24.0
+   "projected_points": 19.1687231707,
+   "naive_points": 23.8
   },
   {
    "game_id": "401910257",
@@ -22880,7 +22880,7 @@
    "is_home": false,
    "position": "F",
    "projected_points": 6.7665694613,
-   "naive_points": 4.8
+   "naive_points": 5.0
   },
   {
    "game_id": "401910255",
@@ -32161,8 +32161,8 @@
    "opponent_id": 11,
    "is_home": true,
    "position": "F",
-   "projected_points": 18.7926698915,
-   "naive_points": 24.0
+   "projected_points": 18.5728596625,
+   "naive_points": 23.8
   },
   {
    "game_id": "401910276",
@@ -32513,7 +32513,7 @@
    "is_home": true,
    "position": "F",
    "projected_points": 5.9929828723,
-   "naive_points": 4.8
+   "naive_points": 5.0
   },
   {
    "game_id": "401910277",
@@ -40540,19 +40540,6 @@
    "game_id": "401910295",
    "date": "2027-01-09T01:00Z",
    "season": "2026-27",
-   "player_id": 5061568,
-   "player_name": "Carter Bryant",
-   "team_id": 24,
-   "opponent_id": 29,
-   "is_home": true,
-   "position": "F",
-   "projected_points": 16.6527196469,
-   "naive_points": 24.0
-  },
-  {
-   "game_id": "401910295",
-   "date": "2027-01-09T01:00Z",
-   "season": "2026-27",
    "player_id": 4432810,
    "player_name": "Isaiah Stewart",
    "team_id": 29,
@@ -40561,6 +40548,19 @@
    "position": "C",
    "projected_points": 16.5172516727,
    "naive_points": 21.0
+  },
+  {
+   "game_id": "401910295",
+   "date": "2027-01-09T01:00Z",
+   "season": "2026-27",
+   "player_id": 5061568,
+   "player_name": "Carter Bryant",
+   "team_id": 24,
+   "opponent_id": 29,
+   "is_home": true,
+   "position": "F",
+   "projected_points": 16.4829503859,
+   "naive_points": 23.8
   },
   {
    "game_id": "401910294",
@@ -40807,7 +40807,7 @@
    "is_home": true,
    "position": "F",
    "projected_points": 5.7716320378,
-   "naive_points": 4.8
+   "naive_points": 5.0
   },
   {
    "game_id": "401910295",
@@ -45447,8 +45447,8 @@
    "opponent_id": 1,
    "is_home": false,
    "position": "F",
-   "projected_points": 16.5606947494,
-   "naive_points": 24.0
+   "projected_points": 16.6134606816,
+   "naive_points": 23.8
   },
   {
    "game_id": "401910305",
@@ -45591,7 +45591,7 @@
    "is_home": false,
    "position": "F",
    "projected_points": 5.7962443694,
-   "naive_points": 4.8
+   "naive_points": 5.0
   },
   {
    "game_id": "401910305",
@@ -58844,6 +58844,19 @@
    "game_id": "401910334",
    "date": "2027-01-14T19:00Z",
    "season": "2026-27",
+   "player_id": 5061568,
+   "player_name": "Carter Bryant",
+   "team_id": 24,
+   "opponent_id": 3,
+   "is_home": true,
+   "position": "F",
+   "projected_points": 15.123701239,
+   "naive_points": 23.8
+  },
+  {
+   "game_id": "401910334",
+   "date": "2027-01-14T19:00Z",
+   "season": "2026-27",
    "player_id": 4869780,
    "player_name": "Derik Queen",
    "team_id": 3,
@@ -58852,19 +58865,6 @@
    "position": "C",
    "projected_points": 15.1060472975,
    "naive_points": 20.6
-  },
-  {
-   "game_id": "401910334",
-   "date": "2027-01-14T19:00Z",
-   "season": "2026-27",
-   "player_id": 5061568,
-   "player_name": "Carter Bryant",
-   "team_id": 24,
-   "opponent_id": 3,
-   "is_home": true,
-   "position": "F",
-   "projected_points": 14.9749476265,
-   "naive_points": 24.0
   },
   {
    "game_id": "401910334",
@@ -59007,7 +59007,7 @@
    "is_home": true,
    "position": "F",
    "projected_points": 4.9923950128,
-   "naive_points": 4.8
+   "naive_points": 5.0
   },
   {
    "game_id": "401910334",
@@ -69471,8 +69471,8 @@
    "opponent_id": 3,
    "is_home": false,
    "position": "F",
-   "projected_points": 14.872495715,
-   "naive_points": 24.0
+   "projected_points": 14.9999056099,
+   "naive_points": 23.8
   },
   {
    "game_id": "401910357",
@@ -69602,7 +69602,7 @@
    "is_home": false,
    "position": "F",
    "projected_points": 5.0553593506,
-   "naive_points": 4.8
+   "naive_points": 5.0
   },
   {
    "game_id": "401910357",
@@ -74831,7 +74831,7 @@
    "naive_points": 0.0
   }
  ],
- "_generated_utc": "2026-12-28T13:46:36Z",
+ "_generated_utc": "2026-12-28T14:55:33Z",
  "source": "local",
- "generated_utc": "2026-12-28T13:46:36Z"
+ "generated_utc": "2026-12-28T14:55:33Z"
 }
