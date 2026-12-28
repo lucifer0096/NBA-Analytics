@@ -1,11 +1,25 @@
 {
  "injuries": [
   {
-   "player_name": "Corey Kispert",
+   "player_name": "CJ McCollum",
    "team": "Atlanta Hawks",
    "status": "Out",
+   "detail": "Atlanta recalled McCollum (calf) from the G League's College Park Skyhawks on Sunday.",
+   "date": "2026-12-28T15:34Z"
+  },
+  {
+   "player_name": "Corey Kispert",
+   "team": "Atlanta Hawks",
+   "status": "Day-To-Day",
    "detail": "Kispert (personal) has been ruled out for Sunday's game against the Spurs.",
-   "date": "2026-12-27T19:05Z"
+   "date": "2026-12-28T15:27Z"
+  },
+  {
+   "player_name": "Mouhamed Gueye",
+   "team": "Atlanta Hawks",
+   "status": "Out",
+   "detail": "Atlanta recalled Gueye (foot) from the G League's College Park Skyhawks on Sunday.",
+   "date": "2026-12-28T15:24Z"
   },
   {
    "player_name": "Aaron Wiggins",
@@ -13,20 +27,6 @@
    "status": "Out",
    "detail": "Wiggins has been diagnosed with left Achilles tendinitis and will be re-evaluated in 10-14 days, Brad Rowland of the Locked On Podcast Network reports.",
    "date": "2026-12-19T21:43Z"
-  },
-  {
-   "player_name": "Mouhamed Gueye",
-   "team": "Atlanta Hawks",
-   "status": "Out",
-   "detail": "Atlanta recalled Gueye (foot) from the G League's College Park Skyhawks on Tuesday.",
-   "date": "2026-12-16T15:46Z"
-  },
-  {
-   "player_name": "CJ McCollum",
-   "team": "Atlanta Hawks",
-   "status": "Out",
-   "detail": "The Hawks announced Tuesday that McCollum (calf) has progressed to basketball activities and will be re-evaluated in approximately 10-to-14 days.",
-   "date": "2026-12-15T18:49Z"
   },
   {
    "player_name": "Jalen Johnson",
@@ -57,11 +57,18 @@
    "date": "2026-11-23T15:22Z"
   },
   {
+   "player_name": "Coby White",
+   "team": "Charlotte Hornets",
+   "status": "Day-To-Day",
+   "detail": "White (groin) will be re-evaluated after Sunday's game at Miami, Owen Watterson of Buzz City Breakdown reports.",
+   "date": "2026-12-28T15:18Z"
+  },
+  {
    "player_name": "Naz Reid",
    "team": "Charlotte Hornets",
-   "status": "Out",
+   "status": "Day-To-Day",
    "detail": "Reid (knee) has been ruled out for Sunday's game against the Heat.",
-   "date": "2026-12-27T18:11Z"
+   "date": "2026-12-28T15:18Z"
   },
   {
    "player_name": "Moussa Diabate",
@@ -69,13 +76,6 @@
    "status": "Out",
    "detail": "Diabate (concussion-like symptoms) has been ruled out for Sunday's game against Miami.",
    "date": "2026-12-27T18:08Z"
-  },
-  {
-   "player_name": "Coby White",
-   "team": "Charlotte Hornets",
-   "status": "Out",
-   "detail": "White (groin) will be re-evaluated after Sunday's game at Miami, Owen Watterson of Buzz City Breakdown reports.",
-   "date": "2026-12-27T15:15Z"
   },
   {
    "player_name": "Kon Knueppel",
@@ -116,8 +116,8 @@
    "player_name": "Dereck Lively II",
    "team": "Dallas Mavericks",
    "status": "Out",
-   "detail": "Lively (foot) was assigned to the G League's Texas Legends on Sunday.",
-   "date": "2026-12-27T18:55Z"
+   "detail": "Dallas recalled Lively (foot) from the G League's Texas Legends on Sunday.",
+   "date": "2026-12-28T16:06Z"
   },
   {
    "player_name": "Tobi Lawal",
@@ -150,9 +150,9 @@
   {
    "player_name": "Rui Hachimura",
    "team": "Denver Nuggets",
-   "status": "Out",
+   "status": "Day-To-Day",
    "detail": "Hachimura (illness) is out for Sunday's game against the Pacers, Vic Lombardi of Altitude Sports reports.",
-   "date": "2026-12-27T23:24Z"
+   "date": "2026-12-28T15:22Z"
   },
   {
    "player_name": "Spencer Jones",
@@ -178,9 +178,16 @@
   {
    "player_name": "Tolu Smith",
    "team": "Detroit Pistons",
-   "status": "Out",
+   "status": "Day-To-Day",
    "detail": "Smith (knee) has been ruled out for Sunday's game against Portland.",
-   "date": "2026-12-27T22:20Z"
+   "date": "2026-12-28T15:26Z"
+  },
+  {
+   "player_name": "John Collins",
+   "team": "Detroit Pistons",
+   "status": "Day-To-Day",
+   "detail": "Collins (ankle) has been ruled out for Sunday's game against the Trail Blazers.",
+   "date": "2026-12-28T15:26Z"
   },
   {
    "player_name": "Taurean Prince",
@@ -188,13 +195,6 @@
    "status": "Out",
    "detail": "Prince (knee) has been ruled out for Sunday's game against the Trail Blazers.",
    "date": "2026-12-27T18:43Z"
-  },
-  {
-   "player_name": "John Collins",
-   "team": "Detroit Pistons",
-   "status": "Out",
-   "detail": "Collins (ankle) has been ruled out for Sunday's game against the Trail Blazers.",
-   "date": "2026-12-27T18:36Z"
   },
   {
    "player_name": "Jalen Duren",
@@ -260,25 +260,25 @@
    "date": "2026-11-06T21:26Z"
   },
   {
-   "player_name": "Johnny Furphy",
+   "player_name": "Pascal Siakam",
    "team": "Indiana Pacers",
-   "status": "Out",
-   "detail": "Furphy (knee) is out for Sunday's game against the Nuggets, Jeremiah Johnson of FanDuel Sports Network Indiana reports.",
-   "date": "2026-12-27T23:52Z"
+   "status": "Day-To-Day",
+   "detail": "Siakam (personal) has been ruled out for Sunday's game at Denver.",
+   "date": "2026-12-28T15:28Z"
   },
   {
    "player_name": "Aaron Nesmith",
    "team": "Indiana Pacers",
-   "status": "Out",
+   "status": "Day-To-Day",
    "detail": "Nesmith (ankle) has been ruled out for Sunday's game against the Nuggets.",
-   "date": "2026-12-27T20:17Z"
+   "date": "2026-12-28T15:28Z"
   },
   {
-   "player_name": "Pascal Siakam",
+   "player_name": "Johnny Furphy",
    "team": "Indiana Pacers",
-   "status": "Out",
-   "detail": "Siakam (personal) has been ruled out for Sunday's game at Denver.",
-   "date": "2026-12-27T20:09Z"
+   "status": "Day-To-Day",
+   "detail": "Furphy (knee) is out for Sunday's game against the Nuggets, Jeremiah Johnson of FanDuel Sports Network Indiana reports.",
+   "date": "2026-12-28T15:28Z"
   },
   {
    "player_name": "Tyrese Haliburton",
@@ -304,9 +304,23 @@
   {
    "player_name": "Baba Miller",
    "team": "LA Clippers",
-   "status": "Out",
+   "status": "Day-To-Day",
    "detail": "Miller (foot) has been ruled out for Sunday's game against the 76ers, Tomer Azarly of ClutchPoints.com reports.",
-   "date": "2026-12-28T00:17Z"
+   "date": "2026-12-28T15:30Z"
+  },
+  {
+   "player_name": "Brandon Ingram",
+   "team": "LA Clippers",
+   "status": "Day-To-Day",
+   "detail": "Ingram (heel injury management) has been ruled out for Sunday's game against the 76ers.",
+   "date": "2026-12-28T15:28Z"
+  },
+  {
+   "player_name": "Darius Garland",
+   "team": "LA Clippers",
+   "status": "Day-To-Day",
+   "detail": "Garland (ankle) has been ruled out for Sunday's game against Philadelphia.",
+   "date": "2026-12-28T15:28Z"
   },
   {
    "player_name": "Isaiah Jackson",
@@ -314,20 +328,6 @@
    "status": "Out",
    "detail": "Jackson (illness) has been ruled out for Sunday's game against Philadelphia.",
    "date": "2026-12-27T21:23Z"
-  },
-  {
-   "player_name": "Brandon Ingram",
-   "team": "LA Clippers",
-   "status": "Out",
-   "detail": "Ingram (heel injury management) has been ruled out for Sunday's game against the 76ers.",
-   "date": "2026-12-27T21:20Z"
-  },
-  {
-   "player_name": "Darius Garland",
-   "team": "LA Clippers",
-   "status": "Out",
-   "detail": "Garland (ankle) has been ruled out for Sunday's game against Philadelphia.",
-   "date": "2026-12-27T21:18Z"
   },
   {
    "player_name": "Bradley Beal",
@@ -346,23 +346,23 @@
   {
    "player_name": "Cameron Carr",
    "team": "Los Angeles Lakers",
-   "status": "Out",
+   "status": "Day-To-Day",
    "detail": "Carr (hip) is out for Sunday's game against the Grizzlies, Thuc Nhi Nguyen of the Los Angeles Times reports.",
-   "date": "2026-12-28T00:10Z"
+   "date": "2026-12-28T15:55Z"
   },
   {
    "player_name": "Luka Doncic",
    "team": "Los Angeles Lakers",
-   "status": "Out",
+   "status": "Day-To-Day",
    "detail": "Doncic (quadriceps) has been ruled out for Sunday's game against the Grizzlies, Thuc Nhi Nguyen of the Los Angeles Times reports.",
-   "date": "2026-12-28T00:10Z"
+   "date": "2026-12-28T15:27Z"
   },
   {
    "player_name": "Kris Murray",
    "team": "Memphis Grizzlies",
-   "status": "Out",
+   "status": "Day-To-Day",
    "detail": "Murray (back) is out for Sunday's game against the Lakers.",
-   "date": "2026-12-28T01:14Z"
+   "date": "2026-12-28T15:48Z"
   },
   {
    "player_name": "Quinten Post",
@@ -407,18 +407,18 @@
    "date": "2026-11-07T17:24Z"
   },
   {
+   "player_name": "Ousmane Dieng",
+   "team": "Milwaukee Bucks",
+   "status": "Day-To-Day",
+   "detail": "Dieng (finger) won't play in Sunday's game against the Magic.",
+   "date": "2026-12-28T15:20Z"
+  },
+  {
    "player_name": "Kyle Kuzma",
    "team": "Milwaukee Bucks",
    "status": "Out",
    "detail": "Kuzma (abdomen) has been ruled out for Sunday's game against the Magic.",
    "date": "2026-12-26T22:28Z"
-  },
-  {
-   "player_name": "Ousmane Dieng",
-   "team": "Milwaukee Bucks",
-   "status": "Out",
-   "detail": "Dieng (finger) won't play in Sunday's game against the Magic.",
-   "date": "2026-12-26T22:26Z"
   },
   {
    "player_name": "Jaime Jaquez Jr.",
@@ -435,6 +435,27 @@
    "date": "2026-11-30T19:18Z"
   },
   {
+   "player_name": "Donte DiVincenzo",
+   "team": "Minnesota Timberwolves",
+   "status": "Day-To-Day",
+   "detail": "DiVincenzo (Achilles) has been ruled out for Sunday's game against the Warriors.",
+   "date": "2026-12-28T15:24Z"
+  },
+  {
+   "player_name": "Bones Hyland",
+   "team": "Minnesota Timberwolves",
+   "status": "Day-To-Day",
+   "detail": "Hyland (ankle) is listed as out for Sunday's game versus Golden State.",
+   "date": "2026-12-28T15:23Z"
+  },
+  {
+   "player_name": "Jaylen Clark",
+   "team": "Minnesota Timberwolves",
+   "status": "Day-To-Day",
+   "detail": "Clark (hamstring) has been ruled out for Sunday's game against the Warriors.",
+   "date": "2026-12-28T15:23Z"
+  },
+  {
    "player_name": "Jonathan Kuminga",
    "team": "Minnesota Timberwolves",
    "status": "Day-To-Day",
@@ -449,27 +470,6 @@
    "date": "2026-12-27T01:54Z"
   },
   {
-   "player_name": "Bones Hyland",
-   "team": "Minnesota Timberwolves",
-   "status": "Out",
-   "detail": "Hyland (ankle) is listed as out for Sunday's game versus Golden State.",
-   "date": "2026-12-27T01:44Z"
-  },
-  {
-   "player_name": "Donte DiVincenzo",
-   "team": "Minnesota Timberwolves",
-   "status": "Out",
-   "detail": "DiVincenzo (Achilles) has been ruled out for Sunday's game against the Warriors.",
-   "date": "2026-12-27T01:34Z"
-  },
-  {
-   "player_name": "Jaylen Clark",
-   "team": "Minnesota Timberwolves",
-   "status": "Out",
-   "detail": "Clark (hamstring) has been ruled out for Sunday's game against the Warriors.",
-   "date": "2026-12-27T01:23Z"
-  },
-  {
    "player_name": "Joan Beringer",
    "team": "Minnesota Timberwolves",
    "status": "Out",
@@ -482,6 +482,13 @@
    "status": "Out",
    "detail": "Edwards (knee) is aiming for a mid-to-late January return, Shams Charania of ESPN reports.",
    "date": "2026-12-24T19:06Z"
+  },
+  {
+   "player_name": "Tyler Nickel",
+   "team": "New York Knicks",
+   "status": "Day-To-Day",
+   "detail": "Nickel recorded 11 points (3-11 FG, 1-9 3Pt, 4-5 FT), two rebounds and two steals in 21 minutes during Tuesday's 148-98 preseason loss to the Raptors.",
+   "date": "2026-12-28T16:36Z"
   },
   {
    "player_name": "Mohamed Diawara",
@@ -612,9 +619,9 @@
   {
    "player_name": "LeBron James",
    "team": "Philadelphia 76ers",
-   "status": "Out",
+   "status": "Day-To-Day",
    "detail": "James (back) has been ruled out for Sunday's game against the Clippers.",
-   "date": "2026-12-27T21:05Z"
+   "date": "2026-12-28T15:28Z"
   },
   {
    "player_name": "Ariel Hukporti",
@@ -645,18 +652,18 @@
    "date": "2026-09-11T16:03Z"
   },
   {
+   "player_name": "Robert Williams III",
+   "team": "Portland Trail Blazers",
+   "status": "Day-To-Day",
+   "detail": "Williams (rest) has been ruled out for Sunday's game against Detroit.",
+   "date": "2026-12-28T15:25Z"
+  },
+  {
    "player_name": "Donovan Clingan",
    "team": "Portland Trail Blazers",
    "status": "Day-To-Day",
    "detail": "Clingan will not return to Sunday's game against the Pistons due to a right ankle injury.",
    "date": "2026-12-28T02:15Z"
-  },
-  {
-   "player_name": "Robert Williams III",
-   "team": "Portland Trail Blazers",
-   "status": "Out",
-   "detail": "Williams (rest) has been ruled out for Sunday's game against Detroit.",
-   "date": "2026-12-27T18:25Z"
   },
   {
    "player_name": "Damian Lillard",
@@ -682,9 +689,9 @@
   {
    "player_name": "Leaky Black",
    "team": "Sacramento Kings",
-   "status": "Out",
+   "status": "Day-To-Day",
    "detail": "Black (ankle) won't play in Sunday's game against the Jazz.",
-   "date": "2026-12-26T22:02Z"
+   "date": "2026-12-28T15:25Z"
   },
   {
    "player_name": "Keegan Murray",
@@ -701,18 +708,18 @@
    "date": "2026-10-21T04:22Z"
   },
   {
-   "player_name": "Jordan McLaughlin",
-   "team": "San Antonio Spurs",
-   "status": "Out",
-   "detail": "McLaughlin (illness) has been ruled out for Sunday's game against Atlanta.",
-   "date": "2026-12-27T20:52Z"
-  },
-  {
    "player_name": "Victor Wembanyama",
    "team": "San Antonio Spurs",
-   "status": "Out",
+   "status": "Day-To-Day",
    "detail": "Wembanyama (ankle) has been ruled out for Sunday's game against the Hawks, Matt Guzman of SI.com reports.",
-   "date": "2026-12-27T18:21Z"
+   "date": "2026-12-28T15:27Z"
+  },
+  {
+   "player_name": "Jordan McLaughlin",
+   "team": "San Antonio Spurs",
+   "status": "Day-To-Day",
+   "detail": "McLaughlin (illness) has been ruled out for Sunday's game against Atlanta.",
+   "date": "2026-12-28T15:27Z"
   },
   {
    "player_name": "Maliq Brown",
@@ -771,18 +778,18 @@
    "date": "2026-12-17T19:26Z"
   },
   {
+   "player_name": "Jusuf Nurkic",
+   "team": "Utah Jazz",
+   "status": "Day-To-Day",
+   "detail": "Nurkic (foot) has been ruled out for Sunday's game against the Kings.",
+   "date": "2026-12-28T15:24Z"
+  },
+  {
    "player_name": "Josh Okogie",
    "team": "Utah Jazz",
    "status": "Day-To-Day",
    "detail": "Okogie will not return to Sunday's game against the Kings due to a back injury.",
    "date": "2026-12-28T00:34Z"
-  },
-  {
-   "player_name": "Jusuf Nurkic",
-   "team": "Utah Jazz",
-   "status": "Out",
-   "detail": "Nurkic (foot) has been ruled out for Sunday's game against the Kings.",
-   "date": "2026-12-27T18:06Z"
   },
   {
    "player_name": "Josh Green",
@@ -799,6 +806,13 @@
    "date": "2026-12-26T20:06Z"
   },
   {
+   "player_name": "Kyshawn George",
+   "team": "Washington Wizards",
+   "status": "Day-To-Day",
+   "detail": "George (groin) has been ruled out for Sunday's game at Cleveland.",
+   "date": "2026-12-28T15:18Z"
+  },
+  {
    "player_name": "Will Riley",
    "team": "Washington Wizards",
    "status": "Day-To-Day",
@@ -811,13 +825,6 @@
    "status": "Out",
    "detail": "Vukcevic (hip) has been ruled out for Sunday's game at Cleveland.",
    "date": "2026-12-27T17:43Z"
-  },
-  {
-   "player_name": "Kyshawn George",
-   "team": "Washington Wizards",
-   "status": "Out",
-   "detail": "George (groin) has been ruled out for Sunday's game at Cleveland.",
-   "date": "2026-12-27T17:40Z"
   },
   {
    "player_name": "Justin Champagnie",
@@ -834,6 +841,6 @@
    "date": "2026-07-30T20:11Z"
   }
  ],
- "_generated_utc": "2026-12-28T08:52:59Z",
+ "_generated_utc": "2026-12-28T17:13:33Z",
  "source": "espn"
 }
