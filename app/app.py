@@ -82,6 +82,18 @@ st.caption(
     "measured track record, daily projection snapshots and a lineup "
     "optimizer. Every page switches league with its NBA | WNBA tabs."
 )
+# Muse #17 hero proof strip: the model's real track record (same-day MAE,
+# settled ledger n, WNBA coverage) plus the data-freshness badge.
+shared.render_proof_strip()
+# WNBA prominence: the WNBA (2010 -> present) is the differentiator; the
+# league tabs keep their pinned order, but this callout names it and the
+# ?league=wnba deep link renders the WNBA tab first.
+st.markdown(
+    '<div class="na-wnba-callout">🌐 WNBA (2010 → present) is the '
+    "differentiator: the WNBA league tab shares this dashboard; append "
+    "?league=wnba to render it first.</div>",
+    unsafe_allow_html=True,
+)
 
 # ---------------------------------------------------------------------------
 # Sidebar: one season selector per league + both inventories + freshness
@@ -168,6 +180,11 @@ def _render_league(league: str, season: str, tab_labels: list) -> None:
     # (today's slate, Date columns, fixture labels, the tip-off split)
     # converts into it, so a reader in New Zealand reads their own clock.
     tz = shared.viewer_tz()
+    # Muse #17 home-load skeleton: on the first run for this league, show
+    # skeleton bars while the page's data loads; latch so later reruns
+    # (any widget interaction re-runs the script) don't repeat it.
+    if not st.session_state.get(f"nba_home_loaded_{league}"):
+        shared.render_skeleton(rows=3, label="Loading dashboard data…")
     awards_json = leagues.named_path("", "dashboard_awards.json", league)
     refresh_cmd = ("python src/collector/refresh_dashboard_fallbacks.py"
                    + ("" if league == "nba" else f" --league {league}"))
@@ -223,6 +240,8 @@ def _render_league(league: str, season: str, tab_labels: list) -> None:
         _freshness_line,
         extra=f"Today ({shared.tz_label(tz)}): {shared.local_today(tz)}",
     )
+    # The first-run skeleton has served its purpose: data is loaded.
+    st.session_state[f"nba_home_loaded_{league}"] = True
 
     # -------------------------------------------------------------------------
     # KPI strip: three glass cards scoped to the SELECTED season
@@ -307,7 +326,10 @@ def _render_league(league: str, season: str, tab_labels: list) -> None:
         standings, note = shared.load_standings(season, league)
         shared.source_caption(note)
         if standings.empty:
-            st.info(f"No standings available for {season} yet.")
+            shared.render_empty_state(
+                "No standings available",
+                f"{season} has no collected games yet: no table for this season.",
+            )
         else:
             played = any((r or 0) > 0
                          for r in standings.get("wins", pd.Series(dtype=int)))
@@ -538,8 +560,11 @@ def _render_league(league: str, season: str, tab_labels: list) -> None:
 
         shared.section(f"📅 {season} schedule & results")
         if games.empty:
-            st.info(f"No collected schedule for {season} yet: run the collector "
-                    f"(`{snapshot_cmd}`).")
+            shared.render_empty_state(
+                "No collected schedule",
+                f"{season} has no collected games yet: run the collector "
+                f"(`{snapshot_cmd}`) to collect some.",
+            )
         else:
             shared.source_caption(sched_note)
             # Toolbar: team + venue filters plus a CSV of whatever they pick.
@@ -1251,8 +1276,10 @@ def _render_league(league: str, season: str, tab_labels: list) -> None:
         shared.section("🏆 Finals MVP")
         finals_rows, finals_note = shared.load_finals_mvp(league)
         if not [r for r in finals_rows if not r.get("pending")]:
-            st.info("No Finals MVP seasons in the committed index yet: "
-                    f"regenerate it with `{refresh_cmd}`.")
+            shared.render_empty_state(
+                "No Finals MVP seasons in the committed index yet",
+                f"regenerate it with `{refresh_cmd}`.",
+            )
         # The headline above already carries the SELECTED season's row --
         # the index covers the seasons around it, never the same fact
         # twice in one tab.
@@ -1276,12 +1303,15 @@ def _render_league(league: str, season: str, tab_labels: list) -> None:
         shared.source_caption(awards_note)
         if not awards_payload.get("leaders"):
             if int(games_counts.get(season) or 0):
-                st.info("No committed leader data yet: run "
-                        f"`{refresh_cmd}` "
-                        "where collected box scores exist.")
+                shared.render_empty_state(
+                    "No committed leader data yet",
+                    f"run `{refresh_cmd}` where collected box scores exist.",
+                )
             else:
-                st.info(f"{season} has no collected games yet: Court View "
-                        "needs leaders from a played season.")
+                shared.render_empty_state(
+                    f"{season} has no collected games yet",
+                    "Court View needs leaders from a played season.",
+                )
         else:
             leaders_by_stat = awards_payload.get("leaders") or {}
             stat_keys = [k for k in awards.STAT_CATEGORIES
@@ -1347,3 +1377,6 @@ with league_tabs["WNBA"]:
 # at most one warning per broken file (a clean run shows none -- the app's
 # only st.warning()s, collected while the page rendered).
 shared.render_fallback_warnings()
+
+# Muse #17 shared footer (GitHub repo + AI Lounge).
+shared.render_footer()

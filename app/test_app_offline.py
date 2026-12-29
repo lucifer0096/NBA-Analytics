@@ -1145,7 +1145,10 @@ def test_empty_season_states_are_honest(monkeypatch, offline_espn):
     assert len(at.warning) == 0
     infos = " ".join(str(i.value) for i in at.info)
     assert f"{season} has no collected games yet" in infos
-    assert "No standings available" in infos
+    # The standings empty is the shared friendly empty state (Muse #17),
+    # rendered through st.markdown, not st.info.
+    md = _markdown_text(at)
+    assert "No standings available" in md
 
 
 # ---------------------------------------------------------------------------

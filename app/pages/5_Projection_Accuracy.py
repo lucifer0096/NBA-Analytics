@@ -48,7 +48,10 @@ for tab, league in zip(tabs, ["nba", "wnba"]):
         st.subheader(f"{leagues.display(league)} projection track record")
         backtest = _load_backtest(league)
         if not backtest:
-            st.info("No committed backtest artifact found yet. Run: `python src/model/backtest.py`.")
+            shared.render_empty_state(
+                "No committed backtest artifact",
+                "Run: `python src/model/backtest.py`.",
+            )
         else:
             st.markdown("### Backtest (out-of-sample, labelled)")
             st.caption(
@@ -138,7 +141,11 @@ for tab, league in zip(tabs, ["nba", "wnba"]):
             st.dataframe(pd.DataFrame(buckets), use_container_width=True, hide_index=True)
             st.caption(f"Scored: {meta.get('scored',0)} · Pending: {meta.get('pending',0)} · No player row: {meta.get('no_player_row',0)}")
         else:
-            st.info("No live settled rows yet for this season. Pre-game snapshots will accumulate as the collector runs before games and settles after finals.")
+            shared.render_empty_state(
+                "No live settled rows yet for this season",
+                "Pre-game snapshots will accumulate as the collector runs "
+                "before games and settles after finals.",
+            )
 
         # Horizon calibration + error decomposition (Muse #16) from the
         # settled projection accuracy payload.
@@ -164,6 +171,51 @@ for tab, league in zip(tabs, ["nba", "wnba"]):
                 "Improved": c["improved"],
             } for c in calib["buckets"]]
             st.dataframe(pd.DataFrame(cal_rows), use_container_width=True, hide_index=True)
+
+            # Muse #17: calibration chart (predicted vs actual by horizon
+            # bin) from the committed per-row ledger, plus a bias-by-horizon
+            # bar chart visualising the horizon calibration shipped in #16.
+            ledger = shared.load_accuracy_ledger_rows()
+            bin_rows = []
+            if not ledger.empty:
+                work = ledger.copy()
+                work["projected"] = pd.to_numeric(work["projected"], errors="coerce")
+                work["actual"] = pd.to_numeric(work["actual"], errors="coerce")
+                work = work[work["projected"].notna() & work["actual"].notna()]
+                for bucket, g in work.groupby("bucket"):
+                    bin_rows.append({
+                        "Bucket": bucket,
+                        "n": int(len(g)),
+                        "Mean projected": round(float(g["projected"].mean()), 2),
+                        "Mean actual": round(float(g["actual"].mean()), 2),
+                    })
+            if bin_rows:
+                st.markdown("#### Calibration by horizon bin (predicted vs actual)")
+                st.caption(
+                    "Per horizon bucket: the mean projected points and the "
+                    "mean actual points over the settled rows in that "
+                    "bucket (n = rows with a settled actual)."
+                )
+                chart_df = pd.DataFrame(bin_rows).set_index("Bucket")[
+                    ["Mean projected", "Mean actual"]]
+                st.bar_chart(chart_df, use_container_width=True)
+            else:
+                st.caption(
+                    "No committed per-bin projection ledger rows for this "
+                    "league yet."
+                )
+            bias_df = pd.DataFrame([{
+                "Bucket": c["bucket"],
+                "Bias before": round(float(c["bias_before"]), 2),
+                "Bias after": round(float(c["bias_after"]), 2),
+            } for c in calib["buckets"]])
+            st.markdown("#### Bias by horizon (before vs after)")
+            st.caption(
+                "Per horizon bucket: bias (actual - projected) before and "
+                "after the applied correction shift."
+            )
+            st.bar_chart(bias_df.set_index("Bucket")[["Bias before", "Bias after"]],
+                          use_container_width=True)
         if decomp.get("by_position"):
             st.markdown("#### Error decomposition by position (settled rows)")
             st.dataframe(pd.DataFrame([{
@@ -183,3 +235,6 @@ for tab, league in zip(tabs, ["nba", "wnba"]):
             if rows:
                 st.dataframe(pd.DataFrame(rows), use_container_width=True, hide_index=True)
         st.caption("CLV (closing-line value): unavailable — no legitimate closing-line source is integrated; no odds sites are scraped.")
+
+# Muse #17 shared footer (GitHub repo + AI Lounge).
+shared.render_footer()

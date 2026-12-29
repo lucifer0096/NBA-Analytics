@@ -102,6 +102,8 @@ import awards  # noqa: E402
 
 CSS = """
 <style>
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Sora:wght@600;700;800&display=swap');
+
 :root {
   --na-gold: #F5C542;
   /* Basketball orange: the accent reads 'court', not 'generic alert red'.
@@ -111,6 +113,9 @@ CSS = """
   --na-card: color-mix(in srgb, var(--secondary-background-color) 70%, transparent);
   --na-border: color-mix(in srgb, var(--text-color) 14%, transparent);
 }
+
+html, body, [class*="css"] { font-family: "Manrope", "Segoe UI", "Roboto", sans-serif; }
+h1, h2, h3, h4 { font-family: "Sora", "Segoe UI", "Roboto", sans-serif; letter-spacing: -0.01em; }
 
 /* Gradient title: accent -> gold, theme-token based */
 [data-testid="stTitle"] h1 {
@@ -443,6 +448,40 @@ div[data-testid="stMetric"] {
 
 @media (prefers-reduced-motion: reduce) {
   * { transition: none !important; animation: none !important; }
+}
+
+/* ---- Muse UI kit (NBA #17): proof strip, freshness badge,
+       friendly empty states, skeletons, shared footer ---- */
+:focus-visible { outline: 3px solid var(--na-accent) !important; outline-offset: 2px; }
+.na-proof-strip { display: flex; flex-wrap: wrap; gap: 10px; margin: 4px 0 16px 0; }
+.na-proof-chip { border: 1px solid var(--na-border); border-radius: 999px; padding: 7px 14px; font-size: 0.82rem; font-weight: 600; background: var(--na-card); }
+.na-proof-chip .na-proof-label { opacity: 0.72; font-weight: 700; text-transform: uppercase; font-size: 0.68rem; letter-spacing: 0.04em; margin-right: 6px; }
+.na-fresh-badge { border-radius: 999px; padding: 7px 14px; font-size: 0.82rem; font-weight: 700; border: 1px solid color-mix(in srgb, #2E9E63 55%, transparent); background: color-mix(in srgb, #2E9E63 16%, transparent); display: inline-flex; align-items: center; gap: 7px; }
+.na-fresh-badge.is-stale { border-color: rgba(181,137,0,0.7); background: rgba(181,137,0,0.20); }
+.na-fresh-badge .na-fresh-dot { width: 9px; height: 9px; border-radius: 50%; background: #2E9E63; display: inline-block; }
+.na-fresh-badge.is-stale .na-fresh-dot { background: #b58900; }
+.na-empty-state { border: 1.5px dashed var(--na-border); border-radius: 14px; padding: 22px 18px; text-align: center; margin: 10px 0; }
+.na-empty-state .na-empty-title { font-weight: 800; font-size: 1.02rem; margin-bottom: 4px; }
+.na-empty-state .na-empty-hint { opacity: 0.78; font-size: 0.9rem; }
+.na-skeleton-bar { height: 18px; border-radius: 8px; margin: 8px 0; background: linear-gradient(90deg, rgba(127,127,127,0.12) 25%, rgba(127,127,127,0.28) 50%, rgba(127,127,127,0.12) 75%); background-size: 200% 100%; animation: na-skeleton-shimmer 1.4s linear infinite; }
+@keyframes na-skeleton-shimmer { 0% { background-position: 200% 0; } 100% { background-position: -200% 0; } }
+.na-footer { margin-top: 26px; padding-top: 14px; border-top: 1px solid var(--na-border); font-size: 0.82rem; opacity: 0.85; display: flex; flex-wrap: wrap; gap: 6px 18px; }
+.na-footer a { font-weight: 700; }
+/* WNBA prominence callout: the WNBA is the differentiator, so the
+   home page calls it out next to the league tabs (which keep their
+   pinned NBA-first order; ?league=wnba still reorders). */
+.na-wnba-callout {
+  border: 1px solid color-mix(in srgb, var(--na-gold) 55%, transparent);
+  background: color-mix(in srgb, var(--na-gold) 10%, transparent);
+  border-radius: 14px;
+  padding: 12px 16px;
+  margin: 4px 0 16px 0;
+  font-size: 0.9rem;
+}
+@media (max-width: 640px) {
+  [data-baseweb="tab"] { min-height: 44px; }
+  .stButton > button, .stDownloadButton > button { min-height: 44px; }
+  .na-proof-chip, .na-fresh-badge { font-size: 0.78rem; padding: 9px 12px; }
 }
 </style>
 """
@@ -3034,3 +3073,162 @@ def default_season_index(options: list, league: str = "nba") -> int:
 
 def now_utc() -> datetime:
     return datetime.now(timezone.utc)
+
+
+# ---------------------------------------------------------------------------
+# Muse UI kit (NBA #17): proof strip, freshness badge, friendly empty
+# states, skeletons, shared footer. Mirrors the FPL-Analytics kit of the
+# same names so the three apps read as one product suite.
+# ---------------------------------------------------------------------------
+
+def _utc_age(stamp, now=None) -> str:
+    """'2 h ago'-style age for a UTC stamp ('2026-12-28T22:33:55Z').''"""
+    try:
+        moment = datetime.fromisoformat(str(stamp).replace("Z", "+00:00"))
+    except ValueError:
+        return ""
+    if moment.tzinfo is None:
+        moment = moment.replace(tzinfo=timezone.utc)
+    seconds = max(0, int(
+        ((now or datetime.now(timezone.utc))
+         - moment.astimezone(timezone.utc)).total_seconds()))
+    if seconds < 60:
+        return "just now"
+    if seconds < 3600:
+        return f"{seconds // 60} min ago"
+    if seconds < 48 * 3600:
+        return f"{seconds // 3600} h ago"
+    return f"{seconds // (24 * 3600)} d ago"
+
+
+def _latest_data_stamp():
+    """Newest `_generated_utc` across the committed data JSONs, or None."""
+    stamps = []
+    for path in sorted(DATA_DIR.glob("*.json")):
+        try:
+            with open(path, encoding="utf-8") as f:
+                payload = json.load(f)
+        except Exception:
+            continue
+        if isinstance(payload, dict) and payload.get("_generated_utc"):
+            stamps.append(str(payload["_generated_utc"]))
+    return max(stamps) if stamps else None
+
+
+def _data_is_stale(stamp, now=None) -> bool:
+    """True when the newest committed data stamp is older than the
+    staleness threshold (14 days) -- the amber state."""
+    try:
+        moment = datetime.fromisoformat(str(stamp).replace("Z", "+00:00"))
+    except ValueError:
+        return False
+    seconds = max(0, int(
+        ((now or datetime.now(timezone.utc))
+         - moment.astimezone(timezone.utc)).total_seconds()))
+    return seconds > 14 * 24 * 3600
+
+
+def load_proof_items():
+    """Hero proof numbers for the proof strip, read from the committed
+    data (never hard-coded): same-day MAE from the horizon calibration,
+    the settled ledger n, and the WNBA player-index coverage."""
+    items = []
+    acc = _read_fallback("dashboard_projection_accuracy.json", "nba") or {}
+    buckets = ((acc.get("horizon_calibration") or {}).get("buckets")) or []
+    same_day = next((b for b in buckets if b.get("bucket") == "Same day"), None)
+    if same_day and same_day.get("mae_after") is not None:
+        items.append(
+            f"Same-day MAE {float(same_day['mae_after']):.1f} "
+            f"(n={int(same_day.get('n') or 0):,})"
+        )
+    settled = sum(int(b.get("n") or 0) for b in buckets)
+    if settled:
+        items.append(f"Settled ledger n={settled:,}")
+    wnba_players = _read_fallback("dashboard_players.json", "wnba") or {}
+    pool = (wnba_players.get("meta") or {}).get("pool")
+    if pool:
+        items.append(f"WNBA coverage: {int(pool)} players indexed")
+    return items
+
+
+def render_proof_strip():
+    """Hero proof strip (Muse #17): the model's real track record from
+    the committed projection-accuracy payload, plus the data-freshness
+    badge. Nothing is hard-coded."""
+    items = load_proof_items()
+    chips_html = "".join(
+        f'<span class="na-proof-chip">{item}</span>' for item in items
+    )
+    st.markdown(
+        f'<div class="na-proof-strip">{chips_html}</div>',
+        unsafe_allow_html=True,
+    )
+    render_freshness_badge()
+
+
+def render_freshness_badge():
+    """Data-freshness badge: the age of the newest committed data stamp;
+    amber when that stamp is older than the staleness threshold."""
+    stamp = _latest_data_stamp()
+    if not stamp:
+        return
+    age = _utc_age(stamp)
+    stale = _data_is_stale(stamp)
+    cls = "na-fresh-badge is-stale" if stale else "na-fresh-badge"
+    state = "stale" if stale else "fresh"
+    label = f"Updated {age}" if age else "Updated"
+    st.markdown(
+        f'<span class="{cls}"><span class="na-fresh-dot"></span>'
+        f"{label} · {state} data</span>",
+        unsafe_allow_html=True,
+    )
+
+
+def render_empty_state(title: str, hint: str = "") -> None:
+    """Friendly empty state (Muse #17) instead of a bare info/spinner."""
+    hint_html = f'<div class="na-empty-hint">{hint}</div>' if hint else ""
+    st.markdown(
+        f'<div class="na-empty-state"><div class="na-empty-title">{title}</div>'
+        f"{hint_html}</div>",
+        unsafe_allow_html=True,
+    )
+
+
+def render_skeleton(rows: int = 3, label: str = "Loading…") -> None:
+    """Loading skeleton bars (Muse #17). Pure CSS shimmer; the global
+    prefers-reduced-motion rule already disables it."""
+    st.caption(label)
+    for _ in range(max(1, int(rows))):
+        st.markdown('<div class="na-skeleton-bar"></div>', unsafe_allow_html=True)
+
+
+def render_footer() -> None:
+    """Shared footer (Muse #17): project + review links. URLs are the
+    repo remote and the AI Lounge link already published in README.md --
+    no invented links."""
+    st.markdown(
+        '<div class="na-footer">'
+        '<span><a href="https://github.com/lucifer0096/NBA-Analytics" '
+        'target="_blank" rel="noopener">GitHub — NBA-Analytics</a></span>'
+        '<span><a href="https://ai.lounge.ai" target="_blank" rel="noopener">AI Lounge</a></span>'
+        "<span>Data: ESPN via the project collector · committed offline fallbacks</span>"
+        '</div>',
+        unsafe_allow_html=True,
+    )
+
+
+def load_accuracy_ledger_rows() -> pd.DataFrame:
+    """Per (game, player, horizon bucket) rows from the committed
+    data/projection_accuracy/*.csv ledger: projected vs actual."""
+    frames = []
+    directory = DATA_DIR / "projection_accuracy"
+    for path in sorted(directory.glob("*.csv")):
+        try:
+            df = pd.read_csv(path)
+        except Exception:
+            continue
+        if not df.empty:
+            frames.append(df)
+    if not frames:
+        return pd.DataFrame()
+    return pd.concat(frames, ignore_index=True)

@@ -44,6 +44,67 @@ with st.sidebar:
     ])
 
 
+def _recent_form_frame(row: dict):
+    """Recent form frame for one player: his last (up to) 10 seasons
+    from seasons_log, as Season vs Pts/game (actual per-game points).
+    None when the player has no usable seasons_log rows."""
+    seasons_log = row.get("seasons_log") or []
+    recent = seasons_log[-10:]
+    data = []
+    for s in recent:
+        try:
+            pts = float(s.get("pts"))
+        except (TypeError, ValueError):
+            continue
+        data.append((str(s.get("season") or "?"), round(pts, 1)))
+    if not data:
+        return None
+    return pd.DataFrame(data, columns=["Season", "Pts/game"]).set_index(
+        "Season")["Pts/game"]
+
+
+def _projection_actual_frame(row: dict, ledger: pd.DataFrame):
+    """(Game, Projected, Actual) for one player's last (up to) 10 games
+    with a settled actual, from the projection accuracy ledger
+    (data/projection_accuracy/*.csv). Games are deduped by game_id (each
+    game carries one actual but several horizon-bucket rows); the
+    projected value is the mean over the game's rows. None when the
+    player has no settled games in the ledger."""
+    pid = row.get("player_id")
+    if pid is None:
+        return None
+    sub = ledger[ledger["player_id"].astype(str) == str(pid)]
+    games = {}
+    for _, r in sub.iterrows():
+        gid = str(r["game_id"])
+        g = games.setdefault(gid, {"projected": [], "actual": None})
+        try:
+            if pd.notna(r["projected"]):
+                g["projected"].append(float(r["projected"]))
+        except (TypeError, ValueError):
+            pass
+        try:
+            a = float(r["actual"])
+            if not pd.isna(a):
+                g["actual"] = a
+        except (TypeError, ValueError):
+            pass
+    out = []
+    for gid in sorted(games):
+        g = games[gid]
+        if g["actual"] is None:
+            continue
+        if g["projected"]:
+            proj = round(sum(g["projected"]) / len(g["projected"]), 1)
+        else:
+            proj = None
+        out.append((gid, proj, g["actual"]))
+    out = out[-10:]
+    if not out:
+        return None
+    return pd.DataFrame(out, columns=["Game", "Projected", "Actual"])
+
+
 def _render_league(league: str) -> None:
     players_json = leagues.named_path("", "dashboard_players.json", league)
     refresh_cmd = ("python src/collector/refresh_dashboard_fallbacks.py"
@@ -51,9 +112,11 @@ def _render_league(league: str) -> None:
 
     players, _meta, note = shared.load_players(league)
     if not players:
-        st.info(f"No player index yet: data/{players_json} is written "
-                f"by `{refresh_cmd}` after a successful all-history "
-                "fetch.")
+        shared.render_empty_state(
+            "No player index yet",
+            f"data/{players_json} is written by `{refresh_cmd}` after a "
+            "successful all-history fetch.",
+        )
         return
 
     shared.source_caption(note)
@@ -84,8 +147,11 @@ def _render_league(league: str) -> None:
              "Legends, hover and zoom are interactive on the chart below.",
     )
     if not selected:
-        st.info("Pick up to four players to see career cards, accolades "
-                "and the progression chart.")
+        shared.render_empty_state(
+            "Pick up to four players",
+            "Select up to four players to see career cards, accolades "
+            "and the progression chart.",
+        )
         return
 
     # Cards and the accolades pivot each take the FULL page width: the
@@ -200,6 +266,42 @@ def _render_league(league: str) -> None:
         st.caption("No per-season data for this selection: pick another "
                    "player or metric.")
 
+    # Muse #17: recent form (last 10 seasons) and projection vs actual
+    # (last 10 settled games) for the selection.
+    shared.section("Recent form & projection vs actual")
+    ledger = shared.load_accuracy_ledger_rows()
+    for name in selected:
+        row = by_name[name]
+        form = _recent_form_frame(row)
+        if form is not None:
+            st.line_chart(form, use_container_width=True)
+            st.caption(
+                f"{name}: recent form (last 10 seasons) — actual "
+                "Pts/game from seasons_log."
+            )
+        else:
+            shared.render_empty_state(
+                f"{name}: no recent form rows",
+                "seasons_log is missing or empty for this player.",
+            )
+        pva = _projection_actual_frame(row, ledger)
+        if pva is not None:
+            st.line_chart(
+                pva.set_index("Game")[["Projected", "Actual"]],
+                use_container_width=True,
+            )
+            st.caption(
+                f"{name}: projection vs actual for the last "
+                f"{len(pva)} settled games (Projected vs Actual points "
+                "per game)."
+            )
+        else:
+            shared.render_empty_state(
+                f"{name}: no settled projection vs actual rows yet",
+                "This player has no settled projection-vs-actual games "
+                "in the committed ledger.",
+            )
+
 
 league_tabs = shared.league_tabs()
 with league_tabs["NBA"]:
@@ -209,3 +311,6 @@ with league_tabs["WNBA"]:
 
 # Corrupt-fallback warnings ride at the very END (see app.py).
 shared.render_fallback_warnings()
+
+# Muse #17 shared footer (GitHub repo + AI Lounge).
+shared.render_footer()
