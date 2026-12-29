@@ -39,7 +39,92 @@
    "pending": 0
   }
  },
- "_generated_utc": "2026-12-28T22:33:59Z",
+ "_generated_utc": "2026-12-29T10:03:17Z",
  "source": "local",
- "generated_utc": "2026-12-28T22:33:59Z"
+ "horizon_calibration": {
+  "buckets": [
+   {
+    "bucket": "1-2 days out",
+    "n": 3639,
+    "mae_before": 7.341,
+    "bias_before": 0.1944,
+    "shift": 1.4,
+    "mae_after": 7.263,
+    "bias_after": 1.5944,
+    "improved": true
+   },
+   {
+    "bucket": "15-21 days out",
+    "n": 1184,
+    "mae_before": 8.5399,
+    "bias_before": 4.2856,
+    "shift": -2.7,
+    "mae_after": 8.2525,
+    "bias_after": 1.5856,
+    "improved": true
+   },
+   {
+    "bucket": "3-7 days out",
+    "n": 3583,
+    "mae_before": 7.502,
+    "bias_before": 0.5,
+    "shift": 1.05,
+    "mae_after": 7.4547,
+    "bias_after": 1.55,
+    "improved": true
+   },
+   {
+    "bucket": "8-14 days out",
+    "n": 2556,
+    "mae_before": 7.864,
+    "bias_before": 1.6056,
+    "shift": -0.25,
+    "mae_after": 7.8617,
+    "bias_after": 1.3556,
+    "improved": true
+   },
+   {
+    "bucket": "Same day",
+    "n": 1033,
+    "mae_before": 7.1856,
+    "bias_before": 0.3157,
+    "shift": 1.5,
+    "mae_after": 7.1,
+    "bias_after": 1.8157,
+    "improved": true,
+    "correction_factor": 1.1,
+    "mae_naive_after": 6.7535
+   }
+  ]
+ },
+ "decomposition": {
+  "by_position": {
+   "C": {
+    "n": 1996,
+    "mae": 7.6301,
+    "bias": 1.422
+   },
+   "F": {
+    "n": 4504,
+    "mae": 7.1249,
+    "bias": 0.4959
+   },
+   "G": {
+    "n": 5495,
+    "mae": 7.9905,
+    "bias": 1.2614
+   }
+  }
+ },
+ "data_blocked": [
+  {
+   "id": "minutes_model",
+   "reason": "No timestamped minutes/injury history is committed; the settled trail has final box-score rows only."
+  },
+  {
+   "id": "injury_lineup_features",
+   "reason": "Only current dashboard_injuries.json exists; no timestamped pre-game injury/starter status is available."
+  }
+ ],
+ "generated_utc": "2026-12-29T10:03:17Z"
 }
