@@ -991,8 +991,8 @@
    "team_id": 9
   },
   {
-   "player_id": 6589,
-   "player_name": "Draymond Green",
+   "player_id": 6583,
+   "player_name": "Anthony Davis",
    "position": "F",
    "team_id": 9
   },
@@ -1027,12 +1027,6 @@
    "team_id": 9
   },
   {
-   "player_id": 4432171,
-   "player_name": "Moses Moody",
-   "position": "G",
-   "team_id": 9
-  },
-  {
    "player_id": 2990969,
    "player_name": "Georges Niang",
    "position": "F",
@@ -1048,12 +1042,6 @@
    "player_id": 4709138,
    "player_name": "Brandin Podziemski",
    "position": "G",
-   "team_id": 9
-  },
-  {
-   "player_id": 3102531,
-   "player_name": "Kristaps Porzingis",
-   "position": "C",
    "team_id": 9
   },
   {
@@ -3103,12 +3091,6 @@
    "team_id": 27
   },
   {
-   "player_id": 6583,
-   "player_name": "Anthony Davis",
-   "position": "F",
-   "team_id": 27
-  },
-  {
    "player_id": 5142718,
    "player_name": "AJ Dybantsa",
    "position": "F",
@@ -3124,6 +3106,12 @@
    "player_id": 2581184,
    "player_name": "Anthony Gill",
    "position": "F",
+   "team_id": 27
+  },
+  {
+   "player_id": 6589,
+   "player_name": "Draymond Green",
+   "position": "PF",
    "team_id": 27
   },
   {
@@ -3151,9 +3139,21 @@
    "team_id": 27
   },
   {
+   "player_id": 4432171,
+   "player_name": "Moses Moody",
+   "position": "G",
+   "team_id": 27
+  },
+  {
    "player_id": 5105841,
    "player_name": "Felix Okpara",
    "position": "F",
+   "team_id": 27
+  },
+  {
+   "player_id": 3102531,
+   "player_name": "Kristaps Porzingis",
+   "position": "C",
    "team_id": 27
   },
   {
@@ -3193,6 +3193,6 @@
    "team_id": 27
   }
  ],
- "_generated_utc": "2026-12-28T22:30:36Z",
+ "_generated_utc": "2026-12-29T19:59:51Z",
  "source": "local"
 }

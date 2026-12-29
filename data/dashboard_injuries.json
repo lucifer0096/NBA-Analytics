@@ -1,6 +1,13 @@
 {
  "injuries": [
   {
+   "player_name": "CJ McCollum",
+   "team": "Atlanta Hawks",
+   "status": "Out",
+   "detail": "McCollum (calf) has been upgraded to probable for Tuesday's game against the Bulls, Kevin Chouinard of the Hawks' official site reports.",
+   "date": "2026-12-29T17:06Z"
+  },
+  {
    "player_name": "Mouhamed Gueye",
    "team": "Atlanta Hawks",
    "status": "Out",
@@ -29,13 +36,6 @@
    "date": "2026-12-28T22:20Z"
   },
   {
-   "player_name": "CJ McCollum",
-   "team": "Atlanta Hawks",
-   "status": "Out",
-   "detail": "McCollum (calf) is listed as questionable for Tuesday's game against the Bulls.",
-   "date": "2026-12-28T22:17Z"
-  },
-  {
    "player_name": "Asa Newell",
    "team": "Atlanta Hawks",
    "status": "Out",
@@ -57,18 +57,25 @@
    "date": "2026-11-23T15:22Z"
   },
   {
-   "player_name": "Moussa Diabate",
+   "player_name": "Kon Knueppel",
    "team": "Charlotte Hornets",
    "status": "Out",
-   "detail": "Diabate (concussion-like symptoms) is listed as probable for Tuesday's game against Orlando.",
-   "date": "2026-12-28T22:34Z"
+   "detail": "Knueppel (hamstring) is now practicing with the Hornets after progressing from individual activities, per Nick Carboni of WCNC Charlotte.",
+   "date": "2026-12-29T19:33Z"
   },
   {
    "player_name": "Coby White",
    "team": "Charlotte Hornets",
    "status": "Out",
-   "detail": "White (groin) won't play Tuesday against the Magic.",
-   "date": "2026-12-28T22:18Z"
+   "detail": "White (groin strain) will be re-evaluated in two weeks, per Nick Carboni of WCNC Charlotte.",
+   "date": "2026-12-29T19:29Z"
+  },
+  {
+   "player_name": "Moussa Diabate",
+   "team": "Charlotte Hornets",
+   "status": "Out",
+   "detail": "Diabate (concussion-like symptoms) is listed as probable for Tuesday's game against Orlando.",
+   "date": "2026-12-28T22:34Z"
   },
   {
    "player_name": "Naz Reid",
@@ -78,18 +85,18 @@
    "date": "2026-12-28T22:15Z"
   },
   {
-   "player_name": "Kon Knueppel",
-   "team": "Charlotte Hornets",
-   "status": "Out",
-   "detail": "Knueppel (hamstring) is listed as out for Monday's game against the 76ers.",
-   "date": "2026-12-20T22:08Z"
+   "player_name": "Zach Collins",
+   "team": "Chicago Bulls",
+   "status": "Day-To-Day",
+   "detail": "Collins (illness) has been downgraded to questionable for Tuesday's game at Atlanta.",
+   "date": "2026-12-29T16:21Z"
   },
   {
    "player_name": "Nic Claxton",
    "team": "Chicago Bulls",
    "status": "Day-To-Day",
-   "detail": "Claxton (left midfoot sprain) is questionable for Tuesday's game against the Hawks.",
-   "date": "2026-12-28T20:13Z"
+   "detail": "Claxton (foot) has been upgraded to probable for Tuesday's game at Atlanta.",
+   "date": "2026-12-29T16:19Z"
   },
   {
    "player_name": "Jalen Smith",
@@ -151,8 +158,8 @@
    "player_name": "Derrick Jones Jr.",
    "team": "Denver Nuggets",
    "status": "Day-To-Day",
-   "detail": "Jones is questionable to return to Monday's game against the Timberwolves due to a right adductor strain, Brendan Vogt of TheDNVR.com reports.",
-   "date": "2026-12-29T04:42Z"
+   "detail": "Jones (groin) exited Monday's 113-101 loss to Minnesota and did not return, finishing with three points (1-1 FG, 1-2 FT) and three rebounds in six minutes.",
+   "date": "2026-12-29T15:42Z"
   },
   {
    "player_name": "Rui Hachimura",
@@ -176,17 +183,17 @@
    "date": "2026-12-28T20:11Z"
   },
   {
+   "player_name": "John Collins",
+   "team": "Detroit Pistons",
+   "status": "Out",
+   "detail": "Pistons head coach J.B. Bickerstaff indicated Tuesday that Collins (ankle) will need more time before returning, Hunter Patterson of The Athletic reports.",
+   "date": "2026-12-29T18:12Z"
+  },
+  {
    "player_name": "Tolu Smith",
    "team": "Detroit Pistons",
    "status": "Day-To-Day",
    "detail": "Smith (knee) has been ruled out for Sunday's game against Portland.",
-   "date": "2026-12-28T15:26Z"
-  },
-  {
-   "player_name": "John Collins",
-   "team": "Detroit Pistons",
-   "status": "Day-To-Day",
-   "detail": "Collins (ankle) has been ruled out for Sunday's game against the Trail Blazers.",
    "date": "2026-12-28T15:26Z"
   },
   {
@@ -211,25 +218,32 @@
    "date": "2026-12-26T22:11Z"
   },
   {
+   "player_name": "Anthony Davis",
+   "team": "Golden State Warriors",
+   "status": "Day-To-Day",
+   "detail": "The Wizards are trading Davis to the Warriors in exchange for Draymond Green, Kristaps Porzingis, Moses Moody and an unprotected 2032 first-round pick, Shams Charania of ESPN reports.",
+   "date": "2026-12-29T18:41Z"
+  },
+  {
+   "player_name": "Al Horford",
+   "team": "Golden State Warriors",
+   "status": "Day-To-Day",
+   "detail": "Horford will not play in Monday's game against the Suns for rest purposes, Nick Friedell of The Athletic reports.",
+   "date": "2026-12-29T15:23Z"
+  },
+  {
+   "player_name": "Stephen Curry",
+   "team": "Golden State Warriors",
+   "status": "Day-To-Day",
+   "detail": "The Warriors announced Monday that Curry has been diagnosed with a right knee bone bruise and is considered day-to-day.",
+   "date": "2026-12-29T15:23Z"
+  },
+  {
    "player_name": "Will Richard",
    "team": "Golden State Warriors",
    "status": "Day-To-Day",
    "detail": "Richard won't return to Monday's game against the Suns due to lower back soreness.",
    "date": "2026-12-29T15:08Z"
-  },
-  {
-   "player_name": "Stephen Curry",
-   "team": "Golden State Warriors",
-   "status": "Out",
-   "detail": "The Warriors announced Monday that Curry has been diagnosed with a right knee bone bruise and is considered day-to-day.",
-   "date": "2026-12-29T00:40Z"
-  },
-  {
-   "player_name": "Draymond Green",
-   "team": "Golden State Warriors",
-   "status": "Out",
-   "detail": "Green will not play in Monday's game against the Suns, Danny Emerman of SFStandard.com reports.",
-   "date": "2026-12-28T04:58Z"
   },
   {
    "player_name": "De'Anthony Melton",
@@ -239,32 +253,11 @@
    "date": "2026-12-28T04:40Z"
   },
   {
-   "player_name": "Al Horford",
-   "team": "Golden State Warriors",
-   "status": "Out",
-   "detail": "Horford will not play in Monday's game against the Suns for rest purposes, Nick Friedell of The Athletic reports.",
-   "date": "2026-12-28T04:38Z"
-  },
-  {
-   "player_name": "Moses Moody",
-   "team": "Golden State Warriors",
-   "status": "Out",
-   "detail": "Moody (knee) participated in parts of Wednesday's practice and will continue to increase his on-court workload during practice in the coming weeks.",
-   "date": "2026-12-11T01:09Z"
-  },
-  {
    "player_name": "Jimmy Butler III",
    "team": "Golden State Warriors",
    "status": "Out",
    "detail": "Butler (knee) has been gradually increasing the intensity of his on-court workouts and could be cleared for certain periods of team practice within the next few weeks.",
    "date": "2026-12-11T01:02Z"
-  },
-  {
-   "player_name": "Kristaps Porzingis",
-   "team": "Golden State Warriors",
-   "status": "Out",
-   "detail": "Porzingis announced on his social media that he's stepping away from basketball.",
-   "date": "2026-11-06T21:26Z"
   },
   {
    "player_name": "Jarace Walker",
@@ -302,25 +295,25 @@
    "date": "2026-10-28T21:41Z"
   },
   {
-   "player_name": "Isaiah Jackson",
-   "team": "LA Clippers",
-   "status": "Out",
-   "detail": "Jackson (illness) is listed as questionable for Tuesday's game against the Pacers, per Tomer Azarly of ClutchPoints.com.",
-   "date": "2026-12-28T22:09Z"
-  },
-  {
    "player_name": "Baba Miller",
    "team": "LA Clippers",
    "status": "Day-To-Day",
-   "detail": "Miller (foot) is questionable for Tuesday's game against Indiana, per Tomer Azarly of ClutchPoints.com.",
-   "date": "2026-12-28T22:07Z"
+   "detail": "Miller (foot) has been upgraded to probable for Tuesday's game at Indiana.",
+   "date": "2026-12-29T17:51Z"
+  },
+  {
+   "player_name": "Isaiah Jackson",
+   "team": "LA Clippers",
+   "status": "Out",
+   "detail": "Jackson (illness) has been upgraded to probable for Tuesday's game against Indiana, per the Clippers' official injury report.",
+   "date": "2026-12-29T17:47Z"
   },
   {
    "player_name": "Darius Garland",
    "team": "LA Clippers",
    "status": "Day-To-Day",
-   "detail": "Garland (ankle) is questionable for Tuesday's game against Indiana, per Tomer Azarly of ClutchPoints.com.",
-   "date": "2026-12-28T22:06Z"
+   "detail": "Garland (ankle) has been downgraded to doubtful for Tuesday's game against Indiana, per the Clippers' official injury report.",
+   "date": "2026-12-29T17:43Z"
   },
   {
    "player_name": "Bradley Beal",
@@ -400,6 +393,13 @@
    "date": "2026-11-07T17:24Z"
   },
   {
+   "player_name": "Ryan Rollins",
+   "team": "Milwaukee Bucks",
+   "status": "Out",
+   "detail": "Rollins (lumbar spine spasm) is out for Tuesday's game against the Thunder.",
+   "date": "2026-12-29T18:08Z"
+  },
+  {
    "player_name": "Jaime Jaquez Jr.",
    "team": "Milwaukee Bucks",
    "status": "Out",
@@ -421,6 +421,13 @@
    "date": "2026-11-30T19:18Z"
   },
   {
+   "player_name": "Jaylen Clark",
+   "team": "Minnesota Timberwolves",
+   "status": "Day-To-Day",
+   "detail": "Clark (hamstring) has been ruled out for Monday's game at Denver.",
+   "date": "2026-12-29T15:28Z"
+  },
+  {
    "player_name": "Jonathan Kuminga",
    "team": "Minnesota Timberwolves",
    "status": "Out",
@@ -433,13 +440,6 @@
    "status": "Out",
    "detail": "Beringer (knee) has been ruled out for Monday's game at Denver.",
    "date": "2026-12-28T20:14Z"
-  },
-  {
-   "player_name": "Jaylen Clark",
-   "team": "Minnesota Timberwolves",
-   "status": "Out",
-   "detail": "Clark (hamstring) has been ruled out for Monday's game at Denver.",
-   "date": "2026-12-28T20:11Z"
   },
   {
    "player_name": "Terrence Shannon Jr.",
@@ -540,13 +540,6 @@
    "date": "2026-12-28T19:21Z"
   },
   {
-   "player_name": "Jase Richardson",
-   "team": "Orlando Magic",
-   "status": "Out",
-   "detail": "Richardson (concussion) is questionable for Tuesday's game against the Hornets.",
-   "date": "2026-12-28T19:19Z"
-  },
-  {
    "player_name": "Franz Wagner",
    "team": "Orlando Magic",
    "status": "Out",
@@ -573,6 +566,13 @@
    "status": "Out",
    "detail": "Nelson recently underwent a second surgery on his left ankle and is without a timetable for a return, Jason Beede of the Orlando Sentinel reports.",
    "date": "2026-12-11T04:48Z"
+  },
+  {
+   "player_name": "Jaylen Brown",
+   "team": "Philadelphia 76ers",
+   "status": "Day-To-Day",
+   "detail": "Brown (hamstring) is questionable for Tuesday's game against Sacramento due to left hamstring injury management.",
+   "date": "2026-12-29T18:06Z"
   },
   {
    "player_name": "Joel Embiid",
@@ -617,18 +617,18 @@
    "date": "2026-09-11T16:03Z"
   },
   {
+   "player_name": "Damian Lillard",
+   "team": "Portland Trail Blazers",
+   "status": "Out",
+   "detail": "Lillard (calf), who remains listed as questionable, has been cleared to return to game action by the NBA's Fitness-to-Play Panel and is aiming to return Tuesday against the Nets, Chris Haynes of NBA TV reports.",
+   "date": "2026-12-29T17:46Z"
+  },
+  {
    "player_name": "Donovan Clingan",
    "team": "Portland Trail Blazers",
    "status": "Day-To-Day",
    "detail": "Clingan (ankle) is listed as questionable for Tuesday's game against the Nets.",
    "date": "2026-12-29T01:29Z"
-  },
-  {
-   "player_name": "Damian Lillard",
-   "team": "Portland Trail Blazers",
-   "status": "Out",
-   "detail": "Lillard (calf) is questionable to play in Tuesday's game against the Nets.",
-   "date": "2026-12-29T01:24Z"
   },
   {
    "player_name": "Vit Krejci",
@@ -757,6 +757,27 @@
    "date": "2026-12-26T20:06Z"
   },
   {
+   "player_name": "Kristaps Porzingis",
+   "team": "Washington Wizards",
+   "status": "Out",
+   "detail": "Porzingis (illness) was traded to the Wizards as part of Washington's deal with the Warriors centered around Anthony Davis, per Josh Robbins of The Athletic.",
+   "date": "2026-12-29T18:50Z"
+  },
+  {
+   "player_name": "Moses Moody",
+   "team": "Washington Wizards",
+   "status": "Out",
+   "detail": "Moody was traded by the Warriors to Washington as part of the deal for Anthony Davis, per Brett Siegel of ClutchPoints.com.",
+   "date": "2026-12-29T18:35Z"
+  },
+  {
+   "player_name": "Draymond Green",
+   "team": "Washington Wizards",
+   "status": "Day-To-Day",
+   "detail": "Green was traded to the Wizards on Tuesday as part of a deal that sends Anthony Davis to the Warriors, per Shams Charania of ESPN.",
+   "date": "2026-12-29T18:30Z"
+  },
+  {
    "player_name": "Kyshawn George",
    "team": "Washington Wizards",
    "status": "Day-To-Day",
@@ -792,6 +813,6 @@
    "date": "2026-07-30T20:11Z"
   }
  ],
- "_generated_utc": "2026-12-29T15:25:15Z",
+ "_generated_utc": "2026-12-29T19:59:50Z",
  "source": "espn"
 }

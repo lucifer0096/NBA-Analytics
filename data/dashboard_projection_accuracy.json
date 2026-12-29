@@ -185,10 +185,10 @@
    "scored": 11995,
    "no_player_row": 4778,
    "dnp_zero": 1747,
-   "pending": 12263
+   "pending": 12305
   }
  },
- "_generated_utc": "2026-12-29T15:30:06Z",
+ "_generated_utc": "2026-12-29T20:02:19Z",
  "source": "local",
  "horizon_calibration": {
   "buckets": [
@@ -275,5 +275,5 @@
    "reason": "Only current dashboard_injuries.json exists; no timestamped pre-game injury/starter status is available."
   }
  ],
- "generated_utc": "2026-12-29T15:30:06Z"
+ "generated_utc": "2026-12-29T20:02:19Z"
 }
