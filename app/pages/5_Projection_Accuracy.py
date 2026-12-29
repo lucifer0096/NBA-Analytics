@@ -140,6 +140,41 @@ for tab, league in zip(tabs, ["nba", "wnba"]):
         else:
             st.info("No live settled rows yet for this season. Pre-game snapshots will accumulate as the collector runs before games and settles after finals.")
 
+        # Horizon calibration + error decomposition (Muse #16) from the
+        # settled projection accuracy payload.
+        acc_payload = shared._read_fallback("dashboard_projection_accuracy.json", league) or {}
+        calib = acc_payload.get("horizon_calibration") or {}
+        decomp = acc_payload.get("decomposition") or {}
+        if calib.get("buckets"):
+            st.markdown("#### Horizon calibration (settled rows, before/after)")
+            st.caption(
+                "Per horizon bucket: MAE before, the applied constant shift correction "
+                "(corrected = projected - shift, shipped only where it improves MAE), "
+                "and MAE after. Where at least 50 settled rows also have naive baselines, "
+                "the naive-anchored shrinkage (corrected = naive + f * (projected - naive)) "
+                "is reported as correction_factor."
+            )
+            cal_rows = [{
+                "Bucket": c["bucket"],
+                "n": c["n"],
+                "MAE before": c["mae_before"],
+                "Bias before": c["bias_before"],
+                "Shift": c["shift"],
+                "MAE after": c["mae_after"],
+                "Improved": c["improved"],
+            } for c in calib["buckets"]]
+            st.dataframe(pd.DataFrame(cal_rows), use_container_width=True, hide_index=True)
+        if decomp.get("by_position"):
+            st.markdown("#### Error decomposition by position (settled rows)")
+            st.dataframe(pd.DataFrame([{
+                "Position": k,
+                "n": v["n"],
+                "MAE": v["mae"],
+                "Bias": v["bias"],
+            } for k, v in decomp["by_position"].items()]), use_container_width=True, hide_index=True)
+        if acc_payload.get("data_blocked"):
+            st.info("Data-blocked: " + "; ".join(d["id"] for d in acc_payload["data_blocked"]))
+
         proj = _load_projection_payload(league)
         if proj:
             st.markdown("### Latest projection snapshot")

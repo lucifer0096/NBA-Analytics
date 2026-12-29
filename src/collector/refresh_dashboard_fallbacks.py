@@ -1440,6 +1440,7 @@ def refresh_projection_accuracy(season: str, payload: dict = None) -> dict:
 
     sys.path.insert(0, os.path.join(REPO_ROOT, "src", "model"))
     import scoring
+    import nba_issue16
     out = _stamp({
         "schema_version": PROJECTIONS_SCHEMA_VERSION,
         "league": LEAGUE,
@@ -1447,6 +1448,9 @@ def refresh_projection_accuracy(season: str, payload: dict = None) -> dict:
         "weights": scoring.DEFAULT_POINTS_WEIGHTS,
         "seasons": seasons_payload,
     }, "local")
+    # Muse #16: horizon calibration + error decomposition blocks.
+    for key, value in nba_issue16.build_blocks().items():
+        out.setdefault(key, value)
     out["generated_utc"] = out.get("_generated_utc")
     _write(_dash("dashboard_projection_accuracy.json"), out)
 
