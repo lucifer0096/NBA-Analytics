@@ -213,9 +213,9 @@
   {
    "player_name": "Will Richard",
    "team": "Golden State Warriors",
-   "status": "Out",
+   "status": "Day-To-Day",
    "detail": "Richard won't return to Monday's game against the Suns due to lower back soreness.",
-   "date": "2026-12-29T03:54Z"
+   "date": "2026-12-29T15:08Z"
   },
   {
    "player_name": "Stephen Curry",
@@ -792,6 +792,6 @@
    "date": "2026-07-30T20:11Z"
   }
  ],
- "_generated_utc": "2026-12-29T10:00:00Z",
+ "_generated_utc": "2026-12-29T15:25:15Z",
  "source": "espn"
 }
