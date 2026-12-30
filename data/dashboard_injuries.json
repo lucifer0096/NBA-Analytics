@@ -38,9 +38,9 @@
   {
    "player_name": "Devin Carter",
    "team": "Boston Celtics",
-   "status": "Day-To-Day",
-   "detail": "Carter (right wrist sprain) is questionable for Wednesday's game against Chicago, per Taylor Snow of the Celtics' official site.",
-   "date": "2026-12-29T21:46Z"
+   "status": "Out",
+   "detail": "Carter (right wrist sprain) is out for Wednesday's game against Chicago, Taylor Snow of the Celtics' official site reports.",
+   "date": "2026-12-30T18:08Z"
   },
   {
    "player_name": "Nolan Traore",
@@ -64,6 +64,20 @@
    "date": "2026-12-29T19:29Z"
   },
   {
+   "player_name": "Zach Collins",
+   "team": "Chicago Bulls",
+   "status": "Day-To-Day",
+   "detail": "Collins (illness) is probable for Wednesday's game against the Celtics.",
+   "date": "2026-12-30T18:47Z"
+  },
+  {
+   "player_name": "Nic Claxton",
+   "team": "Chicago Bulls",
+   "status": "Day-To-Day",
+   "detail": "Claxton (left midfoot sprain) is probable for Wednesday's game against the Celtics.",
+   "date": "2026-12-30T18:36Z"
+  },
+  {
    "player_name": "Jalen Smith",
    "team": "Chicago Bulls",
    "status": "Out",
@@ -85,6 +99,20 @@
    "date": "2026-12-14T22:05Z"
   },
   {
+   "player_name": "Dereck Lively II",
+   "team": "Dallas Mavericks",
+   "status": "Out",
+   "detail": "Lively (foot) was assigned to the G League's Texas Legends on Wednesday.",
+   "date": "2026-12-30T17:41Z"
+  },
+  {
+   "player_name": "Cooper Flagg",
+   "team": "Dallas Mavericks",
+   "status": "Day-To-Day",
+   "detail": "Flagg racked up 39 points (13-29 FG, 5-8 3Pt, 8-8 FT), 11 rebounds, 10 assists, three steals and three blocks across 37 minutes during Tuesday's 115-99 win over Miami.",
+   "date": "2026-12-30T15:16Z"
+  },
+  {
    "player_name": "Tobi Lawal",
    "team": "Dallas Mavericks",
    "status": "Out",
@@ -104,13 +132,6 @@
    "status": "Out",
    "detail": "Irving (left knee injury management) is out for Tuesday's game against the Heat.",
    "date": "2026-12-28T22:51Z"
-  },
-  {
-   "player_name": "Dereck Lively II",
-   "team": "Dallas Mavericks",
-   "status": "Out",
-   "detail": "Dallas recalled Lively (foot) from the G League's Texas Legends on Sunday.",
-   "date": "2026-12-28T16:06Z"
   },
   {
    "player_name": "Jett Howard",
@@ -146,6 +167,13 @@
    "status": "Out",
    "detail": "Jones (thumb) has been ruled out for Monday's game against the Timberwolves.",
    "date": "2026-12-28T20:11Z"
+  },
+  {
+   "player_name": "Ugonna Onyenso",
+   "team": "Detroit Pistons",
+   "status": "Day-To-Day",
+   "detail": "Onyenso agreed to a two-way contract with the Pistons on Thursday.",
+   "date": "2026-12-30T15:38Z"
   },
   {
    "player_name": "Tolu Smith",
@@ -218,6 +246,13 @@
    "date": "2026-12-11T01:02Z"
   },
   {
+   "player_name": "Julian Phillips",
+   "team": "Houston Rockets",
+   "status": "Day-To-Day",
+   "detail": "Phillips was recalled from the G League's Rio Grande Valley Vipers on Wednesday, Varun Shankar of the Houston Chronicle reports.",
+   "date": "2026-12-30T16:59Z"
+  },
+  {
    "player_name": "Tari Eason",
    "team": "Houston Rockets",
    "status": "Day-To-Day",
@@ -276,9 +311,9 @@
   {
    "player_name": "Kris Murray",
    "team": "Memphis Grizzlies",
-   "status": "Out",
+   "status": "Day-To-Day",
    "detail": "Murray (back) has been ruled out for Tuesday's game against the Spurs.",
-   "date": "2026-12-30T00:14Z"
+   "date": "2026-12-30T15:04Z"
   },
   {
    "player_name": "Quinten Post",
@@ -395,16 +430,16 @@
   {
    "player_name": "Saddiq Bey",
    "team": "New Orleans Pelicans",
-   "status": "Day-To-Day",
-   "detail": "Bey (illness) is questionable for Wednesday's game against the Pistons.",
-   "date": "2026-12-29T21:34Z"
+   "status": "Out",
+   "detail": "Bey (illness) has been ruled out for Wednesday's game against Detroit.",
+   "date": "2026-12-30T17:12Z"
   },
   {
-   "player_name": "Landry Shamet",
-   "team": "New York Knicks",
+   "player_name": "Michael Porter Jr.",
+   "team": "New Orleans Pelicans",
    "status": "Day-To-Day",
-   "detail": "Shamet (calf) is listed as probable for Wednesday's game against the Jazz.",
-   "date": "2026-12-29T22:38Z"
+   "detail": "Porter (illness) has been downgraded to questionable for Wednesday's game against Detroit.",
+   "date": "2026-12-30T17:06Z"
   },
   {
    "player_name": "Miles McBride",
@@ -470,6 +505,13 @@
    "date": "2026-10-31T01:02Z"
   },
   {
+   "player_name": "Noah Penda",
+   "team": "Orlando Magic",
+   "status": "Out",
+   "detail": "Orlando recalled Penda (hamstring) from the G League's Osceola Magic on Tuesday.",
+   "date": "2026-12-30T15:26Z"
+  },
+  {
    "player_name": "Jonathan Isaac",
    "team": "Orlando Magic",
    "status": "Out",
@@ -496,13 +538,6 @@
    "status": "Out",
    "detail": "Bitadze was diagnosed with a ruptured left pectoral tendon and will miss the remainder of the 2026-27 campaign, Jason Beede of the Orlando Sentinel reports.",
    "date": "2026-12-20T20:01Z"
-  },
-  {
-   "player_name": "Noah Penda",
-   "team": "Orlando Magic",
-   "status": "Out",
-   "detail": "Penda (hamstring) has been ruled out for Wednesday's game against Cleveland.",
-   "date": "2026-12-15T22:37Z"
   },
   {
    "player_name": "Izaiyah Nelson",
@@ -545,6 +580,13 @@
    "status": "Out",
    "detail": "Williams underwent surgery Thursday to repair a torn labrum in his left shoulder and will miss an extended period of time, Shams Charania of ESPN reports.",
    "date": "2026-09-11T16:03Z"
+  },
+  {
+   "player_name": "Chris Youngblood",
+   "team": "Portland Trail Blazers",
+   "status": "Day-To-Day",
+   "detail": "Youngblood (heel) contributed zero points (0-2 FG, 0-2 3Pt) and two rebounds over eight minutes during Thursday's 118-109 victory over the Jazz.",
+   "date": "2026-12-30T16:26Z"
   },
   {
    "player_name": "Vit Krejci",
@@ -652,6 +694,13 @@
    "date": "2026-12-17T19:26Z"
   },
   {
+   "player_name": "Jaxson Hayes",
+   "team": "Utah Jazz",
+   "status": "Day-To-Day",
+   "detail": "Hayes (left knee tendinitis) is questionable for Wednesday's game against the Knicks.",
+   "date": "2026-12-30T18:33Z"
+  },
+  {
    "player_name": "Jusuf Nurkic",
    "team": "Utah Jazz",
    "status": "Out",
@@ -673,18 +722,32 @@
    "date": "2026-12-26T20:06Z"
   },
   {
-   "player_name": "Kyshawn George",
+   "player_name": "Draymond Green",
    "team": "Washington Wizards",
-   "status": "Day-To-Day",
-   "detail": "George (groin) is questionable for Wednesday's game against Toronto.",
-   "date": "2026-12-29T22:08Z"
+   "status": "Out",
+   "detail": "Green was traded to the Wizards on Tuesday as part of a deal that sends Anthony Davis to the Warriors, per Shams Charania of ESPN.",
+   "date": "2026-12-30T19:12Z"
   },
   {
    "player_name": "Will Riley",
    "team": "Washington Wizards",
+   "status": "Out",
+   "detail": "Riley (migraine) has been ruled out for Wednesday's game at Toronto.",
+   "date": "2026-12-30T17:53Z"
+  },
+  {
+   "player_name": "Kyshawn George",
+   "team": "Washington Wizards",
+   "status": "Out",
+   "detail": "George (groin) has been ruled out for Wednesday's game against Toronto.",
+   "date": "2026-12-30T17:50Z"
+  },
+  {
+   "player_name": "Felix Okpara",
+   "team": "Washington Wizards",
    "status": "Day-To-Day",
-   "detail": "Riley (migraine) is listed as questionable for Wednesday's game at Toronto.",
-   "date": "2026-12-29T22:06Z"
+   "detail": "Okpara (illness) is available for Friday's game against Toronto.",
+   "date": "2026-12-30T16:00Z"
   },
   {
    "player_name": "Kristaps Porzingis",
@@ -699,13 +762,6 @@
    "status": "Out",
    "detail": "Moody was traded by the Warriors to Washington as part of the deal for Anthony Davis, per Brett Siegel of ClutchPoints.com.",
    "date": "2026-12-29T18:35Z"
-  },
-  {
-   "player_name": "Draymond Green",
-   "team": "Washington Wizards",
-   "status": "Day-To-Day",
-   "detail": "Green was traded to the Wizards on Tuesday as part of a deal that sends Anthony Davis to the Warriors, per Shams Charania of ESPN.",
-   "date": "2026-12-29T18:30Z"
   },
   {
    "player_name": "Tristan Vukcevic",
@@ -729,6 +785,6 @@
    "date": "2026-07-30T20:11Z"
   }
  ],
- "_generated_utc": "2026-12-30T08:39:29Z",
+ "_generated_utc": "2026-12-30T19:34:18Z",
  "source": "espn"
 }
