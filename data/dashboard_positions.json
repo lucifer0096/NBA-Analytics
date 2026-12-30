@@ -505,12 +505,6 @@
    "team_id": 4
   },
   {
-   "player_id": 4397689,
-   "player_name": "Drew Peterson",
-   "position": "F",
-   "team_id": 4
-  },
-  {
    "player_id": 2595516,
    "player_name": "Norman Powell",
    "position": "G",
@@ -2977,12 +2971,6 @@
    "team_id": 26
   },
   {
-   "player_id": 4683736,
-   "player_name": "Kobe Bufkin",
-   "position": "G",
-   "team_id": 26
-  },
-  {
    "player_id": 4683766,
    "player_name": "Isaiah Collier",
    "position": "G",
@@ -3010,6 +2998,12 @@
    "player_id": 4397077,
    "player_name": "Jaxson Hayes",
    "position": "C",
+   "team_id": 26
+  },
+  {
+   "player_id": 4590360,
+   "player_name": "Chucky Hepburn",
+   "position": "G",
    "team_id": 26
   },
   {
@@ -3193,6 +3187,6 @@
    "team_id": 27
   }
  ],
- "_generated_utc": "2026-12-29T19:59:51Z",
+ "_generated_utc": "2026-12-30T08:39:29Z",
  "source": "local"
 }
