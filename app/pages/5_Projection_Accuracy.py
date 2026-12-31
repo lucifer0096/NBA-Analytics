@@ -58,37 +58,51 @@ for tab, league in zip(tabs, ["nba", "wnba"]):
                 "These rows are backtest results from finished seasons using only pre-game "
                 "(leak-free) features. They are separate from the live pre-game snapshot ledger."
             )
-            seasons = backtest.get("seasons", {})
+            # Data nests seasons under evaluation.seasons (backtest.py contract).
+            evaluation = backtest.get("evaluation") or {}
+            seasons = evaluation.get("seasons") or backtest.get("seasons") or {}
             rows = []
             for season, s in seasons.items():
-                overall = s.get("overall", {})
+                model = s.get("model") or s.get("overall") or {}
+                naive = s.get("naive") or {}
                 rows.append({
                     "Season": season,
                     "Kind": "Backtest",
-                    "n": overall.get("n"),
-                    "Model MAE": overall.get("mae"),
-                    "Naive MAE": overall.get("naive_mae"),
-                    "Bias": overall.get("bias"),
-                    "RMSE": overall.get("rmse"),
+                    "n": s.get("n", model.get("n")),
+                    "Model MAE": model.get("mae"),
+                    "Naive MAE": naive.get("mae", model.get("naive_mae")),
+                    "Bias": model.get("bias"),
+                    "RMSE": model.get("rmse"),
                 })
             if rows:
                 st.dataframe(pd.DataFrame(rows), use_container_width=True, hide_index=True)
 
-            brier = backtest.get("brier_availability", {})
-            if brier:
+            # Brier lives per-season under evaluation.seasons[*].brier (not top-level).
+            brier_rows = []
+            for season, s in seasons.items():
+                b = s.get("brier") or {}
+                if b:
+                    brier_rows.append({
+                        "Season": season,
+                        "n": b.get("n"),
+                        "Brier": b.get("brier"),
+                        "Base-rate Brier": b.get("reference_brier"),
+                        "Skill vs base rate": b.get("skill_score"),
+                        "Observed play rate": b.get("base_rate"),
+                    })
+            # fallback to legacy top-level key if present
+            if not brier_rows:
+                b = backtest.get("brier_availability") or {}
+                if b:
+                    brier_rows.append({"Season": "overall", "n": b.get("n"), "Brier": b.get("brier"), "Base-rate Brier": b.get("reference_brier"), "Skill vs base rate": b.get("skill_score"), "Observed play rate": b.get("base_rate")})
+            if brier_rows:
                 st.markdown("#### Availability probability calibration (Brier)")
                 st.caption(
                     "There is no win-probability/moneyline model in this repo. Brier score is reported "
                     "for the model's P(plays) availability classifier (a real probability output). "
                     "Closing-line value (CLV) is unavailable: no legitimate closing-line source is integrated."
                 )
-                st.dataframe(pd.DataFrame([{
-                    "n": brier.get("n"),
-                    "Brier": brier.get("brier"),
-                    "Base-rate Brier": brier.get("reference_brier"),
-                    "Skill vs base rate": brier.get("skill_score"),
-                    "Observed play rate": brier.get("base_rate"),
-                }]), use_container_width=True, hide_index=True)
+                st.dataframe(pd.DataFrame(brier_rows), use_container_width=True, hide_index=True)
                 cal = pd.DataFrame(brier.get("calibration_curve") or [])
                 if not cal.empty:
                     st.markdown("##### Reliability curve (P(plays))")
