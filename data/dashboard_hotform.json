@@ -57,14 +57,14 @@
    "delta": -2.34
   },
   {
-   "player_id": 4871144,
-   "player_name": "Alperen Sengun",
-   "team_abbrev": "HOU",
-   "gp": 29,
+   "player_id": 3136193,
+   "player_name": "Devin Booker",
+   "team_abbrev": "PHX",
+   "gp": 33,
    "window": 10,
-   "window_gmsc": 23.42,
-   "season_gmsc": 22.78,
-   "delta": 0.64
+   "window_gmsc": 23.55,
+   "season_gmsc": 19.69,
+   "delta": 3.86
   },
   {
    "player_id": 4278073,
@@ -80,21 +80,21 @@
    "player_id": 4065648,
    "player_name": "Jayson Tatum",
    "team_abbrev": "BOS",
-   "gp": 30,
+   "gp": 31,
    "window": 10,
-   "window_gmsc": 23.07,
-   "season_gmsc": 21.4,
-   "delta": 1.67
+   "window_gmsc": 23.05,
+   "season_gmsc": 21.45,
+   "delta": 1.6
   },
   {
-   "player_id": 3136193,
-   "player_name": "Devin Booker",
-   "team_abbrev": "PHX",
-   "gp": 32,
+   "player_id": 4871144,
+   "player_name": "Alperen Sengun",
+   "team_abbrev": "HOU",
+   "gp": 30,
    "window": 10,
-   "window_gmsc": 22.46,
-   "season_gmsc": 19.52,
-   "delta": 2.94
+   "window_gmsc": 22.59,
+   "season_gmsc": 22.4,
+   "delta": 0.19
   },
   {
    "player_id": 3936299,
@@ -115,6 +115,16 @@
    "window_gmsc": 22.07,
    "season_gmsc": 21.9,
    "delta": 0.17
+  },
+  {
+   "player_id": 3136195,
+   "player_name": "Karl-Anthony Towns",
+   "team_abbrev": "NY",
+   "gp": 31,
+   "window": 10,
+   "window_gmsc": 21.74,
+   "season_gmsc": 20.61,
+   "delta": 1.13
   },
   {
    "player_id": 4066457,
@@ -157,6 +167,16 @@
    "delta": -1.99
   },
   {
+   "player_id": 4431678,
+   "player_name": "Tyrese Maxey",
+   "team_abbrev": "PHI",
+   "gp": 33,
+   "window": 10,
+   "window_gmsc": 20.75,
+   "season_gmsc": 20.05,
+   "delta": 0.7
+  },
+  {
    "player_id": 3112335,
    "player_name": "Nikola Jokic",
    "team_abbrev": "DEN",
@@ -165,16 +185,6 @@
    "window_gmsc": 20.55,
    "season_gmsc": 22.89,
    "delta": -2.34
-  },
-  {
-   "player_id": 3136195,
-   "player_name": "Karl-Anthony Towns",
-   "team_abbrev": "NY",
-   "gp": 30,
-   "window": 10,
-   "window_gmsc": 20.5,
-   "season_gmsc": 20.43,
-   "delta": 0.07
   },
   {
    "player_id": 3992,
@@ -207,16 +217,6 @@
    "delta": 0.0
   },
   {
-   "player_id": 4431678,
-   "player_name": "Tyrese Maxey",
-   "team_abbrev": "PHI",
-   "gp": 32,
-   "window": 10,
-   "window_gmsc": 18.61,
-   "season_gmsc": 19.73,
-   "delta": -1.12
-  },
-  {
    "player_id": 1966,
    "player_name": "LeBron James",
    "team_abbrev": "PHI",
@@ -225,6 +225,16 @@
    "window_gmsc": 18.6,
    "season_gmsc": 17.23,
    "delta": 1.37
+  },
+  {
+   "player_id": 3934672,
+   "player_name": "Jalen Brunson",
+   "team_abbrev": "NY",
+   "gp": 32,
+   "window": 10,
+   "window_gmsc": 18.23,
+   "season_gmsc": 18.19,
+   "delta": 0.04
   },
   {
    "player_id": 3059318,
@@ -245,18 +255,8 @@
    "window_gmsc": 17.93,
    "season_gmsc": 19.25,
    "delta": -1.32
-  },
-  {
-   "player_id": 3032976,
-   "player_name": "Rudy Gobert",
-   "team_abbrev": "MIN",
-   "gp": 32,
-   "window": 10,
-   "window_gmsc": 17.91,
-   "season_gmsc": 13.44,
-   "delta": 4.47
   }
  ],
- "_generated_utc": "2026-12-30T08:39:57Z",
+ "_generated_utc": "2026-12-31T08:36:58Z",
  "source": "local"
 }
