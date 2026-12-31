@@ -3217,6 +3217,19 @@
    "game_id": "401910232",
    "date": "2027-01-01T01:00Z",
    "season": "2026-27",
+   "player_id": 3442,
+   "player_name": "DeAndre Jordan",
+   "team_id": 3,
+   "opponent_id": 13,
+   "is_home": true,
+   "position": "C",
+   "projected_points": 12.3307439338,
+   "naive_points": 7.6
+  },
+  {
+   "game_id": "401910232",
+   "date": "2027-01-01T01:00Z",
+   "season": "2026-27",
    "player_id": 4277811,
    "player_name": "Collin Sexton",
    "team_id": 13,
@@ -3238,19 +3251,6 @@
    "position": "F",
    "projected_points": 12.2788607109,
    "naive_points": 9.8
-  },
-  {
-   "game_id": "401910232",
-   "date": "2027-01-01T01:00Z",
-   "season": "2026-27",
-   "player_id": 3442,
-   "player_name": "DeAndre Jordan",
-   "team_id": 3,
-   "opponent_id": 13,
-   "is_home": true,
-   "position": "C",
-   "projected_points": 12.1636638717,
-   "naive_points": 7.0
   },
   {
    "game_id": "401910232",
@@ -3912,8 +3912,8 @@
    "opponent_id": 18,
    "is_home": true,
    "position": "G",
-   "projected_points": 11.6172353421,
-   "naive_points": 9.4
+   "projected_points": 11.6066567558,
+   "naive_points": 9.2
   },
   {
    "game_id": "401910234",
@@ -5700,19 +5700,6 @@
    "game_id": "401910238",
    "date": "2027-01-02T01:00Z",
    "season": "2026-27",
-   "player_id": 4870562,
-   "player_name": "Dominick Barlow",
-   "team_id": 20,
-   "opponent_id": 15,
-   "is_home": false,
-   "position": "F",
-   "projected_points": 19.9218202882,
-   "naive_points": 20.4
-  },
-  {
-   "game_id": "401910238",
-   "date": "2027-01-02T01:00Z",
-   "season": "2026-27",
    "player_id": 4997526,
    "player_name": "Ousmane Dieng",
    "team_id": 15,
@@ -5721,6 +5708,19 @@
    "position": "F",
    "projected_points": 19.7603746492,
    "naive_points": 20.0
+  },
+  {
+   "game_id": "401910238",
+   "date": "2027-01-02T01:00Z",
+   "season": "2026-27",
+   "player_id": 4870562,
+   "player_name": "Dominick Barlow",
+   "team_id": 20,
+   "opponent_id": 15,
+   "is_home": false,
+   "position": "F",
+   "projected_points": 19.6850738314,
+   "naive_points": 20.2
   },
   {
    "game_id": "401910238",
@@ -5745,8 +5745,8 @@
    "opponent_id": 15,
    "is_home": false,
    "position": "G",
-   "projected_points": 17.2323684977,
-   "naive_points": 19.4
+   "projected_points": 17.4667938652,
+   "naive_points": 20.0
   },
   {
    "game_id": "401910238",
@@ -6499,21 +6499,8 @@
    "opponent_id": 26,
    "is_home": false,
    "position": "G",
-   "projected_points": 32.2040954773,
-   "naive_points": 32.8
-  },
-  {
-   "game_id": "401910240",
-   "date": "2027-01-02T02:30Z",
-   "season": "2026-27",
-   "player_id": 4066354,
-   "player_name": "Payton Pritchard",
-   "team_id": 2,
-   "opponent_id": 26,
-   "is_home": false,
-   "position": "G",
-   "projected_points": 29.7770465199,
-   "naive_points": 31.2
+   "projected_points": 32.2150968011,
+   "naive_points": 33.2
   },
   {
    "game_id": "401910240",
@@ -6527,6 +6514,19 @@
    "position": "F",
    "projected_points": 29.6255345869,
    "naive_points": 35.2
+  },
+  {
+   "game_id": "401910240",
+   "date": "2027-01-02T02:30Z",
+   "season": "2026-27",
+   "player_id": 4066354,
+   "player_name": "Payton Pritchard",
+   "team_id": 2,
+   "opponent_id": 26,
+   "is_home": false,
+   "position": "G",
+   "projected_points": 28.7450293302,
+   "naive_points": 30.8
   },
   {
    "game_id": "401910240",
@@ -6577,8 +6577,8 @@
    "opponent_id": 26,
    "is_home": false,
    "position": "C",
-   "projected_points": 20.7689761376,
-   "naive_points": 23.2
+   "projected_points": 21.0467005591,
+   "naive_points": 23.6
   },
   {
    "game_id": "401910240",
@@ -8284,6 +8284,19 @@
    "naive_points": 9.8
   },
   {
+   "game_id": "401910244",
+   "date": "2027-01-03T00:00Z",
+   "season": "2026-27",
+   "player_id": 3442,
+   "player_name": "DeAndre Jordan",
+   "team_id": 3,
+   "opponent_id": 14,
+   "is_home": true,
+   "position": "C",
+   "projected_points": 12.3966419001,
+   "naive_points": 7.6
+  },
+  {
    "game_id": "401910243",
    "date": "2027-01-03T00:00Z",
    "season": "2026-27",
@@ -8295,19 +8308,6 @@
    "position": "F",
    "projected_points": 12.3873452181,
    "naive_points": 11.6
-  },
-  {
-   "game_id": "401910244",
-   "date": "2027-01-03T00:00Z",
-   "season": "2026-27",
-   "player_id": 3442,
-   "player_name": "DeAndre Jordan",
-   "team_id": 3,
-   "opponent_id": 14,
-   "is_home": true,
-   "position": "C",
-   "projected_points": 12.2295618379,
-   "naive_points": 7.0
   },
   {
    "game_id": "401910244",
@@ -9320,8 +9320,21 @@
    "opponent_id": 13,
    "is_home": true,
    "position": "F",
-   "projected_points": 28.2479544082,
-   "naive_points": 28.6
+   "projected_points": 28.1253631668,
+   "naive_points": 28.4
+  },
+  {
+   "game_id": "401910246",
+   "date": "2027-01-03T01:00Z",
+   "season": "2026-27",
+   "player_id": 4395626,
+   "player_name": "Tre Jones",
+   "team_id": 4,
+   "opponent_id": 13,
+   "is_home": true,
+   "position": "G",
+   "projected_points": 27.1053170772,
+   "naive_points": 26.2
   },
   {
    "game_id": "401910247",
@@ -9374,19 +9387,6 @@
    "position": "G",
    "projected_points": 26.2473147733,
    "naive_points": 28.6
-  },
-  {
-   "game_id": "401910246",
-   "date": "2027-01-03T01:00Z",
-   "season": "2026-27",
-   "player_id": 4395626,
-   "player_name": "Tre Jones",
-   "team_id": 4,
-   "opponent_id": 13,
-   "is_home": true,
-   "position": "G",
-   "projected_points": 26.2366879595,
-   "naive_points": 25.8
   },
   {
    "game_id": "401910246",
@@ -9541,8 +9541,8 @@
    "opponent_id": 13,
    "is_home": true,
    "position": "G",
-   "projected_points": 19.1401161037,
-   "naive_points": 20.6
+   "projected_points": 18.66779113,
+   "naive_points": 20.2
   },
   {
    "game_id": "401910247",
@@ -10815,8 +10815,8 @@
    "opponent_id": 23,
    "is_home": true,
    "position": "G",
-   "projected_points": 12.169915736,
-   "naive_points": 9.4
+   "projected_points": 12.1593371497,
+   "naive_points": 9.2
   },
   {
    "game_id": "401910249",
@@ -11075,8 +11075,8 @@
    "opponent_id": 22,
    "is_home": false,
    "position": "G",
-   "projected_points": 31.6663876623,
-   "naive_points": 32.8
+   "projected_points": 31.677388986,
+   "naive_points": 33.2
   },
   {
    "game_id": "401910250",
@@ -11108,19 +11108,6 @@
    "game_id": "401910250",
    "date": "2027-01-03T03:00Z",
    "season": "2026-27",
-   "player_id": 4066354,
-   "player_name": "Payton Pritchard",
-   "team_id": 2,
-   "opponent_id": 22,
-   "is_home": false,
-   "position": "G",
-   "projected_points": 29.5472052192,
-   "naive_points": 31.2
-  },
-  {
-   "game_id": "401910250",
-   "date": "2027-01-03T03:00Z",
-   "season": "2026-27",
    "player_id": 4251,
    "player_name": "Paul George",
    "team_id": 2,
@@ -11129,6 +11116,19 @@
    "position": "F",
    "projected_points": 29.5081442442,
    "naive_points": 35.2
+  },
+  {
+   "game_id": "401910250",
+   "date": "2027-01-03T03:00Z",
+   "season": "2026-27",
+   "player_id": 4066354,
+   "player_name": "Payton Pritchard",
+   "team_id": 2,
+   "opponent_id": 22,
+   "is_home": false,
+   "position": "G",
+   "projected_points": 28.5966628398,
+   "naive_points": 30.8
   },
   {
    "game_id": "401910250",
@@ -11166,8 +11166,8 @@
    "opponent_id": 22,
    "is_home": false,
    "position": "C",
-   "projected_points": 20.889789413,
-   "naive_points": 23.2
+   "projected_points": 21.1675138345,
+   "naive_points": 23.6
   },
   {
    "game_id": "401910250",
@@ -15385,19 +15385,6 @@
    "game_id": "401910259",
    "date": "2027-01-05T00:00Z",
    "season": "2026-27",
-   "player_id": 4711294,
-   "player_name": "Matas Buzelis",
-   "team_id": 4,
-   "opponent_id": 11,
-   "is_home": false,
-   "position": "F",
-   "projected_points": 27.1645933286,
-   "naive_points": 28.6
-  },
-  {
-   "game_id": "401910259",
-   "date": "2027-01-05T00:00Z",
-   "season": "2026-27",
    "player_id": 4396993,
    "player_name": "Tyrese Haliburton",
    "team_id": 11,
@@ -15411,6 +15398,19 @@
    "game_id": "401910259",
    "date": "2027-01-05T00:00Z",
    "season": "2026-27",
+   "player_id": 4711294,
+   "player_name": "Matas Buzelis",
+   "team_id": 4,
+   "opponent_id": 11,
+   "is_home": false,
+   "position": "F",
+   "projected_points": 27.0776107863,
+   "naive_points": 28.4
+  },
+  {
+   "game_id": "401910259",
+   "date": "2027-01-05T00:00Z",
+   "season": "2026-27",
    "player_id": 4017837,
    "player_name": "Ivica Zubac",
    "team_id": 11,
@@ -15419,6 +15419,19 @@
    "position": "C",
    "projected_points": 26.6585405066,
    "naive_points": 23.8
+  },
+  {
+   "game_id": "401910259",
+   "date": "2027-01-05T00:00Z",
+   "season": "2026-27",
+   "player_id": 4395626,
+   "player_name": "Tre Jones",
+   "team_id": 4,
+   "opponent_id": 11,
+   "is_home": false,
+   "position": "G",
+   "projected_points": 25.9062975023,
+   "naive_points": 26.2
   },
   {
    "game_id": "401910259",
@@ -15458,19 +15471,6 @@
    "position": "G",
    "projected_points": 25.1115624448,
    "naive_points": 24.6
-  },
-  {
-   "game_id": "401910259",
-   "date": "2027-01-05T00:00Z",
-   "season": "2026-27",
-   "player_id": 4395626,
-   "player_name": "Tre Jones",
-   "team_id": 4,
-   "opponent_id": 11,
-   "is_home": false,
-   "position": "G",
-   "projected_points": 25.0175453785,
-   "naive_points": 25.8
   },
   {
    "game_id": "401910260",
@@ -15534,8 +15534,8 @@
    "opponent_id": 1,
    "is_home": true,
    "position": "F",
-   "projected_points": 19.6721773303,
-   "naive_points": 20.4
+   "projected_points": 19.4354308735,
+   "naive_points": 20.2
   },
   {
    "game_id": "401910259",
@@ -15551,19 +15551,6 @@
    "naive_points": 24.8
   },
   {
-   "game_id": "401910259",
-   "date": "2027-01-05T00:00Z",
-   "season": "2026-27",
-   "player_id": 2990984,
-   "player_name": "Buddy Hield",
-   "team_id": 4,
-   "opponent_id": 11,
-   "is_home": false,
-   "position": "G",
-   "projected_points": 18.261811579,
-   "naive_points": 20.6
-  },
-  {
    "game_id": "401910260",
    "date": "2027-01-05T00:00Z",
    "season": "2026-27",
@@ -15575,6 +15562,19 @@
    "position": "F",
    "projected_points": 18.0640390175,
    "naive_points": 21.2
+  },
+  {
+   "game_id": "401910259",
+   "date": "2027-01-05T00:00Z",
+   "season": "2026-27",
+   "player_id": 2990984,
+   "player_name": "Buddy Hield",
+   "team_id": 4,
+   "opponent_id": 11,
+   "is_home": false,
+   "position": "G",
+   "projected_points": 17.7894866053,
+   "naive_points": 20.2
   },
   {
    "game_id": "401910260",
@@ -15599,8 +15599,8 @@
    "opponent_id": 1,
    "is_home": true,
    "position": "G",
-   "projected_points": 16.8444437886,
-   "naive_points": 19.4
+   "projected_points": 17.0822539351,
+   "naive_points": 20.0
   },
   {
    "game_id": "401910259",
@@ -16373,6 +16373,19 @@
    "game_id": "401910261",
    "date": "2027-01-05T01:00Z",
    "season": "2026-27",
+   "player_id": 3442,
+   "player_name": "DeAndre Jordan",
+   "team_id": 3,
+   "opponent_id": 6,
+   "is_home": true,
+   "position": "C",
+   "projected_points": 10.439197252,
+   "naive_points": 7.6
+  },
+  {
+   "game_id": "401910261",
+   "date": "2027-01-05T01:00Z",
+   "season": "2026-27",
    "player_id": 5061589,
    "player_name": "Yves Missi",
    "team_id": 3,
@@ -16381,19 +16394,6 @@
    "position": "C",
    "projected_points": 10.3186695375,
    "naive_points": 13.6
-  },
-  {
-   "game_id": "401910261",
-   "date": "2027-01-05T01:00Z",
-   "season": "2026-27",
-   "player_id": 3442,
-   "player_name": "DeAndre Jordan",
-   "team_id": 3,
-   "opponent_id": 6,
-   "is_home": true,
-   "position": "C",
-   "projected_points": 10.2721171898,
-   "naive_points": 7.0
   },
   {
    "game_id": "401910261",
@@ -16665,8 +16665,8 @@
    "opponent_id": 21,
    "is_home": false,
    "position": "G",
-   "projected_points": 31.2172628564,
-   "naive_points": 32.8
+   "projected_points": 31.2282641801,
+   "naive_points": 33.2
   },
   {
    "game_id": "401910262",
@@ -16682,19 +16682,6 @@
    "naive_points": 35.2
   },
   {
-   "game_id": "401910262",
-   "date": "2027-01-05T02:00Z",
-   "season": "2026-27",
-   "player_id": 4066354,
-   "player_name": "Payton Pritchard",
-   "team_id": 2,
-   "opponent_id": 21,
-   "is_home": false,
-   "position": "G",
-   "projected_points": 29.0214044325,
-   "naive_points": 31.2
-  },
-  {
    "game_id": "401910263",
    "date": "2027-01-05T02:00Z",
    "season": "2026-27",
@@ -16706,6 +16693,19 @@
    "position": "G",
    "projected_points": 28.4588919587,
    "naive_points": 27.4
+  },
+  {
+   "game_id": "401910262",
+   "date": "2027-01-05T02:00Z",
+   "season": "2026-27",
+   "player_id": 4066354,
+   "player_name": "Payton Pritchard",
+   "team_id": 2,
+   "opponent_id": 21,
+   "is_home": false,
+   "position": "G",
+   "projected_points": 28.0708620531,
+   "naive_points": 30.8
   },
   {
    "game_id": "401910263",
@@ -16808,8 +16808,8 @@
    "opponent_id": 21,
    "is_home": false,
    "position": "C",
-   "projected_points": 20.1288288735,
-   "naive_points": 23.2
+   "projected_points": 20.406553295,
+   "naive_points": 23.6
   },
   {
    "game_id": "401910262",
@@ -17107,8 +17107,8 @@
    "opponent_id": 2,
    "is_home": true,
    "position": "G",
-   "projected_points": 10.2151552524,
-   "naive_points": 9.4
+   "projected_points": 10.2045766661,
+   "naive_points": 9.2
   },
   {
    "game_id": "401910263",
@@ -20500,8 +20500,8 @@
    "opponent_id": 15,
    "is_home": true,
    "position": "F",
-   "projected_points": 27.9768322266,
-   "naive_points": 28.6
+   "projected_points": 27.7934717706,
+   "naive_points": 28.4
   },
   {
    "game_id": "401910270",
@@ -20533,6 +20533,19 @@
    "game_id": "401910270",
    "date": "2027-01-06T01:00Z",
    "season": "2026-27",
+   "player_id": 4395626,
+   "player_name": "Tre Jones",
+   "team_id": 4,
+   "opponent_id": 15,
+   "is_home": true,
+   "position": "G",
+   "projected_points": 26.3941158011,
+   "naive_points": 26.2
+  },
+  {
+   "game_id": "401910270",
+   "date": "2027-01-06T01:00Z",
+   "season": "2026-27",
    "player_id": 4278067,
    "player_name": "Nic Claxton",
    "team_id": 4,
@@ -20554,19 +20567,6 @@
    "position": "G",
    "projected_points": 25.8726575423,
    "naive_points": 28.6
-  },
-  {
-   "game_id": "401910270",
-   "date": "2027-01-06T01:00Z",
-   "season": "2026-27",
-   "player_id": 4395626,
-   "player_name": "Tre Jones",
-   "team_id": 4,
-   "opponent_id": 15,
-   "is_home": true,
-   "position": "G",
-   "projected_points": 25.511028688,
-   "naive_points": 25.8
   },
   {
    "game_id": "401910270",
@@ -20721,8 +20721,8 @@
    "opponent_id": 15,
    "is_home": true,
    "position": "G",
-   "projected_points": 18.6641661065,
-   "naive_points": 20.6
+   "projected_points": 18.1250862437,
+   "naive_points": 20.2
   },
   {
    "game_id": "401910270",
@@ -21748,8 +21748,8 @@
    "opponent_id": 7,
    "is_home": false,
    "position": "G",
-   "projected_points": 10.1345878931,
-   "naive_points": 9.4
+   "projected_points": 10.1240093068,
+   "naive_points": 9.2
   },
   {
    "game_id": "401910272",
@@ -22415,19 +22415,6 @@
    "naive_points": 11.6
   },
   {
-   "game_id": "401910275",
-   "date": "2027-01-07T00:30Z",
-   "season": "2026-27",
-   "player_id": 4870562,
-   "player_name": "Dominick Barlow",
-   "team_id": 20,
-   "opponent_id": 25,
-   "is_home": true,
-   "position": "F",
-   "projected_points": 19.2379530591,
-   "naive_points": 20.4
-  },
-  {
    "game_id": "401910274",
    "date": "2027-01-07T00:30Z",
    "season": "2026-27",
@@ -22452,6 +22439,19 @@
    "position": "F",
    "projected_points": 19.1662824847,
    "naive_points": 19.4
+  },
+  {
+   "game_id": "401910275",
+   "date": "2027-01-07T00:30Z",
+   "season": "2026-27",
+   "player_id": 4870562,
+   "player_name": "Dominick Barlow",
+   "team_id": 20,
+   "opponent_id": 25,
+   "is_home": true,
+   "position": "F",
+   "projected_points": 19.0012066023,
+   "naive_points": 20.2
   },
   {
    "game_id": "401910275",
@@ -22506,6 +22506,19 @@
    "naive_points": 18.6
   },
   {
+   "game_id": "401910275",
+   "date": "2027-01-07T00:30Z",
+   "season": "2026-27",
+   "player_id": 4351851,
+   "player_name": "Anfernee Simons",
+   "team_id": 20,
+   "opponent_id": 25,
+   "is_home": true,
+   "position": "G",
+   "projected_points": 16.4340938378,
+   "naive_points": 20.0
+  },
+  {
    "game_id": "401910274",
    "date": "2027-01-07T00:30Z",
    "season": "2026-27",
@@ -22517,19 +22530,6 @@
    "position": "G",
    "projected_points": 16.3620920966,
    "naive_points": 17.2
-  },
-  {
-   "game_id": "401910275",
-   "date": "2027-01-07T00:30Z",
-   "season": "2026-27",
-   "player_id": 4351851,
-   "player_name": "Anfernee Simons",
-   "team_id": 20,
-   "opponent_id": 25,
-   "is_home": true,
-   "position": "G",
-   "projected_points": 16.1962836913,
-   "naive_points": 19.4
   },
   {
    "game_id": "401910275",
@@ -23594,8 +23594,8 @@
    "opponent_id": 22,
    "is_home": true,
    "position": "C",
-   "projected_points": 10.1233415905,
-   "naive_points": 7.0
+   "projected_points": 10.2904216526,
+   "naive_points": 7.6
   },
   {
    "game_id": "401910277",
@@ -28729,8 +28729,8 @@
    "opponent_id": 13,
    "is_home": false,
    "position": "G",
-   "projected_points": 31.65350232,
-   "naive_points": 32.8
+   "projected_points": 31.6645036437,
+   "naive_points": 33.2
   },
   {
    "game_id": "401910290",
@@ -28757,19 +28757,6 @@
    "position": "G",
    "projected_points": 29.784497791,
    "naive_points": 30.2
-  },
-  {
-   "game_id": "401910289",
-   "date": "2027-01-08T03:00Z",
-   "season": "2026-27",
-   "player_id": 4066354,
-   "player_name": "Payton Pritchard",
-   "team_id": 2,
-   "opponent_id": 13,
-   "is_home": false,
-   "position": "G",
-   "projected_points": 29.3011372218,
-   "naive_points": 31.2
   },
   {
    "game_id": "401910289",
@@ -28811,6 +28798,19 @@
    "naive_points": 30.2
   },
   {
+   "game_id": "401910289",
+   "date": "2027-01-08T03:00Z",
+   "season": "2026-27",
+   "player_id": 4066354,
+   "player_name": "Payton Pritchard",
+   "team_id": 2,
+   "opponent_id": 13,
+   "is_home": false,
+   "position": "G",
+   "projected_points": 28.2691200321,
+   "naive_points": 30.8
+  },
+  {
    "game_id": "401910290",
    "date": "2027-01-08T03:00Z",
    "season": "2026-27",
@@ -28833,8 +28833,8 @@
    "opponent_id": 23,
    "is_home": false,
    "position": "F",
-   "projected_points": 27.6705911168,
-   "naive_points": 28.6
+   "projected_points": 27.6146098687,
+   "naive_points": 28.4
   },
   {
    "game_id": "401910288",
@@ -28848,6 +28848,19 @@
    "position": "G",
    "projected_points": 27.051585751,
    "naive_points": 26.0
+  },
+  {
+   "game_id": "401910290",
+   "date": "2027-01-08T03:00Z",
+   "season": "2026-27",
+   "player_id": 4395626,
+   "player_name": "Tre Jones",
+   "team_id": 4,
+   "opponent_id": 23,
+   "is_home": false,
+   "position": "G",
+   "projected_points": 26.8598250403,
+   "naive_points": 26.2
   },
   {
    "game_id": "401910290",
@@ -28874,19 +28887,6 @@
    "position": "G",
    "projected_points": 25.975807572,
    "naive_points": 28.6
-  },
-  {
-   "game_id": "401910290",
-   "date": "2027-01-08T03:00Z",
-   "season": "2026-27",
-   "player_id": 4395626,
-   "player_name": "Tre Jones",
-   "team_id": 4,
-   "opponent_id": 23,
-   "is_home": false,
-   "position": "G",
-   "projected_points": 25.9653831067,
-   "naive_points": 25.8
   },
   {
    "game_id": "401910289",
@@ -29041,8 +29041,8 @@
    "opponent_id": 13,
    "is_home": false,
    "position": "C",
-   "projected_points": 19.7294003625,
-   "naive_points": 23.2
+   "projected_points": 20.007124784,
+   "naive_points": 23.6
   },
   {
    "game_id": "401910289",
@@ -29069,19 +29069,6 @@
    "position": "F",
    "projected_points": 19.0171167067,
    "naive_points": 24.8
-  },
-  {
-   "game_id": "401910290",
-   "date": "2027-01-08T03:00Z",
-   "season": "2026-27",
-   "player_id": 2990984,
-   "player_name": "Buddy Hield",
-   "team_id": 4,
-   "opponent_id": 23,
-   "is_home": false,
-   "position": "G",
-   "projected_points": 18.9685426231,
-   "naive_points": 20.6
   },
   {
    "game_id": "401910288",
@@ -29121,6 +29108,19 @@
    "position": "F",
    "projected_points": 18.441824582,
    "naive_points": 21.0
+  },
+  {
+   "game_id": "401910290",
+   "date": "2027-01-08T03:00Z",
+   "season": "2026-27",
+   "player_id": 2990984,
+   "player_name": "Buddy Hield",
+   "team_id": 4,
+   "opponent_id": 23,
+   "is_home": false,
+   "position": "G",
+   "projected_points": 18.4294627603,
+   "naive_points": 20.2
   },
   {
    "game_id": "401910290",
@@ -30224,8 +30224,8 @@
    "opponent_id": 14,
    "is_home": true,
    "position": "F",
-   "projected_points": 19.7540122229,
-   "naive_points": 20.4
+   "projected_points": 19.5172657661,
+   "naive_points": 20.2
   },
   {
    "game_id": "401910292",
@@ -30250,8 +30250,8 @@
    "opponent_id": 14,
    "is_home": true,
    "position": "G",
-   "projected_points": 16.8900208114,
-   "naive_points": 19.4
+   "projected_points": 17.1278309579,
+   "naive_points": 20.0
   },
   {
    "game_id": "401910291",
@@ -31882,6 +31882,19 @@
    "game_id": "401910294",
    "date": "2027-01-09T01:00Z",
    "season": "2026-27",
+   "player_id": 3442,
+   "player_name": "DeAndre Jordan",
+   "team_id": 3,
+   "opponent_id": 19,
+   "is_home": true,
+   "position": "C",
+   "projected_points": 9.644135115,
+   "naive_points": 7.6
+  },
+  {
+   "game_id": "401910294",
+   "date": "2027-01-09T01:00Z",
+   "season": "2026-27",
    "player_id": 5061589,
    "player_name": "Yves Missi",
    "team_id": 3,
@@ -31890,19 +31903,6 @@
    "position": "C",
    "projected_points": 9.6270560116,
    "naive_points": 13.6
-  },
-  {
-   "game_id": "401910294",
-   "date": "2027-01-09T01:00Z",
-   "season": "2026-27",
-   "player_id": 3442,
-   "player_name": "DeAndre Jordan",
-   "team_id": 3,
-   "opponent_id": 19,
-   "is_home": true,
-   "position": "C",
-   "projected_points": 9.4770550528,
-   "naive_points": 7.0
   },
   {
    "game_id": "401910295",
@@ -32551,8 +32551,8 @@
    "opponent_id": 6,
    "is_home": false,
    "position": "G",
-   "projected_points": 9.5139785994,
-   "naive_points": 9.4
+   "projected_points": 9.5034000131,
+   "naive_points": 9.2
   },
   {
    "game_id": "401910296",
@@ -35112,8 +35112,8 @@
    "opponent_id": 9,
    "is_home": false,
    "position": "F",
-   "projected_points": 25.3909354221,
-   "naive_points": 28.6
+   "projected_points": 25.6846282936,
+   "naive_points": 28.4
   },
   {
    "game_id": "401910302",
@@ -35127,6 +35127,19 @@
    "position": "G",
    "projected_points": 25.2586805142,
    "naive_points": 28.6
+  },
+  {
+   "game_id": "401910302",
+   "date": "2027-01-10T01:30Z",
+   "season": "2026-27",
+   "player_id": 4395626,
+   "player_name": "Tre Jones",
+   "team_id": 4,
+   "opponent_id": 9,
+   "is_home": false,
+   "position": "G",
+   "projected_points": 24.2323344972,
+   "naive_points": 26.2
   },
   {
    "game_id": "401910302",
@@ -35153,19 +35166,6 @@
    "position": "C",
    "projected_points": 23.8238219879,
    "naive_points": 31.0
-  },
-  {
-   "game_id": "401910302",
-   "date": "2027-01-10T01:30Z",
-   "season": "2026-27",
-   "player_id": 4395626,
-   "player_name": "Tre Jones",
-   "team_id": 4,
-   "opponent_id": 9,
-   "is_home": false,
-   "position": "G",
-   "projected_points": 23.4054713741,
-   "naive_points": 25.8
   },
   {
    "game_id": "401910302",
@@ -35229,8 +35229,8 @@
    "opponent_id": 9,
    "is_home": false,
    "position": "G",
-   "projected_points": 17.6861361753,
-   "naive_points": 20.6
+   "projected_points": 17.0700952572,
+   "naive_points": 20.2
   },
   {
    "game_id": "401910302",
@@ -35970,8 +35970,8 @@
    "opponent_id": 12,
    "is_home": false,
    "position": "G",
-   "projected_points": 30.039980365,
-   "naive_points": 32.8
+   "projected_points": 30.0509816887,
+   "naive_points": 33.2
   },
   {
    "game_id": "401910304",
@@ -35996,8 +35996,8 @@
    "opponent_id": 12,
    "is_home": false,
    "position": "G",
-   "projected_points": 26.3447819919,
-   "naive_points": 31.2
+   "projected_points": 25.3046671194,
+   "naive_points": 30.8
   },
   {
    "game_id": "401910304",
@@ -36094,6 +36094,19 @@
    "game_id": "401910304",
    "date": "2027-01-10T03:30Z",
    "season": "2026-27",
+   "player_id": 4351852,
+   "player_name": "Mitchell Robinson",
+   "team_id": 2,
+   "opponent_id": 12,
+   "is_home": false,
+   "position": "C",
+   "projected_points": 19.0216830365,
+   "naive_points": 23.6
+  },
+  {
+   "game_id": "401910304",
+   "date": "2027-01-10T03:30Z",
+   "season": "2026-27",
    "player_id": 4593841,
    "player_name": "Baylor Scheierman",
    "team_id": 2,
@@ -36102,19 +36115,6 @@
    "position": "G",
    "projected_points": 18.978565531,
    "naive_points": 16.0
-  },
-  {
-   "game_id": "401910304",
-   "date": "2027-01-10T03:30Z",
-   "season": "2026-27",
-   "player_id": 4351852,
-   "player_name": "Mitchell Robinson",
-   "team_id": 2,
-   "opponent_id": 12,
-   "is_home": false,
-   "position": "C",
-   "projected_points": 18.7439586149,
-   "naive_points": 23.2
   },
   {
    "game_id": "401910304",
@@ -37703,19 +37703,6 @@
    "naive_points": 21.4
   },
   {
-   "game_id": "401910309",
-   "date": "2027-01-10T23:00Z",
-   "season": "2026-27",
-   "player_id": 4870562,
-   "player_name": "Dominick Barlow",
-   "team_id": 20,
-   "opponent_id": 28,
-   "is_home": false,
-   "position": "F",
-   "projected_points": 18.6303014206,
-   "naive_points": 20.4
-  },
-  {
    "game_id": "401910308",
    "date": "2027-01-10T23:00Z",
    "season": "2026-27",
@@ -37727,6 +37714,19 @@
    "position": "C",
    "projected_points": 18.4235559859,
    "naive_points": 25.8
+  },
+  {
+   "game_id": "401910309",
+   "date": "2027-01-10T23:00Z",
+   "season": "2026-27",
+   "player_id": 4870562,
+   "player_name": "Dominick Barlow",
+   "team_id": 20,
+   "opponent_id": 28,
+   "is_home": false,
+   "position": "F",
+   "projected_points": 18.3935549638,
+   "naive_points": 20.2
   },
   {
    "game_id": "401910309",
@@ -37807,6 +37807,19 @@
    "naive_points": 17.6
   },
   {
+   "game_id": "401910309",
+   "date": "2027-01-10T23:00Z",
+   "season": "2026-27",
+   "player_id": 4351851,
+   "player_name": "Anfernee Simons",
+   "team_id": 20,
+   "opponent_id": 28,
+   "is_home": false,
+   "position": "G",
+   "projected_points": 15.2693634126,
+   "naive_points": 20.0
+  },
+  {
    "game_id": "401910306",
    "date": "2027-01-10T23:00Z",
    "season": "2026-27",
@@ -37844,19 +37857,6 @@
    "position": "F",
    "projected_points": 15.0417123548,
    "naive_points": 22.6
-  },
-  {
-   "game_id": "401910309",
-   "date": "2027-01-10T23:00Z",
-   "season": "2026-27",
-   "player_id": 4351851,
-   "player_name": "Anfernee Simons",
-   "team_id": 20,
-   "opponent_id": 28,
-   "is_home": false,
-   "position": "G",
-   "projected_points": 14.7956788598,
-   "naive_points": 19.4
   },
   {
    "game_id": "401910308",
@@ -38200,6 +38200,19 @@
    "game_id": "401910307",
    "date": "2027-01-10T23:00Z",
    "season": "2026-27",
+   "player_id": 3442,
+   "player_name": "DeAndre Jordan",
+   "team_id": 3,
+   "opponent_id": 14,
+   "is_home": false,
+   "position": "C",
+   "projected_points": 9.2940568265,
+   "naive_points": 7.6
+  },
+  {
+   "game_id": "401910307",
+   "date": "2027-01-10T23:00Z",
+   "season": "2026-27",
    "player_id": 5107157,
    "player_name": "Ryan Conwell",
    "team_id": 14,
@@ -38208,19 +38221,6 @@
    "position": "G",
    "projected_points": 9.2361677733,
    "naive_points": 10.8
-  },
-  {
-   "game_id": "401910307",
-   "date": "2027-01-10T23:00Z",
-   "season": "2026-27",
-   "player_id": 3442,
-   "player_name": "DeAndre Jordan",
-   "team_id": 3,
-   "opponent_id": 14,
-   "is_home": false,
-   "position": "C",
-   "projected_points": 9.1269767643,
-   "naive_points": 7.0
   },
   {
    "game_id": "401910309",
@@ -39220,8 +39220,8 @@
    "opponent_id": 21,
    "is_home": false,
    "position": "F",
-   "projected_points": 25.5976609735,
-   "naive_points": 28.6
+   "projected_points": 25.8913538449,
+   "naive_points": 28.4
   },
   {
    "game_id": "401910311",
@@ -39253,6 +39253,19 @@
    "game_id": "401910311",
    "date": "2027-01-11T00:00Z",
    "season": "2026-27",
+   "player_id": 4395626,
+   "player_name": "Tre Jones",
+   "team_id": 4,
+   "opponent_id": 21,
+   "is_home": false,
+   "position": "G",
+   "projected_points": 24.2801897844,
+   "naive_points": 26.2
+  },
+  {
+   "game_id": "401910311",
+   "date": "2027-01-11T00:00Z",
+   "season": "2026-27",
    "player_id": 4278067,
    "player_name": "Nic Claxton",
    "team_id": 4,
@@ -39261,19 +39274,6 @@
    "position": "C",
    "projected_points": 23.9946408908,
    "naive_points": 31.0
-  },
-  {
-   "game_id": "401910311",
-   "date": "2027-01-11T00:00Z",
-   "season": "2026-27",
-   "player_id": 4395626,
-   "player_name": "Tre Jones",
-   "team_id": 4,
-   "opponent_id": 21,
-   "is_home": false,
-   "position": "G",
-   "projected_points": 23.4533266613,
-   "naive_points": 25.8
   },
   {
    "game_id": "401910311",
@@ -39344,19 +39344,6 @@
    "game_id": "401910311",
    "date": "2027-01-11T00:00Z",
    "season": "2026-27",
-   "player_id": 2990984,
-   "player_name": "Buddy Hield",
-   "team_id": 4,
-   "opponent_id": 21,
-   "is_home": false,
-   "position": "G",
-   "projected_points": 17.862620493,
-   "naive_points": 20.6
-  },
-  {
-   "game_id": "401910311",
-   "date": "2027-01-11T00:00Z",
-   "season": "2026-27",
    "player_id": 5203685,
    "player_name": "Khaman Maluach",
    "team_id": 21,
@@ -39365,6 +39352,19 @@
    "position": "C",
    "projected_points": 17.5115750442,
    "naive_points": 17.8
+  },
+  {
+   "game_id": "401910311",
+   "date": "2027-01-11T00:00Z",
+   "season": "2026-27",
+   "player_id": 2990984,
+   "player_name": "Buddy Hield",
+   "team_id": 4,
+   "opponent_id": 21,
+   "is_home": false,
+   "position": "G",
+   "projected_points": 17.2465795749,
+   "naive_points": 20.2
   },
   {
    "game_id": "401910311",
@@ -39454,8 +39454,8 @@
    "opponent_id": 4,
    "is_home": true,
    "position": "G",
-   "projected_points": 8.7292787247,
-   "naive_points": 9.4
+   "projected_points": 8.909969336,
+   "naive_points": 9.2
   },
   {
    "game_id": "401910311",
@@ -41547,8 +41547,8 @@
    "opponent_id": 10,
    "is_home": true,
    "position": "G",
-   "projected_points": 30.295270917,
-   "naive_points": 32.8
+   "projected_points": 30.3609021479,
+   "naive_points": 33.2
   },
   {
    "game_id": "401910315",
@@ -41580,19 +41580,6 @@
    "game_id": "401910315",
    "date": "2027-01-12T00:30Z",
    "season": "2026-27",
-   "player_id": 4066354,
-   "player_name": "Payton Pritchard",
-   "team_id": 2,
-   "opponent_id": 10,
-   "is_home": true,
-   "position": "G",
-   "projected_points": 25.4989108818,
-   "naive_points": 31.2
-  },
-  {
-   "game_id": "401910315",
-   "date": "2027-01-12T00:30Z",
-   "season": "2026-27",
    "player_id": 4684740,
    "player_name": "Amen Thompson",
    "team_id": 10,
@@ -41601,6 +41588,19 @@
    "position": "G",
    "projected_points": 25.0713366255,
    "naive_points": 29.0
+  },
+  {
+   "game_id": "401910315",
+   "date": "2027-01-12T00:30Z",
+   "season": "2026-27",
+   "player_id": 4066354,
+   "player_name": "Payton Pritchard",
+   "team_id": 2,
+   "opponent_id": 10,
+   "is_home": true,
+   "position": "G",
+   "projected_points": 25.0700691959,
+   "naive_points": 30.8
   },
   {
    "game_id": "401910315",
@@ -41645,6 +41645,19 @@
    "game_id": "401910315",
    "date": "2027-01-12T00:30Z",
    "season": "2026-27",
+   "player_id": 4351852,
+   "player_name": "Mitchell Robinson",
+   "team_id": 2,
+   "opponent_id": 10,
+   "is_home": true,
+   "position": "C",
+   "projected_points": 19.0411053226,
+   "naive_points": 23.6
+  },
+  {
+   "game_id": "401910315",
+   "date": "2027-01-12T00:30Z",
+   "season": "2026-27",
    "player_id": 2990992,
    "player_name": "Marcus Smart",
    "team_id": 10,
@@ -41653,19 +41666,6 @@
    "position": "G",
    "projected_points": 18.9365229225,
    "naive_points": 19.0
-  },
-  {
-   "game_id": "401910315",
-   "date": "2027-01-12T00:30Z",
-   "season": "2026-27",
-   "player_id": 4351852,
-   "player_name": "Mitchell Robinson",
-   "team_id": 2,
-   "opponent_id": 10,
-   "is_home": true,
-   "position": "C",
-   "projected_points": 18.7724532931,
-   "naive_points": 23.2
   },
   {
    "game_id": "401910315",
@@ -44281,19 +44281,6 @@
    "naive_points": 20.6
   },
   {
-   "game_id": "401910321",
-   "date": "2027-01-13T01:00Z",
-   "season": "2026-27",
-   "player_id": 4870562,
-   "player_name": "Dominick Barlow",
-   "team_id": 20,
-   "opponent_id": 27,
-   "is_home": true,
-   "position": "F",
-   "projected_points": 15.5410894214,
-   "naive_points": 20.4
-  },
-  {
    "game_id": "401910323",
    "date": "2027-01-13T01:00Z",
    "season": "2026-27",
@@ -44305,6 +44292,19 @@
    "position": "F",
    "projected_points": 15.246198547,
    "naive_points": 20.0
+  },
+  {
+   "game_id": "401910321",
+   "date": "2027-01-13T01:00Z",
+   "season": "2026-27",
+   "player_id": 4870562,
+   "player_name": "Dominick Barlow",
+   "team_id": 20,
+   "opponent_id": 27,
+   "is_home": true,
+   "position": "F",
+   "projected_points": 15.2115323797,
+   "naive_points": 20.2
   },
   {
    "game_id": "401910321",
@@ -44368,8 +44368,8 @@
    "opponent_id": 27,
    "is_home": true,
    "position": "G",
-   "projected_points": 12.8988154004,
-   "naive_points": 19.4
+   "projected_points": 13.3295928155,
+   "naive_points": 20.0
   },
   {
    "game_id": "401910322",
@@ -45259,6 +45259,19 @@
    "game_id": "401910324",
    "date": "2027-01-13T02:00Z",
    "season": "2026-27",
+   "player_id": 4711294,
+   "player_name": "Matas Buzelis",
+   "team_id": 4,
+   "opponent_id": 26,
+   "is_home": false,
+   "position": "F",
+   "projected_points": 24.8578050413,
+   "naive_points": 28.4
+  },
+  {
+   "game_id": "401910324",
+   "date": "2027-01-13T02:00Z",
+   "season": "2026-27",
    "player_id": 2595516,
    "player_name": "Norman Powell",
    "team_id": 4,
@@ -45272,14 +45285,14 @@
    "game_id": "401910324",
    "date": "2027-01-13T02:00Z",
    "season": "2026-27",
-   "player_id": 4711294,
-   "player_name": "Matas Buzelis",
+   "player_id": 4395626,
+   "player_name": "Tre Jones",
    "team_id": 4,
    "opponent_id": 26,
    "is_home": false,
-   "position": "F",
-   "projected_points": 24.3879083135,
-   "naive_points": 28.6
+   "position": "G",
+   "projected_points": 23.7054234447,
+   "naive_points": 26.2
   },
   {
    "game_id": "401910324",
@@ -45293,19 +45306,6 @@
    "position": "G",
    "projected_points": 23.3024378836,
    "naive_points": 29.0
-  },
-  {
-   "game_id": "401910324",
-   "date": "2027-01-13T02:00Z",
-   "season": "2026-27",
-   "player_id": 4395626,
-   "player_name": "Tre Jones",
-   "team_id": 4,
-   "opponent_id": 26,
-   "is_home": false,
-   "position": "G",
-   "projected_points": 22.7645704189,
-   "naive_points": 25.8
   },
   {
    "game_id": "401910324",
@@ -45389,19 +45389,6 @@
    "game_id": "401910324",
    "date": "2027-01-13T02:00Z",
    "season": "2026-27",
-   "player_id": 2990984,
-   "player_name": "Buddy Hield",
-   "team_id": 4,
-   "opponent_id": 26,
-   "is_home": false,
-   "position": "G",
-   "projected_points": 17.0159952347,
-   "naive_points": 20.6
-  },
-  {
-   "game_id": "401910324",
-   "date": "2027-01-13T02:00Z",
-   "season": "2026-27",
    "player_id": 5105839,
    "player_name": "Brice Sensabaugh",
    "team_id": 26,
@@ -45410,6 +45397,19 @@
    "position": "F",
    "projected_points": 16.2169661246,
    "naive_points": 13.6
+  },
+  {
+   "game_id": "401910324",
+   "date": "2027-01-13T02:00Z",
+   "season": "2026-27",
+   "player_id": 2990984,
+   "player_name": "Buddy Hield",
+   "team_id": 4,
+   "opponent_id": 26,
+   "is_home": false,
+   "position": "G",
+   "projected_points": 16.133245995,
+   "naive_points": 20.2
   },
   {
    "game_id": "401910324",
@@ -46708,8 +46708,8 @@
    "opponent_id": 18,
    "is_home": true,
    "position": "G",
-   "projected_points": 29.1127749442,
-   "naive_points": 32.8
+   "projected_points": 29.1784061752,
+   "naive_points": 33.2
   },
   {
    "game_id": "401910328",
@@ -46851,8 +46851,8 @@
    "opponent_id": 18,
    "is_home": true,
    "position": "G",
-   "projected_points": 24.5920722229,
-   "naive_points": 31.2
+   "projected_points": 24.2676330166,
+   "naive_points": 30.8
   },
   {
    "game_id": "401910329",
@@ -46998,6 +46998,19 @@
    "naive_points": 23.6
   },
   {
+   "game_id": "401910328",
+   "date": "2027-01-14T00:00Z",
+   "season": "2026-27",
+   "player_id": 4351852,
+   "player_name": "Mitchell Robinson",
+   "team_id": 2,
+   "opponent_id": 18,
+   "is_home": true,
+   "position": "C",
+   "projected_points": 18.1885395098,
+   "naive_points": 23.6
+  },
+  {
    "game_id": "401910327",
    "date": "2027-01-14T00:00Z",
    "season": "2026-27",
@@ -47009,19 +47022,6 @@
    "position": "G",
    "projected_points": 18.0956438828,
    "naive_points": 23.4
-  },
-  {
-   "game_id": "401910328",
-   "date": "2027-01-14T00:00Z",
-   "season": "2026-27",
-   "player_id": 4351852,
-   "player_name": "Mitchell Robinson",
-   "team_id": 2,
-   "opponent_id": 18,
-   "is_home": true,
-   "position": "C",
-   "projected_points": 17.9198874803,
-   "naive_points": 23.2
   },
   {
    "game_id": "401910328",
@@ -48190,8 +48190,8 @@
    "opponent_id": 28,
    "is_home": false,
    "position": "G",
-   "projected_points": 7.8607101633,
-   "naive_points": 9.4
+   "projected_points": 8.0414007746,
+   "naive_points": 9.2
   },
   {
    "game_id": "401910330",
@@ -50043,6 +50043,19 @@
    "game_id": "401910334",
    "date": "2027-01-14T19:00Z",
    "season": "2026-27",
+   "player_id": 3442,
+   "player_name": "DeAndre Jordan",
+   "team_id": 3,
+   "opponent_id": 24,
+   "is_home": false,
+   "position": "C",
+   "projected_points": 6.7785946572,
+   "naive_points": 7.6
+  },
+  {
+   "game_id": "401910334",
+   "date": "2027-01-14T19:00Z",
+   "season": "2026-27",
    "player_id": 4683634,
    "player_name": "Bennedict Mathurin",
    "team_id": 3,
@@ -50051,19 +50064,6 @@
    "position": "G",
    "projected_points": 6.6987483874,
    "naive_points": 7.8
-  },
-  {
-   "game_id": "401910334",
-   "date": "2027-01-14T19:00Z",
-   "season": "2026-27",
-   "player_id": 3442,
-   "player_name": "DeAndre Jordan",
-   "team_id": 3,
-   "opponent_id": 24,
-   "is_home": false,
-   "position": "C",
-   "projected_points": 6.611514595,
-   "naive_points": 7.0
   },
   {
    "game_id": "401910334",
@@ -50586,19 +50586,6 @@
    "naive_points": 17.2
   },
   {
-   "game_id": "401910336",
-   "date": "2027-01-15T00:00Z",
-   "season": "2026-27",
-   "player_id": 4870562,
-   "player_name": "Dominick Barlow",
-   "team_id": 20,
-   "opponent_id": 17,
-   "is_home": true,
-   "position": "F",
-   "projected_points": 14.08706233,
-   "naive_points": 20.4
-  },
-  {
    "game_id": "401910335",
    "date": "2027-01-15T00:00Z",
    "season": "2026-27",
@@ -50610,6 +50597,19 @@
    "position": "F",
    "projected_points": 14.0598297728,
    "naive_points": 22.6
+  },
+  {
+   "game_id": "401910336",
+   "date": "2027-01-15T00:00Z",
+   "season": "2026-27",
+   "player_id": 4870562,
+   "player_name": "Dominick Barlow",
+   "team_id": 20,
+   "opponent_id": 17,
+   "is_home": true,
+   "position": "F",
+   "projected_points": 13.7575052882,
+   "naive_points": 20.2
   },
   {
    "game_id": "401910336",
@@ -50660,8 +50660,8 @@
    "opponent_id": 17,
    "is_home": true,
    "position": "G",
-   "projected_points": 11.0493664771,
-   "naive_points": 19.4
+   "projected_points": 11.4801438922,
+   "naive_points": 20.0
   },
   {
    "game_id": "401910336",
@@ -51681,6 +51681,19 @@
    "game_id": "401910338",
    "date": "2027-01-15T01:00Z",
    "season": "2026-27",
+   "player_id": 4711294,
+   "player_name": "Matas Buzelis",
+   "team_id": 4,
+   "opponent_id": 16,
+   "is_home": true,
+   "position": "F",
+   "projected_points": 22.7680397834,
+   "naive_points": 28.4
+  },
+  {
+   "game_id": "401910338",
+   "date": "2027-01-15T01:00Z",
+   "season": "2026-27",
    "player_id": 2595516,
    "player_name": "Norman Powell",
    "team_id": 4,
@@ -51694,14 +51707,14 @@
    "game_id": "401910338",
    "date": "2027-01-15T01:00Z",
    "season": "2026-27",
-   "player_id": 4711294,
-   "player_name": "Matas Buzelis",
+   "player_id": 4395626,
+   "player_name": "Tre Jones",
    "team_id": 4,
    "opponent_id": 16,
    "is_home": true,
-   "position": "F",
-   "projected_points": 22.3291443497,
-   "naive_points": 28.6
+   "position": "G",
+   "projected_points": 21.6549594175,
+   "naive_points": 26.2
   },
   {
    "game_id": "401910338",
@@ -51715,19 +51728,6 @@
    "position": "C",
    "projected_points": 21.0105812075,
    "naive_points": 31.0
-  },
-  {
-   "game_id": "401910338",
-   "date": "2027-01-15T01:00Z",
-   "season": "2026-27",
-   "player_id": 4395626,
-   "player_name": "Tre Jones",
-   "team_id": 4,
-   "opponent_id": 16,
-   "is_home": true,
-   "position": "G",
-   "projected_points": 20.7360422751,
-   "naive_points": 25.8
   },
   {
    "game_id": "401910338",
@@ -51785,19 +51785,6 @@
    "game_id": "401910338",
    "date": "2027-01-15T01:00Z",
    "season": "2026-27",
-   "player_id": 2990984,
-   "player_name": "Buddy Hield",
-   "team_id": 4,
-   "opponent_id": 16,
-   "is_home": true,
-   "position": "G",
-   "projected_points": 16.2559707906,
-   "naive_points": 20.6
-  },
-  {
-   "game_id": "401910338",
-   "date": "2027-01-15T01:00Z",
-   "season": "2026-27",
    "player_id": 4592492,
    "player_name": "Bones Hyland",
    "team_id": 16,
@@ -51806,6 +51793,19 @@
    "position": "G",
    "projected_points": 15.7262162658,
    "naive_points": 10.2
+  },
+  {
+   "game_id": "401910338",
+   "date": "2027-01-15T01:00Z",
+   "season": "2026-27",
+   "player_id": 2990984,
+   "player_name": "Buddy Hield",
+   "team_id": 4,
+   "opponent_id": 16,
+   "is_home": true,
+   "position": "G",
+   "projected_points": 15.3732215509,
+   "naive_points": 20.2
   },
   {
    "game_id": "401910338",
@@ -54473,6 +54473,19 @@
    "naive_points": 4.0
   },
   {
+   "game_id": "401910344",
+   "date": "2027-01-16T00:00Z",
+   "season": "2026-27",
+   "player_id": 3913174,
+   "player_name": "Luke Kennard",
+   "team_id": 21,
+   "opponent_id": 11,
+   "is_home": false,
+   "position": "G",
+   "projected_points": 7.1264362966,
+   "naive_points": 9.2
+  },
+  {
    "game_id": "401910343",
    "date": "2027-01-16T00:00Z",
    "season": "2026-27",
@@ -54484,19 +54497,6 @@
    "position": "F",
    "projected_points": 7.0717087142,
    "naive_points": 4.6
-  },
-  {
-   "game_id": "401910344",
-   "date": "2027-01-16T00:00Z",
-   "season": "2026-27",
-   "player_id": 3913174,
-   "player_name": "Luke Kennard",
-   "team_id": 21,
-   "opponent_id": 11,
-   "is_home": false,
-   "position": "G",
-   "projected_points": 6.9457456853,
-   "naive_points": 9.4
   },
   {
    "game_id": "401910344",
@@ -57758,8 +57758,8 @@
    "opponent_id": 16,
    "is_home": true,
    "position": "F",
-   "projected_points": 14.0253049989,
-   "naive_points": 20.4
+   "projected_points": 13.6957479572,
+   "naive_points": 20.2
   },
   {
    "game_id": "401910351",
@@ -57797,8 +57797,8 @@
    "opponent_id": 16,
    "is_home": true,
    "position": "G",
-   "projected_points": 10.9714682018,
-   "naive_points": 19.4
+   "projected_points": 11.4022456169,
+   "naive_points": 20.0
   },
   {
    "game_id": "401910351",
@@ -58044,8 +58044,8 @@
    "opponent_id": 17,
    "is_home": true,
    "position": "G",
-   "projected_points": 27.5993602343,
-   "naive_points": 32.8
+   "projected_points": 27.6649914652,
+   "naive_points": 33.2
   },
   {
    "game_id": "401910352",
@@ -58096,8 +58096,8 @@
    "opponent_id": 17,
    "is_home": true,
    "position": "G",
-   "projected_points": 22.4279846754,
-   "naive_points": 31.2
+   "projected_points": 22.1035454692,
+   "naive_points": 30.8
   },
   {
    "game_id": "401910352",
@@ -58161,8 +58161,8 @@
    "opponent_id": 17,
    "is_home": true,
    "position": "C",
-   "projected_points": 16.8259807118,
-   "naive_points": 23.2
+   "projected_points": 17.0946327413,
+   "naive_points": 23.6
   },
   {
    "game_id": "401910352",
@@ -60618,8 +60618,8 @@
    "opponent_id": 24,
    "is_home": true,
    "position": "C",
-   "projected_points": 6.3579951518,
-   "naive_points": 7.0
+   "projected_points": 6.5250752139,
+   "naive_points": 7.6
   },
   {
    "game_id": "401910357",
@@ -61496,6 +61496,32 @@
    "game_id": "401910359",
    "date": "2027-01-17T20:30Z",
    "season": "2026-27",
+   "player_id": 4711294,
+   "player_name": "Matas Buzelis",
+   "team_id": 4,
+   "opponent_id": 28,
+   "is_home": true,
+   "position": "F",
+   "projected_points": 21.6326308267,
+   "naive_points": 28.4
+  },
+  {
+   "game_id": "401910359",
+   "date": "2027-01-17T20:30Z",
+   "season": "2026-27",
+   "player_id": 4395626,
+   "player_name": "Tre Jones",
+   "team_id": 4,
+   "opponent_id": 28,
+   "is_home": true,
+   "position": "G",
+   "projected_points": 21.4612207861,
+   "naive_points": 26.2
+  },
+  {
+   "game_id": "401910359",
+   "date": "2027-01-17T20:30Z",
+   "season": "2026-27",
    "player_id": 3134908,
    "player_name": "Jakob Poeltl",
    "team_id": 28,
@@ -61504,19 +61530,6 @@
    "position": "C",
    "projected_points": 21.2812563721,
    "naive_points": 28.4
-  },
-  {
-   "game_id": "401910359",
-   "date": "2027-01-17T20:30Z",
-   "season": "2026-27",
-   "player_id": 4711294,
-   "player_name": "Matas Buzelis",
-   "team_id": 4,
-   "opponent_id": 28,
-   "is_home": true,
-   "position": "F",
-   "projected_points": 21.193735393,
-   "naive_points": 28.6
   },
   {
    "game_id": "401910359",
@@ -61543,19 +61556,6 @@
    "position": "G",
    "projected_points": 20.7086297441,
    "naive_points": 34.4
-  },
-  {
-   "game_id": "401910359",
-   "date": "2027-01-17T20:30Z",
-   "season": "2026-27",
-   "player_id": 4395626,
-   "player_name": "Tre Jones",
-   "team_id": 4,
-   "opponent_id": 28,
-   "is_home": true,
-   "position": "G",
-   "projected_points": 20.5910971657,
-   "naive_points": 25.8
   },
   {
    "game_id": "401910360",
@@ -61639,19 +61639,6 @@
    "game_id": "401910359",
    "date": "2027-01-17T20:30Z",
    "season": "2026-27",
-   "player_id": 2990984,
-   "player_name": "Buddy Hield",
-   "team_id": 4,
-   "opponent_id": 28,
-   "is_home": true,
-   "position": "G",
-   "projected_points": 16.2269992908,
-   "naive_points": 20.6
-  },
-  {
-   "game_id": "401910359",
-   "date": "2027-01-17T20:30Z",
-   "season": "2026-27",
    "player_id": 4432241,
    "player_name": "Jamal Shead",
    "team_id": 28,
@@ -61660,6 +61647,19 @@
    "position": "G",
    "projected_points": 15.7007671874,
    "naive_points": 23.2
+  },
+  {
+   "game_id": "401910359",
+   "date": "2027-01-17T20:30Z",
+   "season": "2026-27",
+   "player_id": 2990984,
+   "player_name": "Buddy Hield",
+   "team_id": 4,
+   "opponent_id": 28,
+   "is_home": true,
+   "position": "G",
+   "projected_points": 15.344250051,
+   "naive_points": 20.2
   },
   {
    "game_id": "401910360",
@@ -64655,19 +64655,6 @@
    "game_id": "401909474",
    "date": "2027-01-18T19:30Z",
    "season": "2026-27",
-   "player_id": 4870562,
-   "player_name": "Dominick Barlow",
-   "team_id": 20,
-   "opponent_id": 1,
-   "is_home": false,
-   "position": "F",
-   "projected_points": 13.6565671799,
-   "naive_points": 20.4
-  },
-  {
-   "game_id": "401909474",
-   "date": "2027-01-18T19:30Z",
-   "season": "2026-27",
    "player_id": 3146557,
    "player_name": "Jock Landale",
    "team_id": 1,
@@ -64676,6 +64663,19 @@
    "position": "C",
    "projected_points": 13.6242966144,
    "naive_points": 18.0
+  },
+  {
+   "game_id": "401909474",
+   "date": "2027-01-18T19:30Z",
+   "season": "2026-27",
+   "player_id": 4870562,
+   "player_name": "Dominick Barlow",
+   "team_id": 20,
+   "opponent_id": 1,
+   "is_home": false,
+   "position": "F",
+   "projected_points": 13.3270101381,
+   "naive_points": 20.2
   },
   {
    "game_id": "401909474",
@@ -64700,8 +64700,8 @@
    "opponent_id": 1,
    "is_home": false,
    "position": "G",
-   "projected_points": 10.6558650125,
-   "naive_points": 19.4
+   "projected_points": 11.0832576486,
+   "naive_points": 20.0
   },
   {
    "game_id": "401909474",
@@ -64973,8 +64973,8 @@
    "opponent_id": 27,
    "is_home": false,
    "position": "G",
-   "projected_points": 26.0608065928,
-   "naive_points": 32.8
+   "projected_points": 26.2031760309,
+   "naive_points": 33.2
   },
   {
    "game_id": "401910365",
@@ -65038,8 +65038,8 @@
    "opponent_id": 27,
    "is_home": false,
    "position": "G",
-   "projected_points": 20.4541572256,
-   "naive_points": 31.2
+   "projected_points": 19.9905335125,
+   "naive_points": 30.8
   },
   {
    "game_id": "401910365",
@@ -65064,8 +65064,8 @@
    "opponent_id": 27,
    "is_home": false,
    "position": "C",
-   "projected_points": 15.9040754875,
-   "naive_points": 23.2
+   "projected_points": 16.1817999091,
+   "naive_points": 23.6
   },
   {
    "game_id": "401910365",
@@ -67079,8 +67079,8 @@
    "opponent_id": 12,
    "is_home": false,
    "position": "G",
-   "projected_points": 7.214746544,
-   "naive_points": 9.4
+   "projected_points": 7.3954371553,
+   "naive_points": 9.2
   },
   {
    "game_id": "401910367",
@@ -67580,6 +67580,19 @@
    "game_id": "401910370",
    "date": "2027-01-20T00:00Z",
    "season": "2026-27",
+   "player_id": 4711294,
+   "player_name": "Matas Buzelis",
+   "team_id": 4,
+   "opponent_id": 28,
+   "is_home": false,
+   "position": "F",
+   "projected_points": 21.340489238,
+   "naive_points": 28.4
+  },
+  {
+   "game_id": "401910370",
+   "date": "2027-01-20T00:00Z",
+   "season": "2026-27",
    "player_id": 6450,
    "player_name": "Kawhi Leonard",
    "team_id": 28,
@@ -67593,14 +67606,14 @@
    "game_id": "401910370",
    "date": "2027-01-20T00:00Z",
    "season": "2026-27",
-   "player_id": 4711294,
-   "player_name": "Matas Buzelis",
+   "player_id": 4395626,
+   "player_name": "Tre Jones",
    "team_id": 4,
    "opponent_id": 28,
    "is_home": false,
-   "position": "F",
-   "projected_points": 20.9015938043,
-   "naive_points": 28.6
+   "position": "G",
+   "projected_points": 21.1266392349,
+   "naive_points": 26.2
   },
   {
    "game_id": "401910369",
@@ -67614,19 +67627,6 @@
    "position": "G",
    "projected_points": 20.3294041701,
    "naive_points": 24.6
-  },
-  {
-   "game_id": "401910370",
-   "date": "2027-01-20T00:00Z",
-   "season": "2026-27",
-   "player_id": 4395626,
-   "player_name": "Tre Jones",
-   "team_id": 4,
-   "opponent_id": 28,
-   "is_home": false,
-   "position": "G",
-   "projected_points": 20.2747858321,
-   "naive_points": 25.8
   },
   {
    "game_id": "401910369",
@@ -67794,8 +67794,8 @@
    "opponent_id": 28,
    "is_home": false,
    "position": "G",
-   "projected_points": 16.0432530679,
-   "naive_points": 20.6
+   "projected_points": 15.1605038282,
+   "naive_points": 20.2
   },
   {
    "game_id": "401910369",
@@ -67846,8 +67846,8 @@
    "opponent_id": 11,
    "is_home": true,
    "position": "F",
-   "projected_points": 13.7258129121,
-   "naive_points": 20.4
+   "projected_points": 13.3962558703,
+   "naive_points": 20.2
   },
   {
    "game_id": "401910368",
@@ -67937,8 +67937,8 @@
    "opponent_id": 11,
    "is_home": true,
    "position": "G",
-   "projected_points": 10.5284036593,
-   "naive_points": 19.4
+   "projected_points": 10.9591810744,
+   "naive_points": 20.0
   },
   {
    "game_id": "401910369",
@@ -70645,6 +70645,19 @@
    "naive_points": 28.6
   },
   {
+   "game_id": "401910376",
+   "date": "2027-01-21T00:00Z",
+   "season": "2026-27",
+   "player_id": 4711294,
+   "player_name": "Matas Buzelis",
+   "team_id": 4,
+   "opponent_id": 17,
+   "is_home": false,
+   "position": "F",
+   "projected_points": 21.4244629685,
+   "naive_points": 28.4
+  },
+  {
    "game_id": "401910375",
    "date": "2027-01-21T00:00Z",
    "season": "2026-27",
@@ -70656,6 +70669,19 @@
    "position": "F",
    "projected_points": 21.3364238337,
    "naive_points": 31.4
+  },
+  {
+   "game_id": "401910376",
+   "date": "2027-01-21T00:00Z",
+   "season": "2026-27",
+   "player_id": 4395626,
+   "player_name": "Tre Jones",
+   "team_id": 4,
+   "opponent_id": 17,
+   "is_home": false,
+   "position": "G",
+   "projected_points": 21.0547882705,
+   "naive_points": 26.2
   },
   {
    "game_id": "401910375",
@@ -70671,19 +70697,6 @@
    "naive_points": 34.4
   },
   {
-   "game_id": "401910376",
-   "date": "2027-01-21T00:00Z",
-   "season": "2026-27",
-   "player_id": 4711294,
-   "player_name": "Matas Buzelis",
-   "team_id": 4,
-   "opponent_id": 17,
-   "is_home": false,
-   "position": "F",
-   "projected_points": 20.9855675348,
-   "naive_points": 28.6
-  },
-  {
    "game_id": "401910375",
    "date": "2027-01-21T00:00Z",
    "season": "2026-27",
@@ -70695,19 +70708,6 @@
    "position": "G",
    "projected_points": 20.7771270963,
    "naive_points": 28.8
-  },
-  {
-   "game_id": "401910376",
-   "date": "2027-01-21T00:00Z",
-   "season": "2026-27",
-   "player_id": 4395626,
-   "player_name": "Tre Jones",
-   "team_id": 4,
-   "opponent_id": 17,
-   "is_home": false,
-   "position": "G",
-   "projected_points": 20.2029348677,
-   "naive_points": 25.8
   },
   {
    "game_id": "401910376",
@@ -70765,19 +70765,6 @@
    "game_id": "401910376",
    "date": "2027-01-21T00:00Z",
    "season": "2026-27",
-   "player_id": 2990984,
-   "player_name": "Buddy Hield",
-   "team_id": 4,
-   "opponent_id": 17,
-   "is_home": false,
-   "position": "G",
-   "projected_points": 15.8321139812,
-   "naive_points": 20.6
-  },
-  {
-   "game_id": "401910376",
-   "date": "2027-01-21T00:00Z",
-   "season": "2026-27",
    "player_id": 5175643,
    "player_name": "Egor Demin",
    "team_id": 17,
@@ -70799,6 +70786,19 @@
    "position": "G",
    "projected_points": 14.954555475,
    "naive_points": 24.0
+  },
+  {
+   "game_id": "401910376",
+   "date": "2027-01-21T00:00Z",
+   "season": "2026-27",
+   "player_id": 2990984,
+   "player_name": "Buddy Hield",
+   "team_id": 4,
+   "opponent_id": 17,
+   "is_home": false,
+   "position": "G",
+   "projected_points": 14.9493647415,
+   "naive_points": 20.2
   },
   {
    "game_id": "401910375",
@@ -71486,8 +71486,8 @@
    "opponent_id": 11,
    "is_home": true,
    "position": "G",
-   "projected_points": 26.6050603071,
-   "naive_points": 32.8
+   "projected_points": 26.670691538,
+   "naive_points": 33.2
   },
   {
    "game_id": "401910377",
@@ -71607,19 +71607,6 @@
    "naive_points": 28.4
   },
   {
-   "game_id": "401910377",
-   "date": "2027-01-21T00:30Z",
-   "season": "2026-27",
-   "player_id": 4066354,
-   "player_name": "Payton Pritchard",
-   "team_id": 2,
-   "opponent_id": 11,
-   "is_home": true,
-   "position": "G",
-   "projected_points": 20.5751600923,
-   "naive_points": 31.2
-  },
-  {
    "game_id": "401910378",
    "date": "2027-01-21T00:30Z",
    "season": "2026-27",
@@ -71631,6 +71618,19 @@
    "position": "F",
    "projected_points": 20.3156110248,
    "naive_points": 26.6666666667
+  },
+  {
+   "game_id": "401910377",
+   "date": "2027-01-21T00:30Z",
+   "season": "2026-27",
+   "player_id": 4066354,
+   "player_name": "Payton Pritchard",
+   "team_id": 2,
+   "opponent_id": 11,
+   "is_home": true,
+   "position": "G",
+   "projected_points": 20.2507208861,
+   "naive_points": 30.8
   },
   {
    "game_id": "401910378",
@@ -71707,8 +71707,8 @@
    "opponent_id": 11,
    "is_home": true,
    "position": "C",
-   "projected_points": 16.013939273,
-   "naive_points": 23.2
+   "projected_points": 16.2825913026,
+   "naive_points": 23.6
   },
   {
    "game_id": "401910378",
@@ -72923,6 +72923,19 @@
    "game_id": "401910380",
    "date": "2027-01-21T01:00Z",
    "season": "2026-27",
+   "player_id": 3442,
+   "player_name": "DeAndre Jordan",
+   "team_id": 3,
+   "opponent_id": 25,
+   "is_home": true,
+   "position": "C",
+   "projected_points": 6.5566894122,
+   "naive_points": 7.6
+  },
+  {
+   "game_id": "401910380",
+   "date": "2027-01-21T01:00Z",
+   "season": "2026-27",
    "player_id": 4683634,
    "player_name": "Bennedict Mathurin",
    "team_id": 3,
@@ -72943,19 +72956,6 @@
    "is_home": false,
    "position": "F",
    "projected_points": 6.4062182933,
-   "naive_points": 7.0
-  },
-  {
-   "game_id": "401910380",
-   "date": "2027-01-21T01:00Z",
-   "season": "2026-27",
-   "player_id": 3442,
-   "player_name": "DeAndre Jordan",
-   "team_id": 3,
-   "opponent_id": 25,
-   "is_home": true,
-   "position": "C",
-   "projected_points": 6.38960935,
    "naive_points": 7.0
   },
   {
@@ -73852,8 +73852,8 @@
    "opponent_id": 29,
    "is_home": true,
    "position": "G",
-   "projected_points": 6.6983073957,
-   "naive_points": 9.4
+   "projected_points": 6.878998007,
+   "naive_points": 9.2
   },
   {
    "game_id": "401910382",
@@ -75026,7 +75026,7 @@
    "naive_points": 1.0
   }
  ],
- "_generated_utc": "2026-12-31T14:57:38Z",
+ "_generated_utc": "2026-12-31T19:57:36Z",
  "source": "local",
- "generated_utc": "2026-12-31T14:57:38Z"
+ "generated_utc": "2026-12-31T19:57:36Z"
 }
