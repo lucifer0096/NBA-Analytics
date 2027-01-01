@@ -838,19 +838,6 @@
    "game_id": "401910237",
    "date": "2027-01-02T00:30Z",
    "season": "2026-27",
-   "player_id": 5254165,
-   "player_name": "Keaton Wagler",
-   "team_id": 12,
-   "opponent_id": 28,
-   "is_home": false,
-   "position": "G",
-   "projected_points": 21.8637696399,
-   "naive_points": 24.0
-  },
-  {
-   "game_id": "401910237",
-   "date": "2027-01-02T00:30Z",
-   "season": "2026-27",
    "player_id": 3448,
    "player_name": "Brook Lopez",
    "team_id": 12,
@@ -859,6 +846,19 @@
    "position": "C",
    "projected_points": 21.6893380265,
    "naive_points": 28.0
+  },
+  {
+   "game_id": "401910237",
+   "date": "2027-01-02T00:30Z",
+   "season": "2026-27",
+   "player_id": 5254165,
+   "player_name": "Keaton Wagler",
+   "team_id": 12,
+   "opponent_id": 28,
+   "is_home": false,
+   "position": "G",
+   "projected_points": 21.6282148403,
+   "naive_points": 23.6
   },
   {
    "game_id": "401910237",
@@ -988,7 +988,7 @@
    "is_home": false,
    "position": "G",
    "projected_points": 16.865732359,
-   "naive_points": 14.4
+   "naive_points": 14.8
   },
   {
    "game_id": "401910236",
@@ -9285,19 +9285,6 @@
    "naive_points": 28.0
   },
   {
-   "game_id": "401910255",
-   "date": "2027-01-04T00:00Z",
-   "season": "2026-27",
-   "player_id": 5254165,
-   "player_name": "Keaton Wagler",
-   "team_id": 12,
-   "opponent_id": 27,
-   "is_home": false,
-   "position": "G",
-   "projected_points": 22.0581908554,
-   "naive_points": 24.0
-  },
-  {
    "game_id": "401910256",
    "date": "2027-01-04T00:00Z",
    "season": "2026-27",
@@ -9309,6 +9296,19 @@
    "position": "G",
    "projected_points": 21.9072192786,
    "naive_points": 22.6
+  },
+  {
+   "game_id": "401910255",
+   "date": "2027-01-04T00:00Z",
+   "season": "2026-27",
+   "player_id": 5254165,
+   "player_name": "Keaton Wagler",
+   "team_id": 12,
+   "opponent_id": 27,
+   "is_home": false,
+   "position": "G",
+   "projected_points": 21.8226360558,
+   "naive_points": 23.6
   },
   {
    "game_id": "401910257",
@@ -9555,7 +9555,7 @@
    "is_home": false,
    "position": "G",
    "projected_points": 16.8442466176,
-   "naive_points": 14.4
+   "naive_points": 14.8
   },
   {
    "game_id": "401910255",
@@ -14394,19 +14394,6 @@
    "naive_points": 20.4
   },
   {
-   "game_id": "401910267",
-   "date": "2027-01-06T00:00Z",
-   "season": "2026-27",
-   "player_id": 5254165,
-   "player_name": "Keaton Wagler",
-   "team_id": 12,
-   "opponent_id": 19,
-   "is_home": false,
-   "position": "G",
-   "projected_points": 20.920979453,
-   "naive_points": 24.0
-  },
-  {
    "game_id": "401910268",
    "date": "2027-01-06T00:00Z",
    "season": "2026-27",
@@ -14418,6 +14405,19 @@
    "position": "F",
    "projected_points": 20.8352141311,
    "naive_points": 19.0
+  },
+  {
+   "game_id": "401910267",
+   "date": "2027-01-06T00:00Z",
+   "season": "2026-27",
+   "player_id": 5254165,
+   "player_name": "Keaton Wagler",
+   "team_id": 12,
+   "opponent_id": 19,
+   "is_home": false,
+   "position": "G",
+   "projected_points": 20.6854246534,
+   "naive_points": 23.6
   },
   {
    "game_id": "401910266",
@@ -14638,7 +14638,7 @@
    "is_home": false,
    "position": "G",
    "projected_points": 15.9161912243,
-   "naive_points": 14.4
+   "naive_points": 14.8
   },
   {
    "game_id": "401910266",
@@ -23341,19 +23341,6 @@
    "game_id": "401910286",
    "date": "2027-01-08T01:00Z",
    "season": "2026-27",
-   "player_id": 5254165,
-   "player_name": "Keaton Wagler",
-   "team_id": 12,
-   "opponent_id": 15,
-   "is_home": false,
-   "position": "G",
-   "projected_points": 21.7588289477,
-   "naive_points": 24.0
-  },
-  {
-   "game_id": "401910286",
-   "date": "2027-01-08T01:00Z",
-   "season": "2026-27",
    "player_id": 3448,
    "player_name": "Brook Lopez",
    "team_id": 12,
@@ -23375,6 +23362,19 @@
    "position": "F",
    "projected_points": 21.6499427173,
    "naive_points": 26.4
+  },
+  {
+   "game_id": "401910286",
+   "date": "2027-01-08T01:00Z",
+   "season": "2026-27",
+   "player_id": 5254165,
+   "player_name": "Keaton Wagler",
+   "team_id": 12,
+   "opponent_id": 15,
+   "is_home": false,
+   "position": "G",
+   "projected_points": 21.5232741481,
+   "naive_points": 23.6
   },
   {
    "game_id": "401910286",
@@ -23543,7 +23543,7 @@
    "is_home": false,
    "position": "G",
    "projected_points": 15.830429922,
-   "naive_points": 14.4
+   "naive_points": 14.8
   },
   {
    "game_id": "401910285",
@@ -31947,19 +31947,6 @@
    "game_id": "401910304",
    "date": "2027-01-10T03:30Z",
    "season": "2026-27",
-   "player_id": 5254165,
-   "player_name": "Keaton Wagler",
-   "team_id": 12,
-   "opponent_id": 2,
-   "is_home": true,
-   "position": "G",
-   "projected_points": 21.168232563,
-   "naive_points": 24.0
-  },
-  {
-   "game_id": "401910304",
-   "date": "2027-01-10T03:30Z",
-   "season": "2026-27",
    "player_id": 3448,
    "player_name": "Brook Lopez",
    "team_id": 12,
@@ -31968,6 +31955,19 @@
    "position": "C",
    "projected_points": 21.0492776811,
    "naive_points": 28.0
+  },
+  {
+   "game_id": "401910304",
+   "date": "2027-01-10T03:30Z",
+   "season": "2026-27",
+   "player_id": 5254165,
+   "player_name": "Keaton Wagler",
+   "team_id": 12,
+   "opponent_id": 2,
+   "is_home": true,
+   "position": "G",
+   "projected_points": 20.9326777634,
+   "naive_points": 23.6
   },
   {
    "game_id": "401910304",
@@ -32032,7 +32032,7 @@
    "is_home": true,
    "position": "G",
    "projected_points": 14.7797662962,
-   "naive_points": 14.4
+   "naive_points": 14.8
   },
   {
    "game_id": "401910304",
@@ -38382,19 +38382,6 @@
    "game_id": "401910318",
    "date": "2027-01-12T03:30Z",
    "season": "2026-27",
-   "player_id": 5254165,
-   "player_name": "Keaton Wagler",
-   "team_id": 12,
-   "opponent_id": 13,
-   "is_home": true,
-   "position": "G",
-   "projected_points": 21.4955860471,
-   "naive_points": 24.0
-  },
-  {
-   "game_id": "401910318",
-   "date": "2027-01-12T03:30Z",
-   "season": "2026-27",
    "player_id": 3448,
    "player_name": "Brook Lopez",
    "team_id": 12,
@@ -38403,6 +38390,19 @@
    "position": "C",
    "projected_points": 21.4102545603,
    "naive_points": 28.0
+  },
+  {
+   "game_id": "401910318",
+   "date": "2027-01-12T03:30Z",
+   "season": "2026-27",
+   "player_id": 5254165,
+   "player_name": "Keaton Wagler",
+   "team_id": 12,
+   "opponent_id": 13,
+   "is_home": true,
+   "position": "G",
+   "projected_points": 21.2600312476,
+   "naive_points": 23.6
   },
   {
    "game_id": "401910318",
@@ -38480,7 +38480,7 @@
    "is_home": true,
    "position": "G",
    "projected_points": 12.3598856409,
-   "naive_points": 14.4
+   "naive_points": 14.8
   },
   {
    "game_id": "401910318",
@@ -49078,19 +49078,6 @@
    "naive_points": 28.8
   },
   {
-   "game_id": "401910342",
-   "date": "2027-01-15T03:00Z",
-   "season": "2026-27",
-   "player_id": 5254165,
-   "player_name": "Keaton Wagler",
-   "team_id": 12,
-   "opponent_id": 23,
-   "is_home": false,
-   "position": "G",
-   "projected_points": 20.0974445694,
-   "naive_points": 24.0
-  },
-  {
    "game_id": "401910341",
    "date": "2027-01-15T03:00Z",
    "season": "2026-27",
@@ -49102,6 +49089,19 @@
    "position": "C",
    "projected_points": 19.9732254515,
    "naive_points": 25.0
+  },
+  {
+   "game_id": "401910342",
+   "date": "2027-01-15T03:00Z",
+   "season": "2026-27",
+   "player_id": 5254165,
+   "player_name": "Keaton Wagler",
+   "team_id": 12,
+   "opponent_id": 23,
+   "is_home": false,
+   "position": "G",
+   "projected_points": 19.8618897698,
+   "naive_points": 23.6
   },
   {
    "game_id": "401910342",
@@ -49335,7 +49335,7 @@
    "is_home": false,
    "position": "G",
    "projected_points": 10.5983303819,
-   "naive_points": 14.4
+   "naive_points": 14.8
   },
   {
    "game_id": "401910342",
@@ -53150,19 +53150,6 @@
    "game_id": "401910350",
    "date": "2027-01-16T03:30Z",
    "season": "2026-27",
-   "player_id": 5254165,
-   "player_name": "Keaton Wagler",
-   "team_id": 12,
-   "opponent_id": 19,
-   "is_home": true,
-   "position": "G",
-   "projected_points": 19.0025864288,
-   "naive_points": 24.0
-  },
-  {
-   "game_id": "401910350",
-   "date": "2027-01-16T03:30Z",
-   "season": "2026-27",
    "player_id": 4348700,
    "player_name": "Goga Bitadze",
    "team_id": 19,
@@ -53171,6 +53158,19 @@
    "position": "C",
    "projected_points": 18.8152735321,
    "naive_points": 25.8
+  },
+  {
+   "game_id": "401910350",
+   "date": "2027-01-16T03:30Z",
+   "season": "2026-27",
+   "player_id": 5254165,
+   "player_name": "Keaton Wagler",
+   "team_id": 12,
+   "opponent_id": 19,
+   "is_home": true,
+   "position": "G",
+   "projected_points": 18.7670316292,
+   "naive_points": 23.6
   },
   {
    "game_id": "401910350",
@@ -53261,7 +53261,7 @@
    "is_home": true,
    "position": "G",
    "projected_points": 9.6875658099,
-   "naive_points": 14.4
+   "naive_points": 14.8
   },
   {
    "game_id": "401910350",
@@ -62757,19 +62757,6 @@
    "game_id": "401910367",
    "date": "2027-01-19T03:30Z",
    "season": "2026-27",
-   "player_id": 5254165,
-   "player_name": "Keaton Wagler",
-   "team_id": 12,
-   "opponent_id": 21,
-   "is_home": true,
-   "position": "G",
-   "projected_points": 18.8579690087,
-   "naive_points": 24.0
-  },
-  {
-   "game_id": "401910367",
-   "date": "2027-01-19T03:30Z",
-   "season": "2026-27",
    "player_id": 3155526,
    "player_name": "Dillon Brooks",
    "team_id": 21,
@@ -62778,6 +62765,19 @@
    "position": "F",
    "projected_points": 18.7722553544,
    "naive_points": 29.4
+  },
+  {
+   "game_id": "401910367",
+   "date": "2027-01-19T03:30Z",
+   "season": "2026-27",
+   "player_id": 5254165,
+   "player_name": "Keaton Wagler",
+   "team_id": 12,
+   "opponent_id": 21,
+   "is_home": true,
+   "position": "G",
+   "projected_points": 18.7678330791,
+   "naive_points": 23.6
   },
   {
    "game_id": "401910367",
@@ -62946,7 +62946,7 @@
    "is_home": true,
    "position": "G",
    "projected_points": 9.3396629256,
-   "naive_points": 14.4
+   "naive_points": 14.8
   },
   {
    "game_id": "401910367",
@@ -69289,8 +69289,8 @@
    "opponent_id": 26,
    "is_home": false,
    "position": "G",
-   "projected_points": 19.068069642,
-   "naive_points": 24.0
+   "projected_points": 18.9779337124,
+   "naive_points": 23.6
   },
   {
    "game_id": "401910382",
@@ -69615,7 +69615,7 @@
    "is_home": false,
    "position": "G",
    "projected_points": 9.2502898087,
-   "naive_points": 14.4
+   "naive_points": 14.8
   },
   {
    "game_id": "401910382",
@@ -72764,7 +72764,7 @@
    "naive_points": 1.6
   }
  ],
- "_generated_utc": "2027-01-01T14:01:42Z",
+ "_generated_utc": "2027-01-01T15:25:17Z",
  "source": "local",
- "generated_utc": "2027-01-01T14:01:42Z"
+ "generated_utc": "2027-01-01T15:25:17Z"
 }

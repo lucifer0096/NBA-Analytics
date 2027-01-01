@@ -211,7 +211,7 @@
    "pending": 12220
   }
  },
- "_generated_utc": "2027-01-01T14:01:42Z",
+ "_generated_utc": "2027-01-01T15:25:18Z",
  "source": "local",
  "horizon_calibration": {
   "buckets": [
@@ -300,5 +300,5 @@
    "reason": "Only current dashboard_injuries.json exists; no timestamped pre-game injury/starter status is available."
   }
  ],
- "generated_utc": "2027-01-01T14:01:42Z"
+ "generated_utc": "2027-01-01T15:25:18Z"
 }
