@@ -1,4 +1,5 @@
 {
+  "league": "nba",
   "validation_season": "2024-25",
   "final_holdout_season": "2025-26",
   "n_train_rows": 433805,
