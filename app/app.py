@@ -51,8 +51,8 @@ WNBA tab runs no projections). Left-nav pages carry the rest:
 - pages/2_All-Time_Stats.py    -- career boards across the collected window
 - pages/3_GOAT_Rankings.py     -- the all-history GOAT ladder (both leagues)
 - pages/4_Player_Profile.py    -- careers, official accolades, progression chart
-- pages/5_Projection_Accuracy.py -- track record, calibration, backtest (both leagues)
-- pages/6_Kelly_Calculator.py  -- optional fractional Kelly sizing (opt-in, responsible-use note)
+- pages/5_Track_Record_and_Methods.py -- track record, calibration, backtest (both leagues);
+  the optional Kelly calculator lives in its Methods expander (opt-in), not the nav
 
 Presentation: shared.inject_css() owns the theme CSS (accent-gradient title,
 hero strip, metric cards, accent tabs) -- all CSS-only, built on Streamlit's
@@ -85,15 +85,7 @@ st.caption(
 # Muse #17 hero proof strip: the model's real track record (same-day MAE,
 # settled ledger n, WNBA coverage) plus the data-freshness badge.
 shared.render_proof_strip()
-# WNBA prominence: the WNBA (2010 -> present) is the differentiator; the
-# league tabs keep their pinned order, but this callout names it and the
-# ?league=wnba deep link renders the WNBA tab first.
-st.markdown(
-    '<div class="na-wnba-callout">🌐 WNBA (2010 → present) is the '
-    "differentiator: the WNBA league tab shares this dashboard; append "
-    "?league=wnba to render it first.</div>",
-    unsafe_allow_html=True,
-)
+# (WNBA banner callout removed per Muse #20: the league tabs carry that story.)
 
 # ---------------------------------------------------------------------------
 # Sidebar: one season selector per league + both inventories + freshness
@@ -244,7 +236,7 @@ def _render_league(league: str, season: str, tab_labels: list) -> None:
     st.session_state[f"nba_home_loaded_{league}"] = True
 
     # -------------------------------------------------------------------------
-    # KPI strip: three glass cards scoped to the SELECTED season
+    # KPI strip: decision numbers only (#20)
     # -------------------------------------------------------------------------
 
     if not games.empty:
@@ -260,55 +252,87 @@ def _render_league(league: str, season: str, tab_labels: list) -> None:
     else:
         finals = upcoming = stale = games  # empty frames (no columns to touch)
 
-    # Games collected: the box-score inventory per season (0 for a season that
-    # hasn't started -- an honest number, not a fallback to another year's).
-    if season in games_counts:
-        kpi_games = f"{int(games_counts[season] or 0):,}"
-        games_help = ("Box-score files collected for this season -- the sidebar "
-                      "inventory lists every year.")
-    elif not finals.empty:
-        kpi_games = f"{len(finals):,}"
-        games_help = "Final games in the committed schedule (inventory absent)."
-    else:
-        kpi_games = "—"
-        games_help = "No games collected for this season yet."
-
-    # Next tip-off exists only for seasons with unplayed games left. The
-    # value carries the local TIME as well as the day: a tip-off without a
-    # clock is half an answer to "when does it start".
+    # KPI strip (#20 revamp): only decision-relevant numbers survive --
+    # next tip-off and how many of today's games are still to come. The
+    # games-collected inventory and season scoring leader tiles (vanity
+    # KPIs) are cut from home; the sidebar expander still carries the
+    # inventory for anyone who wants it.
     kpi_next = (shared.local_stamp(upcoming.iloc[0]["date"], tz)
                 if not upcoming.empty else "—")
     next_help = ("First unplayed game of this season's schedule, on your "
                  "local clock."
                  if not upcoming.empty else
                  "No unplayed games left in this season.")
+    _today_str = shared.local_today(tz)
+    _today_count = 0
+    if not upcoming.empty:
+        _today_count = int((shared.local_dates(upcoming["date"], tz) == _today_str).sum())
 
-    top_scorer = "—"
-    scorer_delta = None
-    pts_leaders = (awards_payload.get("leaders") or {}).get("pts") or []
-    if pts_leaders:
-        best = pts_leaders[0]
-        # Name on the tile, the PPG rate as a muted second line: a long
-        # "Name · 32.4 PPG" wraps the big metric font into a wall of text.
-        top_scorer = str(best.get("player_name") or "—")
-        scorer_delta = f"{best.get('per_game', 0)} PPG"
-        scoring_help = (
-            f"Per-game rate, qualified at ≥{awards_payload.get('min_games', '?')} GP "
-            f"({awards_payload.get('season', '—')}): computed from collected box "
-            f"scores, a homegrown metric rather than official {display} stats."
-        )
-    elif not int(games_counts.get(season) or 0):
-        scoring_help = (f"{season} has no collected games yet: the scoring "
-                        f"leader appears once the season starts.")
-    else:
-        scoring_help = "Run refresh_dashboard_fallbacks.py where box scores exist."
+    col1, col2 = st.columns(2)
+    col1.metric("Next tip-off", kpi_next, help=next_help)
+    col2.metric("Today's games to come", _today_count,
+                help="Unplayed games on your local calendar day -- tonight's slate. "
+                     "Projections and the lineup optimizer live on the Track Record / "
+                     "home projection views, not the awards museum.")
 
-    col1, col2, col3 = st.columns(3)
-    col1.metric("Games collected", kpi_games, help=games_help)
-    col2.metric("Next tip-off", kpi_next, help=next_help)
-    # delta_color="off": the PPG rate is context, not a movement to judge.
-    col3.metric("Season scoring leader", top_scorer, delta=scorer_delta,
-                delta_color="off", help=scoring_help)
+    # Today's projections (#20 revamp): snapshot time + slate selector +
+    # optimal lineup (optimizer.best_lineup) + projection table on HOME,
+    # so "who do I pick tonight and how sure" is answerable without
+    # hunting through museum tabs. Typical error (settled MAE by horizon)
+    # is labelled as an error scale, never dressed as an interval.
+    _proj_payload = shared._read_fallback("dashboard_projections.json", league) or {}
+    _proj_rows = _proj_payload.get("projections") or []
+    if _proj_rows:
+        with st.expander(f"🏀 Today's projections — snapshot {_proj_payload.get('_generated_utc', '?')}", expanded=True):
+            _pdf = pd.DataFrame(_proj_rows)
+            _pdf["_date_only"] = pd.to_datetime(_pdf["date"], errors="coerce").dt.date
+            _dates = sorted(d for d in _pdf["_date_only"].dropna().unique())
+            _default_idx = 0
+            _today_d = pd.Timestamp.now(tz="UTC").date()
+            for _i, _d in enumerate(_dates):
+                if _d >= _today_d:
+                    _default_idx = _i
+                    break
+            _slate = st.selectbox(
+                "Slate (game date, UTC)", _dates, index=_default_idx,
+                key=f"proj_slate_{league}",
+            ) if _dates else None
+            if _slate is not None:
+                _slate_df = _pdf[_pdf["_date_only"] == _slate].copy()
+                _slate_df["delta_vs_naive"] = (
+                    pd.to_numeric(_slate_df["projected_points"], errors="coerce")
+                    - pd.to_numeric(_slate_df.get("naive_points"), errors="coerce")
+                )
+                # Optimal lineup from the model optimizer (2G/2F/1C/2UTIL).
+                try:
+                    import os as _os
+                    import sys as _sys
+                    _model_dir = _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "..", "src", "model")
+                    if _model_dir not in _sys.path:
+                        _sys.path.insert(0, _model_dir)
+                    import optimizer as _optimizer
+                    _pool = (_slate_df.dropna(subset=["projected_points"])
+                             .drop_duplicates(subset=["player_id"], keep="first"))
+                    _lineup = _optimizer.best_lineup(_pool)
+                    st.markdown("**Optimal lineup (model optimizer)**")
+                    st.dataframe(_lineup[["slot", "player_name", "position",
+                                          "projected_points", "naive_points",
+                                          "delta_vs_naive"]],
+                                 hide_index=True, width="stretch")
+                except Exception as _exc:  # honest empty state, never fake a lineup
+                    st.caption(f"Optimal lineup unavailable for this slate ({_exc}).")
+                st.markdown("**Projection table (this slate)**")
+                st.caption("Typical error = live settled MAE by horizon bucket (see "
+                           "Track Record & Methods); it is an error scale, not an "
+                           "80% interval -- residual quantiles/coverage are not "
+                           "computed yet, so no interval is shown.")
+                _show = (_slate_df.sort_values("projected_points", ascending=False)
+                         .head(25))
+                st.dataframe(
+                    _show[["player_name", "position", "is_home",
+                           "projected_points", "naive_points",
+                           "delta_vs_naive"]],
+                    hide_index=True, width="stretch")
 
     # Section sub-tabs: the caller owns the ?tab= reordering so both league
     # tabs show the requested section first (labels are identical).

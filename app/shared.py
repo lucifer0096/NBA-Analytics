@@ -3128,33 +3128,96 @@ def _data_is_stale(stamp, now=None) -> bool:
     return seconds > 14 * 24 * 3600
 
 
+def _latest_season_with_rows(seasons: dict) -> tuple | None:
+    """Newest season key whose block carries settled rows, else None."""
+    for season in sorted((seasons or {}).keys(), reverse=True):
+        block = (seasons or {}).get(season) or {}
+        overall = block.get("overall") or {}
+        if int(overall.get("n") or 0) > 0:
+            return season, block
+    return None
+
+
 def load_proof_items():
-    """Hero proof numbers for the proof strip, read from the committed
-    data (never hard-coded): same-day MAE from the horizon calibration,
-    the settled ledger n, and the WNBA player-index coverage."""
+    """Hero proof numbers (Muse #20): honest, per league, labelled.
+
+    Live chips come from the settled projection ledger accuracy payloads:
+    model MAE vs naive MAE on the SAME rows (the payload's ``naive`` block
+    is computed only over rows that have a naive baseline), plus the
+    overall live bias (actual - projected over all settled rows -- the
+    shipped projections underpredict when this is positive; disclosed,
+    not silently corrected). Backtest chips come from
+    dashboard_backtest.json out-of-sample evaluation and are labelled
+    backtest. The old strip quoted the in-sample horizon-calibration
+    ``mae_after`` (a shift fitted on the same rows it scored), which is
+    not the shipped projections' accuracy -- never quote it again.
+    A league with no settled rows says so instead of borrowing the
+    other league's numbers.
+    """
     items = []
-    acc = _read_fallback("dashboard_projection_accuracy.json", "nba") or {}
-    buckets = ((acc.get("horizon_calibration") or {}).get("buckets")) or []
-    same_day = next((b for b in buckets if b.get("bucket") == "Same day"), None)
-    if same_day and same_day.get("mae_after") is not None:
-        items.append(
-            f"Same-day MAE {float(same_day['mae_after']):.1f} "
-            f"(n={int(same_day.get('n') or 0):,})"
-        )
-    settled = sum(int(b.get("n") or 0) for b in buckets)
-    if settled:
-        items.append(f"Settled ledger n={settled:,}")
-    wnba_players = _read_fallback("dashboard_players.json", "wnba") or {}
-    pool = (wnba_players.get("meta") or {}).get("pool")
-    if pool:
-        items.append(f"WNBA coverage: {int(pool)} players indexed")
+
+    # --- Live settled (per league) ---
+    for league in ("nba", "wnba"):
+        label = leagues.display(league)
+        acc = _read_fallback("dashboard_projection_accuracy.json", league) or {}
+        found = _latest_season_with_rows(acc.get("seasons") or {})
+        if not found:
+            items.append(f"Live {label} settled: none yet (n=0)")
+            continue
+        season, block = found
+        naive = block.get("naive") or {}
+        overall = block.get("overall") or {}
+        if naive.get("model_mae") is not None and naive.get("mae") is not None:
+            bias_txt = ""
+            overall_bias = overall.get("bias")
+            if overall_bias is not None:
+                bias_txt = (
+                    f"; bias {float(overall_bias):+.2f} overall "
+                    f"(n={int(overall.get('n') or 0):,})"
+                )
+            items.append(
+                f"Live {label} settled ({season}): "
+                f"{float(naive['model_mae']):.2f} vs naive "
+                f"{float(naive['mae']):.2f} same-row (n={int(naive.get('n') or 0):,})"
+                f"{bias_txt}"
+            )
+        elif overall.get("mae") is not None:
+            items.append(
+                f"Live {label} settled ({season}): MAE "
+                f"{float(overall['mae']):.2f} (n={int(overall.get('n') or 0):,}; "
+                f"no naive baseline on these rows)"
+            )
+
+    # --- Backtest (out-of-sample, labelled, per league) ---
+    backtest = _read_fallback("dashboard_backtest.json", "nba") or {}
+    for league in ("nba", "wnba"):
+        label = leagues.display(league)
+        league_block = ((backtest.get("leagues") or {}).get(league) or {})
+        seasons = ((league_block.get("evaluation") or {}).get("seasons")) or {}
+        rendered = False
+        for season in sorted(seasons.keys(), reverse=True):
+            block = seasons.get(season) or {}
+            model = block.get("model") or {}
+            naive = block.get("naive") or {}
+            if model.get("mae") is not None and naive.get("mae") is not None:
+                items.append(
+                    f"Backtest {label} ({season}): {float(model['mae']):.2f} "
+                    f"vs naive {float(naive['mae']):.2f} "
+                    f"(n={int(block.get('n') or model.get('n') or 0):,})"
+                )
+                rendered = True
+                break
+        if not rendered:
+            items.append(f"Backtest {label}: no committed evaluation yet")
     return items
 
 
 def render_proof_strip():
-    """Hero proof strip (Muse #17): the model's real track record from
-    the committed projection-accuracy payload, plus the data-freshness
-    badge. Nothing is hard-coded."""
+    """Hero proof strip (Muse #17/#20): live settled MAE vs naive on the
+    same rows per league (with overall bias disclosed) plus labelled
+    out-of-sample backtest MAE, from committed payloads, plus the
+    data-freshness badge. Nothing is hard-coded; no in-sample
+    horizon-calibration numbers."""
     items = load_proof_items()
     chips_html = "".join(
         f'<span class="na-proof-chip">{item}</span>' for item in items

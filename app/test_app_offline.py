@@ -80,12 +80,13 @@ def test_home_page_renders_offline(offline_espn):
                           "🩹 Injuries", "🏆 Awards Ladder", "🏟️ Court View",
                           "WNBA", "📅 Schedule & Scores", "📊 Standings",
                           "🩹 Injuries", "🏆 Awards Ladder", "🏟️ Court View"]
-    # KPI strip is season-scoped: inventory, tip-off, scoring leader -- one
-    # strip per league tab (the Model (validation) KPI was removed from
-    # this page). NBA's three come first, then WNBA's.
+    # KPI strip (#20 revamp): only decision-relevant numbers remain --
+    # next tip-off and today's unplayed count, one strip per league tab.
+    # The games-collected inventory and scoring-leader vanity tiles were
+    # cut from home (inventory lives in the sidebar expander).
     metric_labels = [str(m.label) for m in at.metric]
-    assert metric_labels == ["Games collected", "Next tip-off",
-                             "Season scoring leader"] * 2
+    assert metric_labels == ["Next tip-off",
+                             "Today's games to come"] * 2
     # Neither "no auth" message survived (sidebar caption and hero extra).
     text = f"{_markdown_text(at)} " + " ".join(
         str(c.value) for c in at.caption)

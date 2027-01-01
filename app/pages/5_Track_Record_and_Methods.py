@@ -1,4 +1,4 @@
-"""Projection Accuracy — NBA + WNBA track record.
+"""Track Record & Methods — NBA + WNBA track record (Muse #20).
 
 Shows backtest (out-of-sample, leak-free) and live settled ledger accuracy.
 Backtest numbers are labelled as backtest and are never mixed with live
@@ -7,6 +7,7 @@ pre-game snapshot rows.
 
 import json
 import os
+import sys
 
 import pandas as pd
 import streamlit as st
@@ -14,9 +15,9 @@ import streamlit as st
 import shared
 import leagues
 
-st.set_page_config(page_title="Projection Accuracy — NBA/WNBA Analytics", page_icon="🎯", layout="wide")
+st.set_page_config(page_title="Track Record & Methods — NBA/WNBA Analytics", page_icon="🎯", layout="wide")
 shared.inject_css()
-st.title("🎯 Projection Accuracy")
+st.title("🎯 Track Record & Methods")
 st.caption(
     "Track record for player-game projections. Backtest = out-of-sample seasons scored "
     "from leak-free pre-game features (never training rows). Live = pre-game projection "
@@ -103,7 +104,13 @@ for tab, league in zip(tabs, ["nba", "wnba"]):
                     "Closing-line value (CLV) is unavailable: no legitimate closing-line source is integrated."
                 )
                 st.dataframe(pd.DataFrame(brier_rows), use_container_width=True, hide_index=True)
-                cal = pd.DataFrame(brier.get("calibration_curve") or [])
+                # Reliability bins live under each season's brier block.
+                cal = pd.DataFrame()
+                for _season in sorted(seasons.keys(), reverse=True):
+                    _bins = ((seasons.get(_season) or {}).get("brier") or {}).get("bins") or []
+                    if _bins:
+                        cal = pd.DataFrame(_bins)
+                        break
                 if not cal.empty:
                     st.markdown("##### Reliability curve (P(plays))")
                     st.dataframe(cal, use_container_width=True, hide_index=True)
@@ -147,6 +154,25 @@ for tab, league in zip(tabs, ["nba", "wnba"]):
                 if orows:
                     st.dataframe(pd.DataFrame(orows), use_container_width=True, hide_index=True)
                 st.info(opt.get("caveat", ""))
+
+        # Live bias disclosure (#20): overall settled bias (actual - projected)
+        # is disclosed here and in the proof strip; shipped projections are
+        # NOT silently corrected (no model-logic change in this issue).
+        _acc_now = shared._read_fallback("dashboard_projection_accuracy.json", league) or {}
+        _live_block = None
+        for _season in sorted((_acc_now.get("seasons") or {}).keys(), reverse=True):
+            _cand = ((_acc_now.get("seasons") or {}).get(_season) or {}).get("overall") or {}
+            if int(_cand.get("n") or 0) > 0:
+                _live_block = (_season, _cand)
+                break
+        if _live_block:
+            _s, _o = _live_block
+            st.caption(
+                f"Live bias disclosure ({_s}): projections underpredict by "
+                f"{float(_o.get('bias') or 0):+.2f} pts on average "
+                f"(actual - projected, settled n={int(_o.get('n') or 0):,}). "
+                "Disclosed, not corrected in shipped projections."
+            )
 
         st.markdown("### Live settled ledger (pre-game snapshots)")
         buckets, meta, note = shared.load_projection_accuracy(shared.current_season_label(league) if hasattr(shared, 'current_season_label') else ("2026-27" if league=="nba" else "2026"), league)
@@ -249,6 +275,48 @@ for tab, league in zip(tabs, ["nba", "wnba"]):
             if rows:
                 st.dataframe(pd.DataFrame(rows), use_container_width=True, hide_index=True)
         st.caption("CLV (closing-line value): unavailable — no legitimate closing-line source is integrated; no odds sites are scraped.")
+
+    # --- Methods expander (#20): Kelly leaves the main nav; it lives here,
+    # --- opt-in only. Typical-error labelling note lives here too.
+    with st.expander("Methods notes & optional Kelly calculator (opt-in)", expanded=False):
+        st.markdown(
+            "**Typical error** throughout this dashboard means the live settled "
+            "MAE by horizon bucket -- an error scale, never an 80% interval. "
+            "Empirical residual quantiles by band x horizon (with measured "
+            "coverage) are not computed yet, so no interval is shown anywhere."
+        )
+        st.markdown(
+            "**Live bias:** see the disclosure under the negligible-turnover "
+            "live ledger above (actual - projected overall). The horizon "
+            "shifts in the calibration table are fitted in-sample diagnostics; "
+            "the proof strip quotes only same-row live MAE vs naive."
+        )
+        if st.checkbox("Show Kelly calculator (optional)", value=False, key=f"kelly_opt_in_{league}"):
+            sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "..", "src", "model"))
+            import kelly as _kelly
+            st.warning(_kelly.RESPONSIBLE_USE_NOTE)
+            with st.expander("Kelly formula", expanded=False):
+                st.code(_kelly.FORMULA_TEXT)
+            _c1, _c2 = st.columns(2)
+            with _c1:
+                _prob = st.number_input("Your estimated win probability (0 to 1)", min_value=0.0, max_value=1.0, value=0.55, step=0.01, key=f"kelly_p_{league}")
+                _odds = st.number_input("Decimal odds", min_value=1.01, value=2.00, step=0.01, key=f"kelly_o_{league}")
+            with _c2:
+                _bank = st.number_input("Bankroll", min_value=0.0, value=100.0, step=10.0, key=f"kelly_b_{league}")
+                _frac_label = st.selectbox("Kelly fraction", list(_kelly.FRACTION_PRESETS.keys()), index=1, key=f"kelly_f_{league}")
+                _cap = st.number_input("Max stake cap (fraction of bankroll)", min_value=0.0, max_value=1.0, value=_kelly.DEFAULT_CAP_FRACTION, step=0.01, key=f"kelly_cap_{league}")
+            _result = _kelly.kelly(probability=_prob, decimal_odds=_odds, bankroll=_bank,
+                                   fraction=_kelly.FRACTION_PRESETS[_frac_label], cap_fraction=_cap)
+            _m1, _m2, _m3, _m4 = st.columns(4)
+            _m1.metric("Edge (p*odds - 1)", f"{_result['edge']:+.4f}")
+            _m2.metric("Full Kelly", f"{_result['full_kelly']*100:.2f}%")
+            _m3.metric("Fractional Kelly", f"{_result['fractional_kelly']*100:.2f}%")
+            _m4.metric("Suggested stake (capped)", f"{_result['stake']:.2f}")
+            if _result["no_bet"]:
+                st.error(f"No bet. {_result['reason']}")
+            else:
+                st.success(_result["reason"])
+            st.code(_kelly.steps_text(_result))
 
 # Muse #17 shared footer (GitHub repo + AI Lounge).
 shared.render_footer()

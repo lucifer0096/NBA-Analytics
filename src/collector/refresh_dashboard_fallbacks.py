@@ -1253,7 +1253,7 @@ def _settled_summary(scored, all_rows) -> dict:
     bands = calibration.projection_bands(
         scored["projected"].tolist(), scored["actual"].tolist())
 
-    naive_block = {"n": 0, "mae": None, "model_mae": None, "delta": None}
+    naive_block = {"n": 0, "mae": None, "model_mae": None, "delta": None, "bias": None}
     if "naive_points" in scored.columns:
         naive_all = pd.to_numeric(scored["naive_points"], errors="coerce")
         mask = naive_all.notna()
@@ -1268,6 +1268,12 @@ def _settled_summary(scored, all_rows) -> dict:
                 "mae": round(naive_mae, 2),
                 "model_mae": round(model_mae, 2),
                 "delta": round(model_mae - naive_mae, 2),
+                # Same-row bias (actual - projected) on the naive subset, so
+                # the proof strip can disclose live bias next to the paired
+                # MAE comparison (#20) instead of borrowing the overall bias.
+                "bias": round(float(
+                    (scored.loc[mask, "actual"]
+                     - scored.loc[mask, "projected"]).mean()), 2),
             }
 
     series = []
