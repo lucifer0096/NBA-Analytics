@@ -219,7 +219,7 @@
    "pending": 12701
   }
  },
- "_generated_utc": "2027-01-02T10:54:09Z",
+ "_generated_utc": "2027-01-02T11:49:49Z",
  "source": "local",
  "horizon_calibration": {
   "method": "expanding_window_mean_bias",
@@ -421,5 +421,5 @@
    "Intervals use horizon-bucket residuals (league/horizon), consistent with FPL's conformal approach."
   ]
  },
- "generated_utc": "2027-01-02T10:54:09Z"
+ "generated_utc": "2027-01-02T11:49:49Z"
 }
