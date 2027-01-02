@@ -1,46 +1,45 @@
 {
-  "schema_version": "1.0",
-  "league": "wnba",
-  "bucket_order": [
-    "Same day",
-    "1-2 days out",
-    "3-7 days out",
-    "8-14 days out",
-    "15-21 days out"
-  ],
-  "weights": {
-    "pts": 1.0,
-    "reb": 1.0,
-    "ast": 2.0,
-    "stl": 3.0,
-    "blk": 3.0,
-    "to": -1.0
-  },
-  "seasons": {
-    "2027": {
-      "buckets": [],
-      "bands": [],
-      "series": [],
-      "overall": {
-        "n": 0,
-        "mae": null,
-        "bias": null,
-        "rmse": null
-      },
-      "naive": {
-        "n": 0,
-        "mae": null,
-        "model_mae": null,
-        "delta": null,
-        "bias": null
-      },
-      "scored": 0,
-      "no_player_row": 0,
-      "dnp_zero": 0,
-      "pending": 0
-    }
-  },
-  "_generated_utc": "2027-01-01T19:57:48Z",
-  "source": "local",
-  "generated_utc": "2027-01-01T19:57:48Z"
+ "schema_version": "1.0",
+ "league": "wnba",
+ "bucket_order": [
+  "Same day",
+  "1-2 days out",
+  "3-7 days out",
+  "8-14 days out",
+  "15-21 days out"
+ ],
+ "weights": {
+  "pts": 1.0,
+  "reb": 1.0,
+  "ast": 2.0,
+  "stl": 3.0,
+  "blk": 3.0,
+  "to": -1.0
+ },
+ "seasons": {
+  "2027": {
+   "buckets": [],
+   "bands": [],
+   "series": [],
+   "overall": {
+    "n": 0,
+    "mae": null,
+    "bias": null,
+    "rmse": null
+   },
+   "naive": {
+    "n": 0,
+    "mae": null,
+    "model_mae": null,
+    "delta": null
+   },
+   "scored": 0,
+   "no_player_row": 0,
+   "dnp_zero": 0,
+   "pending": 0
+  }
+ },
+ "_generated_utc": "2027-01-02T08:34:13Z",
+ "source": "local",
+ "generated_utc": "2027-01-02T08:34:13Z"
 }

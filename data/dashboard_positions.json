@@ -3097,12 +3097,6 @@
    "team_id": 27
   },
   {
-   "player_id": 2581184,
-   "player_name": "Anthony Gill",
-   "position": "F",
-   "team_id": 27
-  },
-  {
    "player_id": 6589,
    "player_name": "Draymond Green",
    "position": "PF",
@@ -3169,12 +3163,6 @@
    "team_id": 27
   },
   {
-   "player_id": 4997537,
-   "player_name": "Tristan Vukcevic",
-   "position": "F",
-   "team_id": 27
-  },
-  {
    "player_id": 4606840,
    "player_name": "Jamir Watkins",
    "position": "G",
@@ -3187,6 +3175,6 @@
    "team_id": 27
   }
  ],
- "_generated_utc": "2026-12-30T08:39:29Z",
+ "_generated_utc": "2027-01-02T08:30:52Z",
  "source": "local"
 }

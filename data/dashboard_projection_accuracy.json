@@ -1,305 +1,425 @@
 {
-  "schema_version": "1.0",
-  "league": "nba",
-  "bucket_order": [
-    "Same day",
-    "1-2 days out",
-    "3-7 days out",
-    "8-14 days out",
-    "15-21 days out"
-  ],
-  "weights": {
-    "pts": 1.0,
-    "reb": 1.0,
-    "ast": 2.0,
-    "stl": 3.0,
-    "blk": 3.0,
-    "to": -1.0
-  },
-  "seasons": {
-    "2026-27": {
-      "buckets": [
-        {
-          "bucket": "Same day",
-          "n": 1184,
-          "mae": 7.09,
-          "bias": 0.4,
-          "rmse": 9.5,
-          "naive_mae": 7.0,
-          "n_naive": 305
-        },
-        {
-          "bucket": "1-2 days out",
-          "n": 4253,
-          "mae": 7.34,
-          "bias": 0.2,
-          "rmse": 9.66,
-          "naive_mae": 7.65,
-          "n_naive": 869
-        },
-        {
-          "bucket": "3-7 days out",
-          "n": 4197,
-          "mae": 7.5,
-          "bias": 0.51,
-          "rmse": 9.9,
-          "naive_mae": 7.73,
-          "n_naive": 614
-        },
-        {
-          "bucket": "8-14 days out",
-          "n": 3169,
-          "mae": 7.82,
-          "bias": 1.56,
-          "rmse": 10.27
-        },
-        {
-          "bucket": "15-21 days out",
-          "n": 1790,
-          "mae": 8.49,
-          "bias": 4.29,
-          "rmse": 11.26
-        }
-      ],
-      "bands": [
-        {
-          "band": "0-10",
-          "lo": 0.0,
-          "hi": 10.0,
-          "n": 4928,
-          "mean_projected": 4.93,
-          "mean_actual": 5.9,
-          "calibration_gap": 0.97,
-          "mae": 5.67,
-          "bias": 0.97,
-          "rmse": 7.77
-        },
-        {
-          "band": "10-20",
-          "lo": 10.0,
-          "hi": 20.0,
-          "n": 4282,
-          "mean_projected": 14.92,
-          "mean_actual": 16.15,
-          "calibration_gap": 1.24,
-          "mae": 7.75,
-          "bias": 1.24,
-          "rmse": 9.94
-        },
-        {
-          "band": "20-30",
-          "lo": 20.0,
-          "hi": 30.0,
-          "n": 3129,
-          "mean_projected": 24.69,
-          "mean_actual": 25.96,
-          "calibration_gap": 1.27,
-          "mae": 8.81,
-          "bias": 1.27,
-          "rmse": 11.3
-        },
-        {
-          "band": "30-40",
-          "lo": 30.0,
-          "hi": 40.0,
-          "n": 1687,
-          "mean_projected": 34.0,
-          "mean_actual": 34.43,
-          "calibration_gap": 0.43,
-          "mae": 9.75,
-          "bias": 0.43,
-          "rmse": 12.36
-        },
-        {
-          "band": "40-50",
-          "lo": 40.0,
-          "hi": 50.0,
-          "n": 464,
-          "mean_projected": 44.02,
-          "mean_actual": 45.72,
-          "calibration_gap": 1.7,
-          "mae": 10.19,
-          "bias": 1.7,
-          "rmse": 12.95
-        },
-        {
-          "band": "50+",
-          "lo": 50.0,
-          "hi": null,
-          "n": 103,
-          "mean_projected": 53.23,
-          "mean_actual": 58.22,
-          "calibration_gap": 4.99,
-          "mae": 11.4,
-          "bias": 4.99,
-          "rmse": 14.32
-        }
-      ],
-      "overall": {
-        "n": 14593,
-        "mae": 7.61,
-        "bias": 1.1,
-        "rmse": 10.06
-      },
-      "naive": {
-        "n": 1788,
-        "mae": 7.57,
-        "model_mae": 7.29,
-        "delta": -0.28,
-        "bias": 0.52
-      },
-      "series": [
-        {
-          "date": "2026-12-26",
-          "n": 518,
-          "mae": 8.13,
-          "bias": 1.97,
-          "rolling_mae": 8.13
-        },
-        {
-          "date": "2026-12-27",
-          "n": 1154,
-          "mae": 7.34,
-          "bias": 1.56,
-          "rolling_mae": 7.58
-        },
-        {
-          "date": "2026-12-28",
-          "n": 595,
-          "mae": 8.22,
-          "bias": 2.68,
-          "rolling_mae": 7.75
-        },
-        {
-          "date": "2026-12-29",
-          "n": 414,
-          "mae": 7.98,
-          "bias": 1.38,
-          "rolling_mae": 7.79
-        },
-        {
-          "date": "2026-12-30",
-          "n": 920,
-          "mae": 8.04,
-          "bias": 1.3,
-          "rolling_mae": 7.85
-        },
-        {
-          "date": "2026-12-31",
-          "n": 1362,
-          "mae": 7.3,
-          "bias": 1.89,
-          "rolling_mae": 7.7
-        },
-        {
-          "date": "2027-01-01",
-          "n": 316,
-          "mae": 7.84,
-          "bias": 0.93,
-          "rolling_mae": 7.71
-        },
-        {
-          "date": "nan",
-          "n": 9314,
-          "mae": 7.55,
-          "bias": 0.75,
-          "rolling_mae": 7.59
-        }
-      ],
-      "scored": 14593,
-      "no_player_row": 5817,
-      "dnp_zero": 2083,
-      "pending": 12220
-    }
-  },
-  "_generated_utc": "2027-01-01T19:57:41Z",
-  "source": "local",
-  "horizon_calibration": {
-    "buckets": [
-      {
-        "bucket": "1-2 days out",
-        "n": 4253,
-        "mae_before": 7.3374,
-        "bias_before": 0.1973,
-        "shift": 1.4,
-        "mae_after": 7.2595,
-        "bias_after": 1.5973,
-        "improved": true
-      },
-      {
-        "bucket": "15-21 days out",
-        "n": 1790,
-        "mae_before": 8.4888,
-        "bias_before": 4.287,
-        "shift": -2.8,
-        "mae_after": 8.1832,
-        "bias_after": 1.487,
-        "improved": true
-      },
-      {
-        "bucket": "3-7 days out",
-        "n": 4197,
-        "mae_before": 7.5016,
-        "bias_before": 0.512,
-        "shift": 1.05,
-        "mae_after": 7.4567,
-        "bias_after": 1.562,
-        "improved": true,
-        "correction_factor": 1.005,
-        "mae_naive_after": 7.4989
-      },
-      {
-        "bucket": "8-14 days out",
-        "n": 3169,
-        "mae_before": 7.8174,
-        "bias_before": 1.5583,
-        "shift": -0.2,
-        "mae_after": 7.8159,
-        "bias_after": 1.3583,
-        "improved": true
-      },
-      {
-        "bucket": "Same day",
-        "n": 1184,
-        "mae_before": 7.0882,
-        "bias_before": 0.3955,
-        "shift": 1.4,
-        "mae_after": 7.0164,
-        "bias_after": 1.7955,
-        "improved": true,
-        "correction_factor": 1.105,
-        "mae_naive_after": 6.5865
-      }
-    ]
-  },
-  "decomposition": {
-    "by_position": {
-      "C": {
-        "n": 2423,
-        "mae": 7.6421,
-        "bias": 1.6414
-      },
-      "F": {
-        "n": 5460,
-        "mae": 7.1375,
-        "bias": 0.4945
-      },
-      "G": {
-        "n": 6710,
-        "mae": 7.9826,
-        "bias": 1.3996
-      }
-    }
-  },
-  "data_blocked": [
+ "schema_version": "1.0",
+ "league": "nba",
+ "bucket_order": [
+  "Same day",
+  "1-2 days out",
+  "3-7 days out",
+  "8-14 days out",
+  "15-21 days out"
+ ],
+ "weights": {
+  "pts": 1.0,
+  "reb": 1.0,
+  "ast": 2.0,
+  "stl": 3.0,
+  "blk": 3.0,
+  "to": -1.0
+ },
+ "seasons": {
+  "2026-27": {
+   "buckets": [
     {
-      "id": "minutes_model",
-      "reason": "No timestamped minutes/injury history is committed; the settled trail has final box-score rows only."
+     "bucket": "Same day",
+     "n": 1208,
+     "mae": 7.1,
+     "bias": 0.43,
+     "rmse": 9.52,
+     "naive_mae": 7.09,
+     "n_naive": 329
     },
     {
-      "id": "injury_lineup_features",
-      "reason": "Only current dashboard_injuries.json exists; no timestamped pre-game injury/starter status is available."
+     "bucket": "1-2 days out",
+     "n": 4403,
+     "mae": 7.36,
+     "bias": 0.24,
+     "rmse": 9.69,
+     "naive_mae": 7.68,
+     "n_naive": 1019
+    },
+    {
+     "bucket": "3-7 days out",
+     "n": 4347,
+     "mae": 7.53,
+     "bias": 0.56,
+     "rmse": 9.94,
+     "naive_mae": 7.77,
+     "n_naive": 764
+    },
+    {
+     "bucket": "8-14 days out",
+     "n": 3318,
+     "mae": 7.86,
+     "bias": 1.62,
+     "rmse": 10.32
+    },
+    {
+     "bucket": "15-21 days out",
+     "n": 1939,
+     "mae": 8.56,
+     "bias": 4.38,
+     "rmse": 11.39
     }
+   ],
+   "bands": [
+    {
+     "band": "0-10",
+     "lo": 0.0,
+     "hi": 10.0,
+     "n": 5180,
+     "mean_projected": 4.94,
+     "mean_actual": 6.05,
+     "calibration_gap": 1.1,
+     "mae": 5.75,
+     "bias": 1.1,
+     "rmse": 7.91
+    },
+    {
+     "band": "10-20",
+     "lo": 10.0,
+     "hi": 20.0,
+     "n": 4448,
+     "mean_projected": 14.91,
+     "mean_actual": 16.26,
+     "calibration_gap": 1.35,
+     "mae": 7.8,
+     "bias": 1.35,
+     "rmse": 10.01
+    },
+    {
+     "band": "20-30",
+     "lo": 20.0,
+     "hi": 30.0,
+     "n": 3252,
+     "mean_projected": 24.69,
+     "mean_actual": 25.92,
+     "calibration_gap": 1.23,
+     "mae": 8.83,
+     "bias": 1.23,
+     "rmse": 11.34
+    },
+    {
+     "band": "30-40",
+     "lo": 30.0,
+     "hi": 40.0,
+     "n": 1756,
+     "mean_projected": 34.0,
+     "mean_actual": 34.53,
+     "calibration_gap": 0.53,
+     "mae": 9.78,
+     "bias": 0.53,
+     "rmse": 12.38
+    },
+    {
+     "band": "40-50",
+     "lo": 40.0,
+     "hi": 50.0,
+     "n": 472,
+     "mean_projected": 44.02,
+     "mean_actual": 45.55,
+     "calibration_gap": 1.53,
+     "mae": 10.2,
+     "bias": 1.53,
+     "rmse": 12.93
+    },
+    {
+     "band": "50+",
+     "lo": 50.0,
+     "hi": null,
+     "n": 107,
+     "mean_projected": 53.21,
+     "mean_actual": 57.73,
+     "calibration_gap": 4.52,
+     "mae": 11.26,
+     "bias": 4.52,
+     "rmse": 14.13
+    }
+   ],
+   "overall": {
+    "n": 15215,
+    "mae": 7.65,
+    "bias": 1.17,
+    "rmse": 10.12
+   },
+   "naive": {
+    "n": 2112,
+    "mae": 7.62,
+    "model_mae": 7.4,
+    "delta": -0.22,
+    "bias": 0.71
+   },
+   "series": [
+    {
+     "date": "2026-12-26",
+     "n": 518,
+     "mae": 8.13,
+     "bias": 1.97,
+     "rolling_mae": 8.13
+    },
+    {
+     "date": "2026-12-27",
+     "n": 1154,
+     "mae": 7.34,
+     "bias": 1.56,
+     "rolling_mae": 7.58
+    },
+    {
+     "date": "2026-12-28",
+     "n": 595,
+     "mae": 8.22,
+     "bias": 2.68,
+     "rolling_mae": 7.75
+    },
+    {
+     "date": "2026-12-29",
+     "n": 414,
+     "mae": 7.98,
+     "bias": 1.38,
+     "rolling_mae": 7.79
+    },
+    {
+     "date": "2026-12-30",
+     "n": 920,
+     "mae": 8.04,
+     "bias": 1.3,
+     "rolling_mae": 7.85
+    },
+    {
+     "date": "2026-12-31",
+     "n": 1362,
+     "mae": 7.3,
+     "bias": 1.89,
+     "rolling_mae": 7.7
+    },
+    {
+     "date": "2027-01-01",
+     "n": 436,
+     "mae": 8.12,
+     "bias": 1.71,
+     "rolling_mae": 7.73
+    },
+    {
+     "date": "2027-01-02",
+     "n": 502,
+     "mae": 8.44,
+     "bias": 2.71,
+     "rolling_mae": 7.76
+    },
+    {
+     "date": "nan",
+     "n": 9314,
+     "mae": 7.55,
+     "bias": 0.75,
+     "rolling_mae": 7.65
+    }
+   ],
+   "scored": 15215,
+   "no_player_row": 6089,
+   "dnp_zero": 2149,
+   "pending": 12701
+  }
+ },
+ "_generated_utc": "2027-01-02T08:34:07Z",
+ "source": "local",
+ "horizon_calibration": {
+  "method": "expanding_window_mean_bias",
+  "min_prior": 50,
+  "buckets": [
+   {
+    "bucket": "Same day",
+    "n": 1208,
+    "n_corrected": 1158,
+    "mae_before": 7.1035,
+    "bias_before": 0.4313,
+    "shift": 0.4313,
+    "mae_after": 7.1189,
+    "bias_after": 0.4039,
+    "improved": false,
+    "correction_latest": 0.4313
+   },
+   {
+    "bucket": "1-2 days out",
+    "n": 4403,
+    "n_corrected": 4353,
+    "mae_before": 7.3552,
+    "bias_before": 0.2369,
+    "shift": 0.2369,
+    "mae_after": 7.3569,
+    "bias_after": 0.2694,
+    "improved": false,
+    "correction_latest": 0.2369
+   },
+   {
+    "bucket": "3-7 days out",
+    "n": 4347,
+    "n_corrected": 4297,
+    "mae_before": 7.5257,
+    "bias_before": 0.5631,
+    "shift": 0.5631,
+    "mae_after": 7.5585,
+    "bias_after": 0.2843,
+    "improved": false,
+    "correction_latest": 0.5631
+   },
+   {
+    "bucket": "8-14 days out",
+    "n": 3318,
+    "n_corrected": 3268,
+    "mae_before": 7.8557,
+    "bias_before": 1.6209,
+    "shift": 1.6209,
+    "mae_after": 7.9168,
+    "bias_after": 0.3372,
+    "improved": false,
+    "correction_latest": 1.6209
+   },
+   {
+    "bucket": "15-21 days out",
+    "n": 1939,
+    "n_corrected": 1889,
+    "mae_before": 8.5627,
+    "bias_before": 4.3769,
+    "shift": 4.3769,
+    "mae_after": 8.3089,
+    "bias_after": 0.3309,
+    "improved": true,
+    "correction_latest": 4.3769
+   }
   ],
-  "generated_utc": "2027-01-01T19:57:41Z"
+  "overall": {
+   "n": 15215,
+   "n_corrected": 14965,
+   "mae_before_all": 7.647,
+   "bias_before_all": 1.175,
+   "mae_before_corrected_rows": 7.6489,
+   "mae_after_corrected_rows": 7.6388,
+   "bias_before_corrected_rows": 1.2231,
+   "bias_after_corrected_rows": 0.3067,
+   "improved": true
+  },
+  "latest_correction": {
+   "Same day": 0.431267,
+   "1-2 days out": 0.236861,
+   "3-7 days out": 0.563139,
+   "8-14 days out": 1.620902,
+   "15-21 days out": 4.376935
+  },
+  "note": "Correction per row = mean(actual-projected) of prior settled rows in the same horizon bucket (expanding window). A row is corrected only when >= min_prior prior rows exist; no row uses its own outcome. Latest correction is fit on all settled rows and applied to future projections (out-of-sample)."
+ },
+ "decomposition": {
+  "by_position": {
+   "C": {
+    "n": 2523,
+    "mae": 7.6949,
+    "bias": 1.7201
+   },
+   "F": {
+    "n": 5703,
+    "mae": 7.2046,
+    "bias": 0.5282
+   },
+   "G": {
+    "n": 6989,
+    "mae": 7.9906,
+    "bias": 1.5059
+   }
+  }
+ },
+ "data_blocked": [
+  {
+   "id": "minutes_model",
+   "reason": "No timestamped minutes/injury history is committed; the settled trail has final box-score rows only."
+  },
+  {
+   "id": "injury_lineup_features",
+   "reason": "Only current dashboard_injuries.json exists; no timestamped pre-game injury/starter status is available."
+  }
+ ],
+ "conformal_intervals": {
+  "label": "walk_forward_conformal",
+  "season": "2026-27",
+  "league": "nba",
+  "alpha": 0.2,
+  "target_coverage": 0.8,
+  "min_prior": 50,
+  "n_settled": 15215,
+  "overall_coverage": 0.7957,
+  "n_scored": 14965,
+  "buckets": [
+   {
+    "bucket": "Same day",
+    "n": 1208,
+    "n_scored": 1158,
+    "coverage": 0.7988,
+    "q_lo": -9.9207,
+    "q_hi": 12.7303
+   },
+   {
+    "bucket": "1-2 days out",
+    "n": 4403,
+    "n_scored": 4353,
+    "coverage": 0.7949,
+    "q_lo": -10.5899,
+    "q_hi": 12.9956
+   },
+   {
+    "bucket": "3-7 days out",
+    "n": 4347,
+    "n_scored": 4297,
+    "coverage": 0.794,
+    "q_lo": -10.4953,
+    "q_hi": 13.4898
+   },
+   {
+    "bucket": "8-14 days out",
+    "n": 3318,
+    "n_scored": 3268,
+    "coverage": 0.7956,
+    "q_lo": -9.6195,
+    "q_hi": 14.9084
+   },
+   {
+    "bucket": "15-21 days out",
+    "n": 1939,
+    "n_scored": 1889,
+    "coverage": 0.7994,
+    "q_lo": -6.6969,
+    "q_hi": 18.2565
+   }
+  ],
+  "latest_quantiles": {
+   "Same day": {
+    "q_lo": -9.9207,
+    "q_hi": 12.7303,
+    "n": 1208
+   },
+   "1-2 days out": {
+    "q_lo": -10.5899,
+    "q_hi": 12.9956,
+    "n": 4403
+   },
+   "3-7 days out": {
+    "q_lo": -10.4953,
+    "q_hi": 13.4898,
+    "n": 4347
+   },
+   "8-14 days out": {
+    "q_lo": -9.6195,
+    "q_hi": 14.9084,
+    "n": 3318
+   },
+   "15-21 days out": {
+    "q_lo": -6.6969,
+    "q_hi": 18.2565,
+    "n": 1939
+   }
+  },
+  "honesty_rules": [
+   "Intervals are calibrated on settled projection-accuracy residuals with an expanding window per horizon bucket; no row uses its own outcome.",
+   "Coverage is reported walk-forward (expanding window) on settled rows only; not a guarantee for future games.",
+   "Interval lower bound is clipped at 0 because fantasy points cannot be negative.",
+   "Intervals use horizon-bucket residuals (league/horizon), consistent with FPL's conformal approach."
+  ]
+ },
+ "generated_utc": "2027-01-02T08:34:07Z"
 }
