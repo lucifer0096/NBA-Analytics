@@ -66,49 +66,46 @@ def _bias(pred, actual):
 
 
 def horizon_calibration(df: pd.DataFrame) -> dict:
+    """Expanding-window mean-bias correction per horizon bucket (Muse #21).
+
+    Out-of-sample by construction: each row's correction is the mean
+    (actual - projected) of PRIOR settled rows in the same bucket; no row
+    uses its own outcome. The latest per-bucket correction is what gets
+    applied to future projections.
+    """
+    # Local import to keep module import-safe when used standalone.
+    try:
+        import bias_correction as _bc
+    except ImportError:
+        from . import bias_correction as _bc  # type: ignore
+
+    block = _bc.expanding_window_bias(df, min_prior=_bc.MIN_PRIOR_DEFAULT)
     entries = []
-    for bucket, sub in df.groupby("bucket"):
-        pred = sub["projected"].to_numpy(float)
-        actual = sub["actual"].to_numpy(float)
-        mae_before = _mae(pred, actual)
-        bias_before = _bias(pred, actual)
-        # Constant shift correction: corrected = projected - shift.
-        best_shift, best_mae = None, None
-        for shift in np.linspace(-5.0, 5.0, 201):
-            mae = _mae(pred - shift, actual)
-            if best_mae is None or mae < best_mae:
-                best_shift, best_mae = float(shift), mae
-        improved = best_mae < mae_before
-        entry = {
-            "bucket": bucket,
-            "n": int(len(sub)),
-            "mae_before": round(mae_before, 4),
-            "bias_before": round(bias_before, 4),
-            "shift": round(best_shift, 4) if improved else None,
-            "mae_after": round(best_mae, 4) if improved else None,
-            "bias_after": None,
-            "improved": bool(improved),
-        }
-        if improved:
-            entry["bias_after"] = round(_bias(pred - best_shift, actual), 4)
-        # Naive-anchored shrinkage where enough naive rows exist.
-        mask = sub["naive_points"].notna().to_numpy()
-        if int(mask.sum()) >= 50:
-            p = pred[mask]
-            n = sub.loc[mask, "naive_points"].to_numpy(float)
-            a = actual[mask]
-            err = p - n
-            best_f, best_f_mae = None, None
-            for f in np.linspace(-0.5, 1.5, 401):
-                mae = _mae(n + f * err, a)
-                if best_f_mae is None or mae < best_f_mae:
-                    best_f, best_f_mae = float(f), mae
-            if best_f_mae < mae_before:
-                entry["correction_factor"] = round(best_f, 4)
-                entry["mae_naive_after"] = round(best_f_mae, 4)
-        entries.append(entry)
-    entries.sort(key=lambda e: e["bucket"])
-    return {"buckets": entries}
+    for b in block.get("buckets", []):
+        entries.append({
+            "bucket": b["bucket"],
+            "n": b["n"],
+            "n_corrected": b["n_corrected"],
+            "mae_before": b["mae_before"],
+            "bias_before": b["bias_before"],
+            # "shift" kept as the latest correction to apply (add to projected) for compat.
+            "shift": b["correction_latest"],
+            "mae_after": b["mae_after_corrected_rows"],
+            "bias_after": b["bias_after_corrected_rows"],
+            "improved": b["improved"],
+            "correction_latest": b["correction_latest"],
+        })
+    # Preserve bucket ordering for UI stability.
+    order = {name: i for i, name in enumerate(_bc.BUCKET_ORDER)}
+    entries.sort(key=lambda e: order.get(e["bucket"], 99))
+    return {
+        "method": block.get("method"),
+        "min_prior": block.get("min_prior"),
+        "buckets": entries,
+        "overall": block.get("overall"),
+        "latest_correction": block.get("latest_correction"),
+        "note": block.get("note"),
+    }
 
 
 def position_decomposition(df: pd.DataFrame) -> dict:
@@ -126,11 +123,18 @@ def position_decomposition(df: pd.DataFrame) -> dict:
 
 def build_blocks(season: str = "2026-27") -> dict:
     df = load_settled(season)
-    return {
+    out = {
         "horizon_calibration": horizon_calibration(df),
         "decomposition": position_decomposition(df),
         "data_blocked": DATA_BLOCKED,
     }
+    # Muse #24: conformal intervals (walk-forward, by horizon bucket).
+    try:
+        import nba_conformal as _conf
+    except ImportError:
+        from . import nba_conformal as _conf  # type: ignore
+    out["conformal_intervals"] = _conf.build_conformal_block(season=season, league="nba")
+    return out
 
 
 def update_payload(payload_path: str = None) -> bool:

@@ -276,15 +276,46 @@ def _render_league(league: str, season: str, tab_labels: list) -> None:
                      "home projection views, not the awards museum.")
 
     # Today's projections (#20 revamp): snapshot time + slate selector +
-    # optimal lineup (optimizer.best_lineup) + projection table on HOME,
-    # so "who do I pick tonight and how sure" is answerable without
-    # hunting through museum tabs. Typical error (settled MAE by horizon)
-    # is labelled as an error scale, never dressed as an interval.
+    # optimal lineup (optimizer.best_lineup) + projection table on HOME.
+    # #21 applies expanding-window horizon bias correction to projections.
+    # #24 adds 80% conformal intervals by league/horizon (walk-forward, settled rows).
     _proj_payload = shared._read_fallback("dashboard_projections.json", league) or {}
     _proj_rows = _proj_payload.get("projections") or []
     if _proj_rows:
-        with st.expander(f"🏀 Today's projections — snapshot {_proj_payload.get('_generated_utc', '?')}", expanded=True):
+        _gen = _proj_payload.get("_generated_utc", "?")
+        with st.expander(f"🏀 Today's projections — snapshot {_gen}", expanded=True):
+            # Freshness / stale-data warning (Muse #22).
+            shared.source_caption(_gen)
+            try:
+                _age_days = (pd.Timestamp.now("UTC") - pd.to_datetime(_gen, utc=True, errors="coerce")).days
+                if pd.notna(_age_days) and int(_age_days) >= 2:
+                    st.warning(f"Projection snapshot is {int(_age_days)} days old (stale-data warning). Re-run the collector refresh to update.")
+            except Exception:
+                pass
+            _bias_meta = _proj_payload.get("bias_correction") or {}
+            if _bias_meta.get("applied"):
+                st.caption("Projections include expanding-window horizon bias correction (out-of-sample, per horizon bucket; #21).")
+            # Injury/availability flags (Muse #22) — best-effort name match.
+            _inj = shared._read_fallback("dashboard_injuries.json", league) or {}
+            _inj_rows = _inj.get("injuries") or []
+            _inj_as_of = _inj.get("as_of") or _inj.get("_generated_utc") or "unknown"
+            _inj_map = {}
+            for _ir in _inj_rows:
+                _nm = str(_ir.get("player_name") or "").strip().lower()
+                if _nm:
+                    _inj_map[_nm] = _ir
             _pdf = pd.DataFrame(_proj_rows)
+            if _inj_map and "player_name" in _pdf.columns:
+                def _inj_flag(name):
+                    ir = _inj_map.get(str(name or "").strip().lower())
+                    if not ir:
+                        return "available/unknown"
+                    status = ir.get("status") or ir.get("injury_status") or "flagged"
+                    return str(status)
+                _pdf["availability_flag"] = _pdf["player_name"].map(_inj_flag)
+                st.caption(f"Injury/availability flags: source dashboard_injuries.json (as-of {_inj_as_of}); matched by player name (best-effort). Stale-data warning applies if snapshot is old.")
+            else:
+                _pdf["availability_flag"] = "unknown"
             _pdf["_date_only"] = pd.to_datetime(_pdf["date"], errors="coerce").dt.date
             _dates = sorted(d for d in _pdf["_date_only"].dropna().unique())
             _default_idx = 0
@@ -303,6 +334,39 @@ def _render_league(league: str, season: str, tab_labels: list) -> None:
                     pd.to_numeric(_slate_df["projected_points"], errors="coerce")
                     - pd.to_numeric(_slate_df.get("naive_points"), errors="coerce")
                 )
+                # 80% conformal interval by horizon bucket (Muse #24).
+                _acc = shared._read_fallback("dashboard_projection_accuracy.json", league) or {}
+                _conf = _acc.get("conformal_intervals") or {}
+                _q_by_bucket = _conf.get("latest_quantiles") or {}
+                def _add_interval(frame: pd.DataFrame) -> pd.DataFrame:
+                    los, his, labels = [], [], []
+                    for _, r in frame.iterrows():
+                        bucket = r.get("horizon_bucket")
+                        if not bucket:
+                            try:
+                                gdate = pd.to_datetime(r.get("date"), utc=True).date()
+                                days = (gdate - pd.Timestamp.now("UTC").date()).days
+                                bucket = shared._projection_bucket(days)
+                            except Exception:
+                                bucket = None
+                        q = _q_by_bucket.get(bucket) if bucket else None
+                        p = float(pd.to_numeric(r.get("projected_points"), errors="coerce") or 0.0)
+                        if q:
+                            lo = max(0.0, p + float(q["q_lo"]))
+                            hi = max(0.0, p + float(q["q_hi"]))
+                            los.append(round(lo, 2))
+                            his.append(round(hi, 2))
+                            labels.append(f"{lo:.1f}-{hi:.1f}")
+                        else:
+                            los.append(None)
+                            his.append(None)
+                            labels.append(None)
+                    frame = frame.copy()
+                    frame["interval_80"] = labels
+                    frame["interval_lo"] = los
+                    frame["interval_hi"] = his
+                    return frame
+                _slate_df = _add_interval(_slate_df)
                 # Optimal lineup from the model optimizer (2G/2F/1C/2UTIL).
                 try:
                     import os as _os
@@ -322,16 +386,17 @@ def _render_league(league: str, season: str, tab_labels: list) -> None:
                 except Exception as _exc:  # honest empty state, never fake a lineup
                     st.caption(f"Optimal lineup unavailable for this slate ({_exc}).")
                 st.markdown("**Projection table (this slate)**")
-                st.caption("Typical error = live settled MAE by horizon bucket (see "
-                           "Track Record & Methods); it is an error scale, not an "
-                           "80% interval -- residual quantiles/coverage are not "
-                           "computed yet, so no interval is shown.")
+                _cov = _conf.get("overall_coverage")
+                _cov_txt = f" walk-forward coverage {float(_cov):.1%} (target {float(_conf.get('target_coverage',0.8)):.0%}, n={_conf.get('n_scored')})" if _cov is not None else ""
+                st.caption(
+                    "80% interval = conformal residual interval by horizon bucket (expanding window, settled rows only; clipped at 0; not a guarantee)."
+                    + _cov_txt + ". Typical error = live settled MAE by horizon bucket (error scale)."
+                )
                 _show = (_slate_df.sort_values("projected_points", ascending=False)
                          .head(25))
+                _cols = ["player_name", "position", "is_home", "projected_points", "interval_80", "naive_points", "delta_vs_naive", "availability_flag"]
                 st.dataframe(
-                    _show[["player_name", "position", "is_home",
-                           "projected_points", "naive_points",
-                           "delta_vs_naive"]],
+                    _show[[c for c in _cols if c in _show.columns]],
                     hide_index=True, width="stretch")
 
     # Section sub-tabs: the caller owns the ?tab= reordering so both league

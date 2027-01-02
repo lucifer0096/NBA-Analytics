@@ -33,7 +33,11 @@ fresh; tests are deterministic and offline-first.
 3. **Measured track record** — pre-game projections are snapshotted before
    tip-off, settled against real ESPN box scores after the game, and shown on
    a Projection Accuracy page (MAE/RMSE/bias by horizon and projection band,
-   calibration, naive-baseline comparison, biggest misses, freshness).
+   calibration, naive-baseline comparison, biggest misses, freshness). Horizon
+   bias correction is fit out-of-sample (expanding window, per horizon bucket)
+   and applied to projections, with corrected vs uncorrected MAE reported;
+   80% conformal prediction intervals (by league/horizon, walk-forward coverage)
+   are shown on today's projections.
 4. **Daily projection snapshots + read-only MCP server** — committed JSON and
    CSV per day under `data/projections/`, with a documented schema, cadence
    and freshness timestamp, plus a tiny stdlib JSON-RPC/MCP wrapper.

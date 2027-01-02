@@ -1106,7 +1106,38 @@ def refresh_projections(season: str, horizon_days: int = 21) -> dict:
         if projections.empty:
             print("  projection model produced no rows -- keeping existing file")
             return {}
+
+        # Muse #21: apply expanding-window horizon bias correction (out-of-sample).
+        # Correction per bucket = mean(actual-projected) of prior settled rows in
+        # that bucket; applied to future projections only (no row uses its own outcome).
+        bias_meta = {"applied": False, "method": "expanding_window_mean_bias", "min_prior": 50}
+        try:
+            sys.path.insert(0, os.path.join(REPO_ROOT, "src", "model"))
+            import bias_correction as _bc
+            settled = _bc.load_settled(season, league=LEAGUE)
+            bc_block = _bc.expanding_window_bias(settled, min_prior=_bc.MIN_PRIOR_DEFAULT)
+            latest_corr = bc_block.get("latest_correction") or {}
+            bias_meta.update({
+                "applied": True,
+                "n_settled": int(len(settled)),
+                "latest_correction": latest_corr,
+                "overall": bc_block.get("overall"),
+            })
+        except Exception as bc_err:  # noqa: BLE001
+            print(f"  WARNING: bias correction unavailable: {type(bc_err).__name__}: {bc_err}")
+            latest_corr = {}
+
         records = json.loads(projections.to_json(orient="records"))
+        for row in records:
+            game_date = _as_date(row.get("date"))
+            bucket = _projection_bucket((game_date - today).days) if game_date is not None else None
+            raw = float(row.get("projected_points") or 0.0)
+            corr = float(latest_corr.get(bucket) or 0.0) if bucket else 0.0
+            row["projected_points_raw"] = round(raw, 4)
+            row["bias_correction"] = round(corr, 4)
+            row["horizon_bucket"] = bucket
+            row["projected_points"] = round(max(0.0, raw + corr), 4)
+
         model_file = os.path.basename(model_path)
         payload = _stamp({
             "schema_version": PROJECTIONS_SCHEMA_VERSION,
@@ -1117,6 +1148,7 @@ def refresh_projections(season: str, horizon_days: int = 21) -> dict:
             "model": model_file,
             "model_version": _model_version(model_path),
             "weights": scoring.DEFAULT_POINTS_WEIGHTS,
+            "bias_correction": bias_meta,
             "projections": records,
         }, "local")
         payload["generated_utc"] = payload.get("_generated_utc")

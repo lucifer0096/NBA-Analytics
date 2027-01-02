@@ -155,9 +155,9 @@ for tab, league in zip(tabs, ["nba", "wnba"]):
                     st.dataframe(pd.DataFrame(orows), use_container_width=True, hide_index=True)
                 st.info(opt.get("caveat", ""))
 
-        # Live bias disclosure (#20): overall settled bias (actual - projected)
-        # is disclosed here and in the proof strip; shipped projections are
-        # NOT silently corrected (no model-logic change in this issue).
+        # Live bias disclosure (#20/#21): overall settled bias (actual - projected).
+        # #21 applies an expanding-window horizon bias correction to projections
+        # (out-of-sample) and reports corrected vs uncorrected MAE below.
         _acc_now = shared._read_fallback("dashboard_projection_accuracy.json", league) or {}
         _live_block = None
         for _season in sorted((_acc_now.get("seasons") or {}).keys(), reverse=True):
@@ -171,7 +171,7 @@ for tab, league in zip(tabs, ["nba", "wnba"]):
                 f"Live bias disclosure ({_s}): projections underpredict by "
                 f"{float(_o.get('bias') or 0):+.2f} pts on average "
                 f"(actual - projected, settled n={int(_o.get('n') or 0):,}). "
-                "Disclosed, not corrected in shipped projections."
+                "Bias is disclosed; horizon correction below is fit out-of-sample (expanding window) and applied to projections."
             )
 
         st.markdown("### Live settled ledger (pre-game snapshots)")
@@ -193,21 +193,34 @@ for tab, league in zip(tabs, ["nba", "wnba"]):
         calib = acc_payload.get("horizon_calibration") or {}
         decomp = acc_payload.get("decomposition") or {}
         if calib.get("buckets"):
-            st.markdown("#### Horizon calibration (settled rows, before/after)")
+            st.markdown("#### Horizon bias correction (expanding window, out-of-sample)")
+            method = calib.get("method", "expanding_window_mean_bias")
+            min_prior = calib.get("min_prior", 50)
             st.caption(
-                "Per horizon bucket: MAE before, the applied constant shift correction "
-                "(corrected = projected - shift, shipped only where it improves MAE), "
-                "and MAE after. Where at least 50 settled rows also have naive baselines, "
-                "the naive-anchored shrinkage (corrected = naive + f * (projected - naive)) "
-                "is reported as correction_factor."
+                f"Per horizon bucket (method: {method}, min prior rows = {min_prior}): "
+                "correction = mean(actual - projected) from PRIOR settled rows in the same bucket "
+                "(expanding window). A row is corrected only when >= min_prior prior rows exist; "
+                "no row uses its own outcome. 'MAE after' / 'Bias after' are reported on corrected rows only (out-of-sample). "
+                "The latest correction is applied to future projections."
             )
+            overall = calib.get("overall") or {}
+            if overall.get("n_corrected"):
+                st.markdown(
+                    f"**Overall (corrected rows, n={int(overall.get('n_corrected',0)):,} of {int(overall.get('n',0)):,} settled):** "
+                    f"MAE before {overall.get('mae_before_corrected_rows')} → after {overall.get('mae_after_corrected_rows')} "
+                    f"(bias before {overall.get('bias_before_corrected_rows'):+.4f} → after {overall.get('bias_after_corrected_rows'):+.4f})"
+                    if isinstance(overall.get('bias_before_corrected_rows'), (int,float)) else
+                    f"**Overall:** MAE before {overall.get('mae_before_all')} (n={int(overall.get('n',0)):,})"
+                )
             cal_rows = [{
                 "Bucket": c["bucket"],
                 "n": c["n"],
+                "n corrected (OOS)": c.get("n_corrected"),
                 "MAE before": c["mae_before"],
                 "Bias before": c["bias_before"],
-                "Shift": c["shift"],
-                "MAE after": c["mae_after"],
+                "Correction (latest)": c.get("correction_latest", c.get("shift")),
+                "MAE after (OOS)": c["mae_after"],
+                "Bias after (OOS)": c["bias_after"],
                 "Improved": c["improved"],
             } for c in calib["buckets"]]
             st.dataframe(pd.DataFrame(cal_rows), use_container_width=True, hide_index=True)
@@ -264,6 +277,28 @@ for tab, league in zip(tabs, ["nba", "wnba"]):
                 "MAE": v["mae"],
                 "Bias": v["bias"],
             } for k, v in decomp["by_position"].items()]), use_container_width=True, hide_index=True)
+
+        conf = acc_payload.get("conformal_intervals") or {}
+        if conf.get("buckets"):
+            st.markdown("#### 80% conformal prediction intervals (walk-forward, by horizon)")
+            st.caption(
+                "80% intervals from conformal residuals (actual - projected) by horizon bucket, "
+                "calibrated with an expanding window (no row uses its own outcome). "
+                "Coverage is reported walk-forward on settled rows; not a guarantee. "
+                "Lower bound clipped at 0."
+            )
+            cov = conf.get("overall_coverage")
+            if cov is not None:
+                st.markdown(f"**Overall walk-forward coverage:** {cov:.1%} (target {conf.get('target_coverage', 0.8):.0%}, n scored={conf.get('n_scored')})")
+            conf_rows = [{
+                "Bucket": b["bucket"],
+                "n": b["n"],
+                "n scored": b["n_scored"],
+                "Coverage (walk-forward)": b["coverage"],
+                "q_lo": b["q_lo"],
+                "q_hi": b["q_hi"],
+            } for b in conf["buckets"]]
+            st.dataframe(pd.DataFrame(conf_rows), use_container_width=True, hide_index=True)
         if acc_payload.get("data_blocked"):
             st.info("Data-blocked: " + "; ".join(d["id"] for d in acc_payload["data_blocked"]))
 
@@ -286,10 +321,10 @@ for tab, league in zip(tabs, ["nba", "wnba"]):
             "coverage) are not computed yet, so no interval is shown anywhere."
         )
         st.markdown(
-            "**Live bias:** see the disclosure under the negligible-turnover "
-            "live ledger above (actual - projected overall). The horizon "
-            "shifts in the calibration table are fitted in-sample diagnostics; "
-            "the proof strip quotes only same-row live MAE vs naive."
+            "**Live bias / correction:** the overall bias is disclosed above (actual - projected). "
+            "The horizon bias correction is fit out-of-sample with an expanding window (per bucket: "
+            "mean(actual-projected) of prior settled rows, min prior rows required; no row uses its own outcome). "
+            "The latest per-bucket correction is applied to future projections and the table reports corrected vs uncorrected MAE (OOS rows only)."
         )
         if st.checkbox("Show Kelly calculator (optional)", value=False, key=f"kelly_opt_in_{league}"):
             sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "..", "src", "model"))
