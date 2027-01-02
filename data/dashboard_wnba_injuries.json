@@ -159,7 +159,7 @@
    "team": "New York Liberty",
    "status": "Out",
    "detail": "out",
-   "date": "2027-01-02T11:01Z"
+   "date": "2027-01-02T12:01Z"
   },
   {
    "player_name": "Elizabeth Balogun",
@@ -316,6 +316,6 @@
    "date": "2026-08-23T21:07Z"
   }
  ],
- "_generated_utc": "2027-01-02T11:49:50Z",
+ "_generated_utc": "2027-01-02T12:43:58Z",
  "source": "espn"
 }
